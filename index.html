@@ -1037,6 +1037,8 @@
         const res  = await fetch('data/game-guides.json?v=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) throw new Error('Failed');
         const data = await res.json();
+        const when = g => { const t = Date.parse(g.releaseDate || ''); return isNaN(t) ? 0 : t; };
+        data.sort((a, b) => when(b) - when(a));
         const preview = data.slice(0, 9);
         count.textContent = 'Showing ' + data.length + ' guide' + (data.length !== 1 ? 's' : '');
         grid.innerHTML = '';

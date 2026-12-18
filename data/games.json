@@ -2969,5 +2969,32 @@
     "tooltip": "Roll rarer Undertale auras for free — grab MultiHeavens, Heavens, Soul Tickets and DD$ from the Christmas update.",
     "rewards": "MultiHeavens, Heavens, Soul Tickets, DD$",
     "activeCodes": 5
+  },
+  {
+    "name": "Ascendia Online",
+    "image": "Images/AscendiaOnline.webp",
+    "url": "roblox/ascendia-online",
+    "lastupdate": "2026-12-18T00:00:33Z",
+    "tooltip": "Reroll your destiny for free — grab Race, Lineage and Blessing spins plus 3x Drop Rate boosts in Ascendia Online.",
+    "rewards": "Race Spins, Lineage Spins, Blessing Spins, Drop Rate",
+    "activeCodes": 8
+  },
+  {
+    "name": "RoSiege",
+    "image": "Images/RoSiege.webp",
+    "url": "roblox/rosiege",
+    "lastupdate": "2026-12-18T00:00:34Z",
+    "tooltip": "Gear up for tactical fights — grab free rewards in RoSiege, the Rainbow Six Siege-style Roblox shooter.",
+    "rewards": "Credits, Free Rewards",
+    "activeCodes": 5
+  },
+  {
+    "name": "+1 Keyboard Tube Slide",
+    "image": "Images/1KeyboardTubeSlide.webp",
+    "url": "roblox/1-keyboard-tube-slide",
+    "lastupdate": "2026-12-18T00:00:35Z",
+    "tooltip": "Slide farther for free — grab Eggs and pets to earn more Wins in +1 Keyboard Tube Slide.",
+    "rewards": "Eggs, Pets, Wins",
+    "activeCodes": 1
   }
 ]

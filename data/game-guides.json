@@ -86,8 +86,24 @@
   "link": "game-guides/sailor-piece",
   "releaseDate": "Apr 22, 2026",
   "tags": ["pirates", "adventure"]
-}
-
-
-
+},
+  {
+    "id": "anime-pixel-legends",
+    "title": "Anime Pixel Legends - Beginner Guide & Tier List",
+    "description": "Everything new players need in Anime Pixel Legends: what to summon, the best team-ups, free tank and healer, awakening, crests, raids and how to get Secrets.",
+    "category": "Beginner · Gacha · Tier List",
+    "readTime": "14 min",
+    "thumbnail": "Images/APL-Banner.webp",
+    "link": "game-guides/anime-pixel-legends",
+    "releaseDate": "Dec 19, 2026",
+    "tags": [
+      "anime pixel legends",
+      "tier list",
+      "team-ups",
+      "beginner guide",
+      "raids",
+      "auction house",
+      "gacha"
+    ]
+  }
 ]
