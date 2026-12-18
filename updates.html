@@ -1,0 +1,356 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/png" href="Images/FinalLogo.png">
+  <link rel="preload" as="image" href="Images/FinalLogo.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latest Updates - BLOXBURST</title>
+  <meta name="description" content="See every new and updated page on BLOXBURST: the latest Roblox game codes, guides and wiki updates, newest first.">
+  <link rel="canonical" href="https://bloxburst.com/updates" />
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap" rel="stylesheet"></noscript>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ELF86MPP23"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ELF86MPP23');
+  </script>
+
+  <link rel="stylesheet" href="assets/css/game-codes/gamecode-page.css" />
+
+  <link rel="stylesheet" href="assets/css/icons.css" />
+  <script src="assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="assets/css/sidebar.css" />
+  <script src="assets/js/sidebar.js"></script>
+</head>
+
+<body>
+<main class="page">
+
+  <!-- HEADER -->
+  <div class="gamecode-header">
+    <a href="/" class="top-text-link" aria-label="BLOXBURST Home">
+      <img src="Images/FinalLogo.png" alt="BLOXBURST" class="logo-img" fetchpriority="high">
+    </a>
+    <div class="top-nav">
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="/" class="nav-box nav-link"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+        <a href="updates" class="nav-box nav-link"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
+
+        <div class="nav-dropdown" id="guidesDropdown">
+          <a href="pages/guides" class="mini-btn" id="guidesBtn"><i class="bbi bbi-book-open" aria-hidden="true"></i> Guides <span class="dropdown-arrow">▼</span></a>
+          <div class="nav-menu" id="guidesMenu">
+            <a class="nav-item" href="pages/guides"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown" id="codesDropdown">
+          <a href="pages/gamecode" class="mini-btn" id="codesBtn"><i class="bbi bbi-gift" aria-hidden="true"></i> Codes <span class="dropdown-arrow">▼</span></a>
+          <div class="nav-menu" id="codesMenu">
+            <a class="nav-item" href="pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+            <a class="nav-item" href="promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <div class="gc-hero">
+    <div class="gc-hero-badge">What's New</div>
+    <h1 class="gc-hero-title">
+      Latest Updates <span class="gc-icon"><i class="bbi bbi-bell" aria-hidden="true"></i></span>
+    </h1>
+    <p class="gc-hero-sub">
+      Every page we added or refreshed on BLOXBURST, newest first —
+      new codes, fresh guides and wiki updates in one place.
+    </p>
+    <div class="gc-hero-pills">
+      <div class="gc-pill"><i class="bbi bbi-zap" aria-hidden="true"></i> <span class="pill-green" id="updWeek">0</span>&nbsp;updates this week</div>
+      <div class="gc-pill"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> <span class="pill-purple" id="updGames">0</span>&nbsp;game code pages</div>
+      <div class="gc-pill"><i class="bbi bbi-calendar" aria-hidden="true"></i> Last update:&nbsp;<span class="pill-green" id="updLast">—</span></div>
+    </div>
+  </div>
+
+  <section class="upd-wrap">
+    <div class="upd-tabs" role="tablist">
+      <button class="upd-tab active" data-f="all">All</button>
+      <button class="upd-tab" data-f="code"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</button>
+      <button class="upd-tab" data-f="guide"><i class="bbi bbi-swords" aria-hidden="true"></i> Guides</button>
+      <button class="upd-tab" data-f="wiki"><i class="bbi bbi-library" aria-hidden="true"></i> Wiki</button>
+    </div>
+    <div class="upd-search">
+      <i class="bbi bbi-search" aria-hidden="true"></i>
+      <input id="updSearch" type="text" placeholder="Search updates..." autocomplete="off">
+    </div>
+    <div id="updFeed" class="upd-feed"><p class="upd-empty">Loading updates…</p></div>
+    <div class="upd-more-wrap"><button id="updMore" class="upd-more" hidden>Show more updates</button></div>
+  </section>
+
+<style>
+.upd-wrap,.upd-wrap *{box-sizing:border-box}
+.upd-wrap{width:100%}
+.upd-search input{min-width:0;width:100%}
+@media (max-width:560px){.upd-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.upd-tab{flex-shrink:0}}
+.upd-wrap{max-width:900px;margin:10px auto 40px;padding:0 14px}
+.upd-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.upd-tab{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:rgba(255,255,255,.75);font:600 13px/1 inherit;font-family:inherit;cursor:pointer;transition:.15s}
+.upd-tab:hover{background:rgba(255,255,255,.1);color:#fff}
+.upd-tab.active{background:linear-gradient(135deg,#7c3aed,#a855f7);border-color:transparent;color:#fff}
+.upd-search{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:0 12px;margin-bottom:18px;color:rgba(255,255,255,.5)}
+.upd-search input{flex:1;background:none;border:0;outline:0;color:#fff;font:14px inherit;font-family:inherit;padding:11px 0}
+.upd-group{margin:22px 0 10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#a78bfa;display:flex;align-items:center;gap:10px}
+.upd-group::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.08)}
+.upd-item{display:flex;align-items:center;gap:14px;padding:12px;margin-bottom:10px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);color:inherit;text-decoration:none;transition:.15s}
+.upd-item:hover{background:rgba(255,255,255,.08);border-color:rgba(168,85,247,.45);transform:translateY(-1px)}
+.upd-thumb{width:96px;height:54px;flex-shrink:0;border-radius:10px;object-fit:cover;background:rgba(255,255,255,.06)}
+.upd-body{flex:1;min-width:0}
+.upd-title{color:#fff;font-weight:700;font-size:15px;margin:0 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.upd-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;color:rgba(255,255,255,.55)}
+.upd-badge{font-size:10px;font-weight:800;letter-spacing:.04em;padding:3px 8px;border-radius:999px;color:#fff}
+.upd-badge.code{background:#16a34a}.upd-badge.guide{background:#7c3aed}.upd-badge.wiki{background:#2563eb}
+.upd-active{color:#4ade80;font-weight:600}
+.upd-date{font-size:12px;color:rgba(255,255,255,.4);white-space:nowrap}
+.upd-arrow{color:rgba(255,255,255,.3)}
+.upd-empty{text-align:center;color:rgba(255,255,255,.5);padding:30px 0}
+.upd-more-wrap{text-align:center;margin-top:10px}
+.upd-more{padding:10px 22px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.upd-more:hover{background:rgba(255,255,255,.12)}
+@media (max-width:560px){.upd-thumb{width:72px;height:44px}.upd-date{display:none}.upd-title{font-size:14px}}
+</style>
+
+<script>
+(function(){
+  var MON={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+  function parseDate(s){
+    if(!s) return null; s=String(s);
+    var m=s.match(/(\d{4})-(\d{1,2})-(\d{1,2})/);
+    if(m) return new Date(+m[1],m[2]-1,+m[3]);
+    m=s.match(/([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})/);
+    if(m && MON[m[1].toLowerCase()]!=null) return new Date(+m[3],MON[m[1].toLowerCase()],+m[2]);
+    return null;
+  }
+  function fmt(d){return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function link(u){u=String(u||'').replace(/^\/+/,'');return (window.bbLocalUrl||String)(u);}
+  function get(u){return fetch(u).then(function(r){return r.ok?r.json():[];}).catch(function(){return [];});}
+
+  var items=[], filter='all', query='', shown=40, STEP=40;
+  var today=new Date(); today.setHours(0,0,0,0);
+
+  function group(d){
+    var days=Math.round((today-d)/864e5);
+    if(days<=0) return 'Today';
+    if(days===1) return 'Yesterday';
+    if(days<7) return 'This Week';
+    if(days<31) return 'This Month';
+    return d.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+  }
+
+  function render(){
+    var list=items.filter(function(it){
+      return (filter==='all'||it.type===filter) && (!query||it.title.toLowerCase().indexOf(query)>-1);
+    });
+    var feed=document.getElementById('updFeed'), more=document.getElementById('updMore');
+    if(!list.length){feed.innerHTML='<p class="upd-empty">No updates found.</p>';more.hidden=true;return;}
+    var html='',last='';
+    list.slice(0,shown).forEach(function(it){
+      var g=group(it.date);
+      if(g!==last){html+='<div class="upd-group">'+esc(g)+'</div>';last=g;}
+      var label={code:'CODES',guide:'GUIDE',wiki:'WIKI'}[it.type];
+      html+='<a class="upd-item" href="'+esc(link(it.url))+'">'+
+        '<img class="upd-thumb" loading="lazy" src="'+esc(it.img)+'" alt="" onerror="this.style.visibility=\'hidden\'">'+
+        '<div class="upd-body"><p class="upd-title">'+esc(it.title)+'</p>'+
+        '<div class="upd-meta"><span class="upd-badge '+it.type+'">'+label+'</span>'+it.note+'</div></div>'+
+        '<span class="upd-date">'+fmt(it.date)+'</span><span class="upd-arrow">›</span></a>';
+    });
+    feed.innerHTML=html;
+    more.hidden=list.length<=shown;
+  }
+
+  Promise.all([get('data/games.json'),get('data/game-guides.json'),get('data/wiki.json')]).then(function(r){
+    (r[0]||[]).forEach(function(g){
+      var d=parseDate(g.lastupdate); if(!d) return;
+      var n=g.activeCodes, note=(n!=null)?'<span class="upd-active">'+n+' active code'+(n==1?'':'s')+'</span>':'';
+      items.push({type:'code',title:g.name+' Codes',url:g.url,img:g.image,date:d,note:note||'Codes updated'});
+    });
+    (r[1]||[]).forEach(function(g){
+      var d=parseDate(g.releaseDate); if(!d) return;
+      items.push({type:'guide',title:g.title,url:g.link,img:g.thumbnail,date:d,note:esc(g.category||'New guide')});
+    });
+    (r[2]||[]).forEach(function(g){
+      var d=parseDate(g.lastupdated); if(!d) return;
+      items.push({type:'wiki',title:g.name+' Wiki',url:g.url,img:g.image,date:d,note:'Wiki updated'});
+    });
+    items.forEach(function(it){ if(it.date>today) it.date=new Date(today); });
+    items.sort(function(a,b){return b.date-a.date || a.title.localeCompare(b.title);});
+    var week=items.filter(function(it){return (today-it.date)/864e5<7;}).length;
+    document.getElementById('updWeek').textContent=week;
+    document.getElementById('updGames').textContent=(r[0]||[]).length;
+    if(items[0]) document.getElementById('updLast').textContent=fmt(items[0].date);
+    render();
+  });
+
+  document.querySelectorAll('.upd-tab').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.upd-tab').forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active'); filter=b.getAttribute('data-f'); shown=STEP; render();
+    });
+  });
+  document.getElementById('updSearch').addEventListener('input',function(e){query=e.target.value.trim().toLowerCase();shown=STEP;render();});
+  document.getElementById('updMore').addEventListener('click',function(){shown+=STEP;render();});
+})();
+</script>
+
+</main>
+
+<!-- FOOTER — ROOT PATHS (nasa root tayo, walang ) -->
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-left">
+      <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
+      <p class="footer-desc">
+        Bloxburst is a Roblox fan site featuring game codes, promo codes, wiki guides, tier lists, and tips for popular Roblox games. Find working codes, learn how to redeem them, and get help whenever something isn't working.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="updates">Updates</a>
+      <a href="pages/guides">Game Guides</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Codes</h4>
+      <a href="pages/gamecode">Game Codes</a>
+      <a href="promo/promo-latest-codes">Promo Codes</a>
+      <a href="promo/promo-how-to-redeem">How to Redeem</a>
+      <a href="promo/promo-troubleshoot">Troubleshooting</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>More</h4>
+      <a href="Terms-and-Condition/about">About Us</a>
+      <a href="Terms-and-Condition/faq">FAQ</a>
+      <a href="Terms-and-Condition/contactus">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Policies</h4>
+      <a href="Terms-and-Condition/terms">Terms of Use</a>
+      <a href="Terms-and-Condition/privacy">Privacy Policy</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-meta">v2.0.0 • Powered by Bloxburst</div>
+    <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
+  </div>
+</footer>
+
+
+<script>
+  window.addEventListener('load', function() {
+    const dropdowns = [
+      { dropId: 'guidesDropdown', btnId: 'guidesBtn' },
+      { dropId: 'codesDropdown',  btnId: 'codesBtn'  },
+      { dropId: 'moreDropdown',   btnId: 'moreBtn'   },
+    ];
+
+    function closeAllDropdowns() {
+      dropdowns.forEach(({ dropId }) => {
+        document.getElementById(dropId)?.classList.remove('active');
+        document.getElementById(dropId)?.classList.remove('open');
+      });
+    }
+
+    dropdowns.forEach(({ dropId, btnId }) => {
+      const btn  = document.getElementById(btnId);
+      const drop = document.getElementById(dropId);
+      if (!btn || !drop) return;
+      const newBtn = btn.cloneNode(true);
+      btn.parentNode.replaceChild(newBtn, btn);
+      newBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const isActive = drop.classList.contains('active') || drop.classList.contains('open');
+        closeAllDropdowns();
+        if (!isActive) {
+          drop.classList.add('active');
+          drop.classList.add('open');
+        }
+      });
+    });
+
+    const hamburgerBtn  = document.getElementById('hamburgerBtn');
+    const mobilePanel   = document.getElementById('mobilePanel');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    const mobileClose   = document.getElementById('mobileClose');
+
+    function openMobileMenu() {
+      mobilePanel?.classList.add('open');
+      mobileOverlay?.classList.add('open');
+      hamburgerBtn?.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileMenu() {
+      mobilePanel?.classList.remove('open');
+      mobileOverlay?.classList.remove('open');
+      hamburgerBtn?.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    if (hamburgerBtn) hamburgerBtn.addEventListener('click', openMobileMenu);
+    if (mobileClose)  mobileClose.addEventListener('click', closeMobileMenu);
+    if (mobileOverlay) mobileOverlay.addEventListener('click', closeMobileMenu);
+
+    document.addEventListener('click', function(e) {
+      const insidePanel     = mobilePanel?.contains(e.target);
+      const insideHamburger = hamburgerBtn?.contains(e.target);
+      if (!insidePanel && !insideHamburger) {
+        closeAllDropdowns();
+        closeMobileMenu();
+      }
+    });
+  });
+</script>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu-overlay" id="mobileOverlay"></div>
+<div class="mobile-menu-panel" id="mobilePanel">
+  <div class="mobile-menu-header">
+    <span>BLOXBURST <i class="bbi bbi-flame" aria-hidden="true"></i></span>
+    <button class="mobile-menu-close" id="mobileClose">✕</button>
+  </div>
+  <div class="mobile-menu-body">
+    <a href="/" class="mobile-nav-item"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+    <a href="updates" class="mobile-nav-item"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
+    <div class="mobile-nav-label">GUIDES</div>
+    <a href="pages/guides" class="mobile-nav-item purple"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
+    <div class="mobile-nav-label">CODES</div>
+    <a href="pages/gamecode" class="mobile-nav-item green"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+    <a href="promo/promo-latest-codes" class="mobile-nav-item green"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
+    <div class="mobile-nav-label">HELP</div>
+    <a href="promo/promo-how-to-redeem" class="mobile-nav-item"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i> How to Redeem</a>
+    <a href="promo/promo-troubleshoot" class="mobile-nav-item"><i class="bbi bbi-wrench" aria-hidden="true"></i> Troubleshoot</a>
+    <a href="Terms-and-Condition/faq" class="mobile-nav-item"><i class="bbi bbi-circle-help" aria-hidden="true"></i> FAQ</a>
+  </div>
+</div>
+
+</body>
+</html>

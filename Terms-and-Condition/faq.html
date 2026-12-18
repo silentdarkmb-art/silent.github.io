@@ -14,9 +14,9 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ELF86MPP23"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ELF86MPP23');</script>
   <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <script defer src="../script.js"></script>
+  <script defer src="../assets/js/script.js"></script>
 
   <!-- FAQ Schema for Google -->
   <script type="application/ld+json">
@@ -93,27 +93,26 @@
     .fcta-secondary:hover{background:rgba(255,255,255,0.13);transform:translateY(-2px);}
     @media(max-width:600px){.faq-cta{flex-direction:column;text-align:center;}.faq-cta-btns{justify-content:center;width:100%;}.fcta-btn{flex:1 1 130px;justify-content:center;}}
   </style>
+
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
 </head>
 <body class="subpage">
 
 <header class="main-header">
   <a href="../" class="logo"><img src="../Images/FinalLogo.png" alt="BLOXBURST" class="logo-img"></a>
-  <div class="header-search">
-    <div class="search-shell">
-      <input id="globalSearch" type="text" placeholder="🔍 Search Roblox Code" autocomplete="off">
-      <button class="clear-btn" type="button" onclick="clearGlobalSearch()">✕</button>
-      <div id="searchSuggestions" class="suggestions"></div>
-    </div>
-  </div>
   <div class="header-actions">
     <div class="nav-dropdown" id="codesDropdown">
-      <a href="../gamecode" class="mini-btn" id="codesBtn">Codes</a>
+      <a href="../pages/gamecode" class="mini-btn" id="codesBtn">Codes</a>
       <div class="nav-menu" id="codesMenu">
-        <a class="nav-item" href="../gamecode">Game Codes</a>
-        <a class="nav-item" href="../promo-latest-codes">Promo Codes</a>
+        <a class="nav-item" href="../pages/gamecode">Game Codes</a>
+        <a class="nav-item" href="../promo/promo-latest-codes">Promo Codes</a>
       </div>
     </div>
-    <a href="../wiki" class="mini-btn">Wiki</a>
+    <a href="../pages/wiki" class="mini-btn">Wiki</a>
   </div>
 </header>
 
@@ -121,9 +120,9 @@
 <div class="faq-wrap">
 
   <div class="faq-hero">
-    <h1>❓ Frequently Asked Questions</h1>
+    <h1><i class="bbi bbi-circle-help" aria-hidden="true"></i> Frequently Asked Questions</h1>
     <p>Everything you need to know about BLOXBURST, Roblox codes, and how the site works.</p>
-    <span class="faq-count-badge">✅ 23 Questions Answered</span>
+    <span class="faq-count-badge"><i class="bbi bbi-circle-check" aria-hidden="true"></i> 23 Questions Answered</span>
   </div>
 
   <!-- ABOUT BLOXBURST -->
@@ -169,7 +168,7 @@
 
   <div class="faq-item-new">
     <button class="faq-q" onclick="toggleFaqNew(this)">How do I redeem a Roblox promo code? <span class="faq-icon">+</span></button>
-    <div class="faq-a">Promo codes are different from in-game codes. To redeem a promo code, visit <a href="https://www.roblox.com/redeem" target="_blank" rel="noopener">roblox.com/redeem</a>, log in to your Roblox account, enter the promo code in the field provided, and click Redeem. Promo codes give free avatar clothing and accessories, not in-game items. You can find current promo codes on our <a href="../promo-latest-codes">Promo Codes page</a>.</div>
+    <div class="faq-a">Promo codes are different from in-game codes. To redeem a promo code, visit <a href="https://www.roblox.com/redeem" target="_blank" rel="noopener">roblox.com/redeem</a>, log in to your Roblox account, enter the promo code in the field provided, and click Redeem. Promo codes give free avatar clothing and accessories, not in-game items. You can find current promo codes on our <a href="../promo/promo-latest-codes">Promo Codes page</a>.</div>
   </div>
 
   <div class="faq-item-new">
@@ -194,7 +193,7 @@
 
   <div class="faq-item-new">
     <button class="faq-q" onclick="toggleFaqNew(this)">What games does BLOXBURST cover? <span class="faq-icon">+</span></button>
-    <div class="faq-a">We cover a wide range of popular Roblox games that have active code systems. Our <a href="../gamecode">Game Codes page</a> is organized alphabetically so you can quickly find the game you are looking for. We are constantly adding new games — if your game is not listed, contact us and we may add it.</div>
+    <div class="faq-a">We cover a wide range of popular Roblox games that have active code systems. Our <a href="../pages/gamecode">Game Codes page</a> is organized alphabetically so you can quickly find the game you are looking for. We are constantly adding new games — if your game is not listed, contact us and we may add it.</div>
   </div>
 
   <div class="faq-item-new">
@@ -250,18 +249,18 @@
 
   <div class="faq-item-new">
     <button class="faq-q" onclick="toggleFaqNew(this)">Are there codes for Roblox promo items like accessories? <span class="faq-icon">+</span></button>
-    <div class="faq-a">Yes! Roblox periodically releases official promo codes through partnerships and events. These codes unlock free avatar clothing and accessories, redeemable at <a href="https://www.roblox.com/redeem" target="_blank" rel="noopener">roblox.com/redeem</a>. You can find all current and recent Roblox promo codes on our <a href="../promo-latest-codes">Promo Codes page</a>. We update it whenever new promo codes are officially announced.</div>
+    <div class="faq-a">Yes! Roblox periodically releases official promo codes through partnerships and events. These codes unlock free avatar clothing and accessories, redeemable at <a href="https://www.roblox.com/redeem" target="_blank" rel="noopener">roblox.com/redeem</a>. You can find all current and recent Roblox promo codes on our <a href="../promo/promo-latest-codes">Promo Codes page</a>. We update it whenever new promo codes are officially announced.</div>
   </div>
 
   <!-- CTA -->
   <div class="faq-cta">
     <div class="faq-cta-text">
-      <h3>Still have questions? 🙋</h3>
+      <h3>Still have questions? <i class="bbi bbi-hand" aria-hidden="true"></i></h3>
       <p>Can't find the answer you need? Contact us directly — we respond within 24–48 hours.</p>
     </div>
     <div class="faq-cta-btns">
-      <a class="fcta-btn fcta-primary" href="contactus">📬 Contact Us</a>
-      <a class="fcta-btn fcta-secondary" href="../gamecode">🎮 Browse Codes</a>
+      <a class="fcta-btn fcta-primary" href="contactus"><i class="bbi bbi-mailbox" aria-hidden="true"></i> Contact Us</a>
+      <a class="fcta-btn fcta-secondary" href="../pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Browse Codes</a>
     </div>
   </div>
 
@@ -271,15 +270,15 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-left">
-      <div class="footer-logo">BLOXBURST🔥</div>
+      <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
       <p class="footer-desc">Bloxburst is a Roblox fan site with game codes, promo codes, wiki guides, and tips for popular Roblox games. Find codes, learn how to redeem them, and get help when something's not working.</p>
     </div>
-    <div class="footer-col"><h4>Navigation</h4><a href="../gamecode">Game Codes</a><a href="../promo-latest-codes">Promo Codes</a><a href="../wiki">Wiki</a></div>
+    <div class="footer-col"><h4>Navigation</h4><a href="../pages/gamecode">Game Codes</a><a href="../promo/promo-latest-codes">Promo Codes</a><a href="../pages/wiki">Wiki</a></div>
     <div class="footer-col"><h4>More</h4><a href="../Terms-and-Condition/about">About Us</a><a href="../Terms-and-Condition/faq">FAQ</a><a href="../Terms-and-Condition/contactus">Contact Us</a></div>
     <div class="footer-col"><h4>Policies</h4><a href="../Terms-and-Condition/terms">Terms of Use</a><a href="../Terms-and-Condition/privacy">Privacy Policy</a></div>
   </div>
   <div class="footer-bottom">
-    <div class="footer-meta">v1.0.0 • Powered by Zenken</div>
+    <div class="footer-meta">v1.0.0 • Powered by Bloxburst</div>
     <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
   </div>
 </footer>

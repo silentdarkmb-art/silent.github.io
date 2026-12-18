@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Game Guides - Bloxburst | Roblox Tips, Tricks & Tutorials</title>
+  <meta name="description" content="Browse all Roblox game guides on Bloxburst. Find tips, tricks, tutorials, and strategies to level up faster, redeem codes, and dominate your favorite games!">
+  <meta name="keywords" content="Roblox game guides, Roblox tips, Roblox tricks, Roblox tutorials, Bloxburst guides, how to play Roblox, Roblox strategies">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bloxburst.com/pages/guides" />
+  <meta name="author" content="BLOXBURST">
+  <meta name="language" content="en">
+  <meta name="revisit-after" content="3 days">
+
+  <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+
+  <link rel="stylesheet" href="../assets/css/game-guides/guides-page.css" />
+
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
+</head>
+
+<body>
+<main class="page">
+
+  <!-- HEADER -->
+  <div class="index-header-wrap">
+    <a href="/" class="top-text-link" aria-label="BLOXBURST Home">
+      <img src="../Images/FinalLogo.png" alt="BLOXBURST" class="logo-img" fetchpriority="high">
+    </a>
+    <div class="top-nav">
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="/" class="nav-box nav-link"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+        <a href="../updates" class="nav-box nav-link"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
+
+        <div class="nav-dropdown" id="guidesDropdown">
+          <a href="../pages/guides" class="mini-btn" id="guidesBtn"><i class="bbi bbi-book-open" aria-hidden="true"></i> Guides <span class="dropdown-arrow">▼</span></a>
+          <div class="nav-menu" id="guidesMenu">
+            <a class="nav-item" href="../pages/guides"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown" id="codesDropdown">
+          <a href="../pages/gamecode" class="mini-btn" id="codesBtn"><i class="bbi bbi-gift" aria-hidden="true"></i> Codes <span class="dropdown-arrow">▼</span></a>
+          <div class="nav-menu" id="codesMenu">
+            <a class="nav-item" href="../pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+            <a class="nav-item" href="../promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="wiki-hero">
+    <h1><i class="bbi bbi-library" aria-hidden="true"></i> BLOXBURST Game Guides</h1>
+    <p>
+      Step-by-step walkthroughs, pro strategies, and hidden secrets to help you master your favorite Roblox games faster.
+    </p>
+  </div>
+
+  <br>
+
+  <div class="games-search-wrap">
+    <div class="games-search-box">
+      <span><i class="bbi bbi-search" aria-hidden="true"></i></span>
+      <input type="text" placeholder="Search game guides..." id="gameGuideSearch" autocomplete="off">
+      <div id="guideSuggestions" class="suggestions" aria-label="Guide Suggestions"></div>
+    </div>
+  </div>
+
+  <div class="wiki-section-head">
+    <h2><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Games with Guides</h2>
+    <div class="wiki-section-line"></div>
+    <span class="games-count-inline">Showing <span id="gamesCount">0</span> guides</span>
+  </div>
+
+  <div id="gamesLoading" class="games-loading"><i class="bbi bbi-hourglass" aria-hidden="true"></i> Loading guides...</div>
+  <div class="games-grid" id="gamesGrid" style="display: none;"></div>
+  <div id="gamesNoResult" class="games-no-result" style="display: none;"><i class="bbi bbi-search" aria-hidden="true"></i> No guides found. Try a different keyword!</div>
+
+  <div class="wiki-section-head">
+    <h2><i class="bbi bbi-target" aria-hidden="true"></i> Pro Gaming Tips</h2>
+    <div class="wiki-section-line"></div>
+  </div>
+
+  <div class="wiki-tips">
+    <div class="wiki-tip-card">
+      <div class="wiki-tip-icon"><i class="bbi bbi-chart-column" aria-hidden="true"></i></div>
+      <h3>Master the Basics First</h3>
+      <p>Don't rush to endgame content. Focus on understanding core mechanics, optimal stat builds, and efficient farming routes before tackling advanced strategies.</p>
+    </div>
+    <div class="wiki-tip-card">
+      <div class="wiki-tip-icon"><i class="bbi bbi-zap" aria-hidden="true"></i></div>
+      <h3>Optimize Your Grinding</h3>
+      <p>Use AFK farming spots, server hopping, and multipliers wisely. The right farming location can 10x your progression speed compared to random grinding.</p>
+    </div>
+    <div class="wiki-tip-card">
+      <div class="wiki-tip-icon"><i class="bbi bbi-gift" aria-hidden="true"></i></div>
+      <h3>Redeem Codes Daily</h3>
+      <p>Most games offer free rewards through codes. Check our codes page regularly for gems, boosts, and exclusive items that accelerate your progress.</p>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER — ROOT PATHS (nasa root tayo, walang ../) -->
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-left">
+      <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
+      <p class="footer-desc">
+        Bloxburst is a Roblox fan site featuring game codes, promo codes, wiki guides, tier lists, and tips for popular Roblox games. Find working codes, learn how to redeem them, and get help whenever something isn't working.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="../updates">Updates</a>
+      <a href="../pages/guides">Game Guides</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Codes</h4>
+      <a href="../pages/gamecode">Game Codes</a>
+      <a href="../promo/promo-latest-codes">Promo Codes</a>
+      <a href="../promo/promo-how-to-redeem">How to Redeem</a>
+      <a href="../promo/promo-troubleshoot">Troubleshooting</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>More</h4>
+      <a href="../Terms-and-Condition/about">About Us</a>
+      <a href="../Terms-and-Condition/faq">FAQ</a>
+      <a href="../Terms-and-Condition/contactus">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Policies</h4>
+      <a href="../Terms-and-Condition/terms">Terms of Use</a>
+      <a href="../Terms-and-Condition/privacy">Privacy Policy</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-meta">v2.0.0 • Powered by Bloxburst</div>
+    <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
+  </div>
+</footer>
+
+<script src="../assets/js/script.js"></script>
+
+<script>
+  let GAME_GUIDES = [];
+
+  async function loadGameGuides() {
+    try {
+      const response = await fetch('../data/game-guides.json?v=' + Date.now(), { cache: 'no-store' });
+      if (!response.ok) throw new Error('Failed to load game-guides.json');
+      GAME_GUIDES = await response.json();
+      renderGames(GAME_GUIDES);
+    } catch (error) {
+      console.error('Error loading guides:', error);
+      document.getElementById('gamesLoading').innerHTML = '❌ Failed to load guides. Make sure game-guides.json exists.';
+      document.getElementById('gamesLoading').style.color = '#ff4757';
+    }
+  }
+
+  function renderGames(list) {
+    const grid  = document.getElementById('gamesGrid');
+    const load  = document.getElementById('gamesLoading');
+    const noRes = document.getElementById('gamesNoResult');
+    const count = document.getElementById('gamesCount');
+
+    load.style.display = 'none';
+    grid.style.display = 'grid';
+    grid.innerHTML = '';
+
+    if (list.length === 0) {
+      grid.style.display = 'none';
+      noRes.style.display = 'block';
+      count.textContent = '0';
+      return;
+    }
+
+    noRes.style.display = 'none';
+    count.textContent = list.length;
+
+    list.forEach(g => {
+      grid.innerHTML += `
+        <a class="game-guide-card" href="${g.link ? '../' + g.link : '#'}">
+          <div class="game-guide-img">
+            <img src="../${g.thumbnail || 'Images/FinalLogo.png'}" alt="${g.title}" style="width:100%; height:100%; object-fit:cover;">
+            <span class="game-guide-diff">${g.releaseDate || 'N/A'}</span>
+          </div>
+          <div class="game-guide-info">
+            <span class="game-guide-tag">${(g.category || 'Guide').toUpperCase()}</span>
+            <h3>${g.title || 'Untitled Game'}</h3>
+            <p>${g.description || g.desc || 'No description available.'}</p>
+            <div class="game-guide-read">
+              <span>Read Guide ➜</span>
+              <span class="game-guide-time">⏱️ ${g.readTime || 'N/A'}</span>
+            </div>
+          </div>
+        </a>
+      `;
+    });
+  }
+
+  function matchGuides(query) {
+    const q = (query || '').toLowerCase().trim();
+    if (!q) return GAME_GUIDES;
+    return GAME_GUIDES.filter(g =>
+      (g.title       && g.title.toLowerCase().includes(q)) ||
+      (g.description && g.description.toLowerCase().includes(q)) ||
+      (g.desc        && g.desc.toLowerCase().includes(q)) ||
+      (g.category    && g.category.toLowerCase().includes(q)) ||
+      (g.tags        && g.tags.some(tag => tag.toLowerCase().includes(q)))
+    );
+  }
+
+  function filterGames(query) {
+    renderGames(matchGuides(query));
+  }
+
+  // ── Search suggestions dropdown (kapareho ng sa Game Codes) ──
+  function closeGuideSuggestions() {
+    const box = document.getElementById('guideSuggestions');
+    if (box) { box.classList.remove('show'); box.innerHTML = ''; }
+  }
+
+  function showGuideSuggestions(query) {
+    const box = document.getElementById('guideSuggestions');
+    if (!box) return;
+    if (!(query || '').trim()) return closeGuideSuggestions();
+    const list = matchGuides(query).slice(0, 6);
+    box.innerHTML = '';
+    if (!list.length) {
+      box.innerHTML = '<div class="suggestion-empty">No guides found.</div>';
+    } else {
+      list.forEach(g => {
+        const item = document.createElement('div');
+        item.className = 'suggestion-item';
+        item.innerHTML = `
+          <img class="suggestion-thumb" src="../${g.thumbnail || 'Images/FinalLogo.png'}" alt="${g.title || ''}" loading="lazy">
+          <div class="suggestion-text">
+            <div class="suggestion-title">${g.title || 'Untitled Guide'}</div>
+            <div class="suggestion-sub">${g.category || 'Guide'} · ${g.readTime || ''} read</div>
+          </div>
+          <div class="suggestion-pill">Read</div>`;
+        item.addEventListener('click', () => { if (g.link) window.location.href = (window.bbLocalUrl || String)('../' + g.link); });
+        box.appendChild(item);
+      });
+    }
+    box.classList.add('show');
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    loadGameGuides();
+    const searchInput = document.getElementById('gameGuideSearch');
+    if (searchInput) {
+      searchInput.addEventListener('input', function() {
+        filterGames(this.value);
+        showGuideSuggestions(this.value);
+      });
+      searchInput.addEventListener('focus', function() { if (this.value.trim()) showGuideSuggestions(this.value); });
+      searchInput.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') {
+          const first = matchGuides(this.value)[0];
+          if (this.value.trim() && first && first.link) { e.preventDefault(); window.location.href = (window.bbLocalUrl || String)('../' + first.link); }
+        }
+        if (e.key === 'Escape') closeGuideSuggestions();
+      });
+      document.addEventListener('click', function(e) {
+        const shell = searchInput.closest('.games-search-box');
+        if (shell && !shell.contains(e.target)) closeGuideSuggestions();
+      });
+    }
+  });
+</script>
+
+<script>
+  window.addEventListener('load', function() {
+    const dropdowns = [
+      { dropId: 'guidesDropdown', btnId: 'guidesBtn' },
+      { dropId: 'codesDropdown',  btnId: 'codesBtn'  },
+      { dropId: 'moreDropdown',   btnId: 'moreBtn'   },
+    ];
+
+    function closeAllDropdowns() {
+      dropdowns.forEach(({ dropId }) => {
+        document.getElementById(dropId)?.classList.remove('active');
+        document.getElementById(dropId)?.classList.remove('open');
+      });
+    }
+
+    dropdowns.forEach(({ dropId, btnId }) => {
+      const btn  = document.getElementById(btnId);
+      const drop = document.getElementById(dropId);
+      if (!btn || !drop) return;
+      const newBtn = btn.cloneNode(true);
+      btn.parentNode.replaceChild(newBtn, btn);
+      newBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const isActive = drop.classList.contains('active') || drop.classList.contains('open');
+        closeAllDropdowns();
+        if (!isActive) {
+          drop.classList.add('active');
+          drop.classList.add('open');
+        }
+      });
+    });
+
+    const hamburgerBtn  = document.getElementById('hamburgerBtn');
+    const mobilePanel   = document.getElementById('mobilePanel');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    const mobileClose   = document.getElementById('mobileClose');
+
+    function openMobileMenu() {
+      mobilePanel?.classList.add('open');
+      mobileOverlay?.classList.add('open');
+      hamburgerBtn?.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileMenu() {
+      mobilePanel?.classList.remove('open');
+      mobileOverlay?.classList.remove('open');
+      hamburgerBtn?.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    if (hamburgerBtn) hamburgerBtn.addEventListener('click', openMobileMenu);
+    if (mobileClose)  mobileClose.addEventListener('click', closeMobileMenu);
+    if (mobileOverlay) mobileOverlay.addEventListener('click', closeMobileMenu);
+
+    document.addEventListener('click', function(e) {
+      const insidePanel     = mobilePanel?.contains(e.target);
+      const insideHamburger = hamburgerBtn?.contains(e.target);
+      if (!insidePanel && !insideHamburger) {
+        closeAllDropdowns();
+        closeMobileMenu();
+      }
+    });
+  });
+</script>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu-overlay" id="mobileOverlay"></div>
+<div class="mobile-menu-panel" id="mobilePanel">
+  <div class="mobile-menu-header">
+    <span>BLOXBURST <i class="bbi bbi-flame" aria-hidden="true"></i></span>
+    <button class="mobile-menu-close" id="mobileClose">✕</button>
+  </div>
+  <div class="mobile-menu-body">
+    <a href="/" class="mobile-nav-item"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+    <a href="../updates" class="mobile-nav-item"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
+    <div class="mobile-nav-label">GUIDES</div>
+    <a href="../pages/guides" class="mobile-nav-item purple"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
+    <div class="mobile-nav-label">CODES</div>
+    <a href="../pages/gamecode" class="mobile-nav-item green"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+    <a href="../promo/promo-latest-codes" class="mobile-nav-item green"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
+    <div class="mobile-nav-label">HELP</div>
+    <a href="../promo/promo-how-to-redeem" class="mobile-nav-item"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i> How to Redeem</a>
+    <a href="../promo/promo-troubleshoot" class="mobile-nav-item"><i class="bbi bbi-wrench" aria-hidden="true"></i> Troubleshoot</a>
+    <a href="../Terms-and-Condition/faq" class="mobile-nav-item"><i class="bbi bbi-circle-help" aria-hidden="true"></i> FAQ</a>
+  </div>
+</div>
+
+</body>
+</html>

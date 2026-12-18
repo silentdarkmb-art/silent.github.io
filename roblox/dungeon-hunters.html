@@ -100,7 +100,7 @@
             "@type": "ListItem",
             "position": 2,
             "name": "Roblox Codes",
-            "item": "https://bloxburst.com/gamecode"
+            "item": "https://bloxburst.com/pages/gamecode"
           },
           {
             "@type": "ListItem",
@@ -185,7 +185,7 @@
   </script>
 
   <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap" rel="stylesheet">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ELF86MPP23"></script>
@@ -196,350 +196,15 @@
     gtag('config', 'G-ELF86MPP23', { 'anonymize_ip': true });
   </script>
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    body { overflow-x: hidden; }
-    img  { max-width: 100%; height: auto; display: block; }
+  <link rel="stylesheet" href="../assets/css/game-codes/game-codes-v2.css" />
+  <link rel="stylesheet" href="../assets/css/game-codes/pages/dungeon-hunters.css" />
 
-    body.subpage .main-header .header-search {
-      position: absolute !important;
-      left: 50% !important;
-      top: 50% !important;
-      transform: translate(-50%, -50%) !important;
-      width: min(520px, 55vw) !important;
-      z-index: 20 !important;
-    }
-    .header-search #searchSuggestions.suggestions {
-      position: absolute !important;
-      top: calc(100% + 8px) !important;
-      left: 0 !important; right: 0 !important;
-      width: 100% !important;
-      max-height: 320px !important;
-      overflow-y: auto !important;
-      overflow-x: hidden !important;
-      z-index: 99999 !important;
-      border-radius: 16px !important;
-      border: 1px solid rgba(255,255,255,0.10) !important;
-      box-shadow: 0 0 0 1px rgba(125,92,255,0.15), 0 24px 60px rgba(0,0,0,0.55) !important;
-    }
-    .header-search #searchSuggestions.suggestions::-webkit-scrollbar { width: 4px; }
-    .header-search #searchSuggestions.suggestions::-webkit-scrollbar-thumb { background: rgba(125,92,255,0.4); border-radius: 4px; }
-
-    /* SOCIAL SHARE */
-    .share-bar { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin:14px 0; }
-    .share-btn { display:inline-flex; align-items:center; gap:6px; padding:8px 16px; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; transition:opacity 0.2s,transform 0.15s; cursor:pointer; border:none; }
-    .share-btn:hover { opacity:0.85; transform:translateY(-1px); }
-    .share-btn.twitter  { background:#1da1f2; color:#fff; }
-    .share-btn.facebook { background:#1877f2; color:#fff; }
-    .share-btn.copy-link { background:rgba(255,255,255,0.1); color:#fff; border:1px solid rgba(255,255,255,0.2); }
-    .share-btn.copy-link.copied { background:rgba(0,230,118,0.15); border-color:#00e676; color:#00e676; }
-
-    /* CODE CARDS */
-    .codes-list { display:flex; flex-direction:column; gap:10px; padding:12px; }
-    .code-card { display:flex; align-items:center; gap:10px; padding:12px 14px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); border-left:3px solid #00e676; flex-wrap:wrap; transition:background 0.2s; }
-    .code-card:hover { background:rgba(255,255,255,0.09); }
-    .code-card.new { border-left:3px solid #00e676; }
-    .code-card.expired { opacity:0.5; border-left:3px solid #ff4444; }
-    .copy-btn { background:linear-gradient(135deg,#6f00ff,#c400ff); color:#fff; border:none; padding:7px 16px; border-radius:8px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; transition:opacity 0.2s,transform 0.15s; flex-shrink:0; }
-    .copy-btn:hover { opacity:0.85; transform:scale(1.04); }
-    .copy-btn.copied { background:#00c853; }
-    .copy-btn.expired-btn { background:rgba(255,255,255,0.08); color:rgba(255,255,255,0.3); cursor:not-allowed; }
-    .code-text { font-family:'Courier New',monospace; font-size:13px; font-weight:800; color:#fff; letter-spacing:0.5px; flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-    .new-badge { background:#00e676; color:#000; font-size:9px; font-weight:800; padding:3px 7px; border-radius:20px; flex-shrink:0; }
-    .code-desc { font-size:11px; color:rgba(255,255,255,0.5); width:100%; margin-top:-4px; padding-left:2px; }
-
-    /* ══ MORE CONTENT ══ */
-    .more-section { margin:48px 0 30px; }
-    .more-section-head { display:flex; align-items:center; gap:16px; margin-bottom:28px; }
-    .more-divider-line { flex:1; height:1px; background:linear-gradient(90deg,transparent,rgba(125,92,255,0.5),rgba(0,255,136,0.3),transparent); }
-    .more-divider-label { display:flex; align-items:center; gap:10px; background:linear-gradient(135deg,rgba(125,92,255,0.15),rgba(0,255,136,0.08)); border:1px solid rgba(125,92,255,0.28); border-radius:999px; padding:8px 20px; white-space:nowrap; }
-    .more-text { font-family:'Fredoka',sans-serif; font-size:18px; font-weight:700; background:linear-gradient(135deg,#fff 30%,rgba(200,185,255,0.95) 65%,#00ff88); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; letter-spacing:1px; }
-    .more-fire { font-size:18px; }
-    .more-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .more-card { display:flex; align-items:center; gap:14px; padding:14px 16px; border-radius:18px; background:linear-gradient(135deg,rgba(21,26,77,0.88),rgba(15,20,60,0.80)); border:1px solid rgba(255,255,255,0.07); text-decoration:none; color:#fff; transition:all 0.25s cubic-bezier(0.22,1,0.36,1); position:relative; overflow:hidden; }
-    .more-card::after { content:''; position:absolute; bottom:0; left:0; right:0; height:2px; background:linear-gradient(90deg,#7d5cff,#00ff88); transform:scaleX(0); transform-origin:left; transition:transform 0.3s ease; }
-    .more-card:hover { transform:translateY(-5px); border-color:rgba(125,92,255,0.28); box-shadow:0 18px 45px rgba(0,0,0,0.45); }
-    .more-card:hover::after { transform:scaleX(1); }
-    .more-card img { width:54px; height:54px; border-radius:12px; object-fit:cover; flex-shrink:0; transition:transform 0.25s ease; }
-    .more-card:hover img { transform:scale(1.08) rotate(-2deg); }
-    .more-info h3 { font-size:13px; font-weight:800; color:#fff; line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-
-    /* WIKI CARDS */
-    .wiki-inline-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; align-items:stretch; }
-    .wiki-inline-grid a { text-decoration:none; display:flex; }
-    .wiki-inline-card { background:rgba(255,255,255,0.06); border-radius:12px; padding:14px; display:flex; flex-direction:column; width:100%; transition:background 0.2s; }
-    .wiki-inline-card:hover { background:rgba(255,255,255,0.1); }
-    .wiki-inline-card p { flex:1; }
-
-    /* IMAGE GALLERY */
-    #imageGallery { display:flex; flex-wrap:wrap; gap:16px; justify-content:center; margin:20px 0; }
-    #imageGallery .gallery-item { display:flex; flex-direction:column; align-items:center; gap:8px; width:100%; max-width:600px; }
-    #imageGallery .gallery-item img { width:100%; border-radius:14px; cursor:zoom-in; box-shadow:0 4px 20px rgba(0,0,0,0.4); transition:transform 0.2s; }
-    #imageGallery .gallery-item img:hover { transform:scale(1.02); }
-    #imageGallery .gallery-caption { font-size:12px; color:rgba(255,255,255,0.45); }
-    #bannerLightbox { display:none; position:fixed; top:0 !important; left:0 !important; right:0 !important; bottom:0 !important; width:100vw !important; height:100vh !important; margin:0 !important; padding:0 !important; background:rgba(0,0,0,0.92); z-index:999999; flex-direction:column; cursor:zoom-out; box-sizing:border-box; transform:none !important; }
-    #bannerLightbox.open { display:flex; align-items:center; justify-content:center; }
-    #lightboxInner { position:relative; display:flex; flex-direction:column; align-items:center; max-width:min(88vw,800px); max-height:88vh; cursor:default; }
-    #lightboxImg { display:block; width:100%; height:auto; max-height:78vh; object-fit:contain; border-radius:12px; box-shadow:0 8px 40px rgba(0,0,0,0.7); }
-    #lightboxCaption { margin-top:12px; color:rgba(255,255,255,0.75); font-size:13px; text-align:center; }
-    #lightboxClose { position:fixed; top:20px; right:28px; color:white; font-size:18px; cursor:pointer; background:rgba(40,40,60,0.95); border:2px solid rgba(255,255,255,0.2); width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; transition:background 0.2s; z-index:1000000; }
-    #lightboxClose:hover { background:rgba(255,68,68,0.8); border-color:rgba(255,68,68,0.6); }
-
-    /* ══ SECTION LABELS ══ */
-    .section-label { display:flex; align-items:center; gap:8px; font-size:12px; font-weight:900; letter-spacing:1.5px; text-transform:uppercase; color:rgba(255,159,67,0.9); margin-bottom:14px; max-width:900px; margin-left:auto; margin-right:auto; }
-    .section-label::before { content:''; width:28px; height:2px; background:linear-gradient(90deg,#ff9f43,transparent); border-radius:2px; flex-shrink:0; }
-
-    /* ══ CENTER ALL SECTIONS ══ */
-    .sub-main { display:flex !important; flex-direction:column !important; align-items:center !important; width:100% !important; box-sizing:border-box !important; }
-    .sub-main > *, .sub-main .about-premium, .sub-main .rewards-premium, .sub-main .find-premium, .sub-main .debug-premium, .sub-main .tips-premium, .sub-main .section-label, .sub-main .redeem-section, .sub-main #imageGallery, .sub-main .more-section, .sub-main .wiki-section-inline { width:100% !important; max-width:900px !important; box-sizing:border-box !important; }
-    .sub-main .sub-content { width:100% !important; max-width:900px !important; box-sizing:border-box !important; }
-
-    /* ══ ABOUT CARD ══ */
-    .about-premium { background:linear-gradient(145deg,rgba(21,26,77,0.92),rgba(28,34,102,0.85)); border:1px solid rgba(255,255,255,0.08); border-radius:24px; padding:32px; backdrop-filter:blur(12px); box-shadow:0 24px 60px rgba(0,0,0,0.4); position:relative; overflow:hidden; margin-bottom:12px; }
-    .about-premium::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,#7d5cff,#00ff88); }
-    .about-premium h2 { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; color:#fff; margin-bottom:6px; }
-    .about-premium .about-sub { font-size:12px; color:rgba(255,255,255,0.45); font-weight:600; margin-bottom:16px; }
-    .about-premium > p { font-size:14px; color:rgba(255,255,255,0.72); line-height:1.8; margin-bottom:20px; }
-    .about-premium .about-cols { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-    .about-premium .about-col-card { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.09); border-radius:16px; padding:18px; }
-    .about-premium .about-col-card h3 { font-size:14px; font-weight:800; color:#fff; margin-bottom:8px; }
-    .about-premium .about-col-card p { font-size:13px; color:rgba(255,255,255,0.62); line-height:1.65; }
-
-    /* ══ REWARDS CARD ══ */
-    .rewards-premium { background:linear-gradient(145deg,rgba(21,26,77,0.92),rgba(28,34,102,0.85)); border:1px solid rgba(255,255,255,0.08); border-radius:24px; padding:32px; backdrop-filter:blur(12px); box-shadow:0 24px 60px rgba(0,0,0,0.4); position:relative; overflow:hidden; margin-bottom:12px; }
-    .rewards-premium::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,#ff6432,#ff9f43,#ffd700); }
-    .rewards-premium h2 { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; color:#fff; margin-bottom:6px; }
-    .rewards-premium .rewards-sub { font-size:12px; color:rgba(255,255,255,0.45); margin-bottom:20px; font-weight:600; }
-    .rewards-grid-new { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-    .reward-card-new { background:rgba(21,26,77,0.7); border:1px solid rgba(255,255,255,0.07); border-radius:18px; padding:18px 20px; position:relative; overflow:hidden; transition:all 0.25s ease; }
-    .reward-card-new::before { content:''; position:absolute; top:0; left:0; bottom:0; width:3px; background:var(--rc,#7d5cff); }
-    .reward-card-new:hover { transform:translateY(-3px); border-color:rgba(255,255,255,0.14); box-shadow:0 12px 35px rgba(0,0,0,0.3); }
-    .reward-card-new .rc-icon { font-size:22px; margin-bottom:8px; }
-    .reward-card-new h3 { font-size:14px; font-weight:800; color:#fff; margin-bottom:6px; }
-    .reward-card-new p { font-size:12px; color:rgba(255,255,255,0.58); line-height:1.6; }
-    .rc-tag { display:inline-block; font-size:10px; font-weight:900; padding:3px 9px; border-radius:999px; background:rgba(125,92,255,0.18); border:1px solid rgba(125,92,255,0.35); color:rgba(200,185,255,0.9); margin-top:8px; }
-
-    /* ══ FIND CODES CARD ══ */
-    .find-premium { background:linear-gradient(145deg,rgba(21,26,77,0.92),rgba(28,34,102,0.85)); border:1px solid rgba(255,255,255,0.08); border-radius:24px; padding:32px; backdrop-filter:blur(12px); box-shadow:0 24px 60px rgba(0,0,0,0.4); position:relative; overflow:hidden; margin-bottom:12px; }
-    .find-premium::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,#00c8ff,#7d5cff); }
-    .find-premium h2 { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; color:#fff; margin-bottom:6px; }
-    .find-premium .find-sub { font-size:12px; color:rgba(255,255,255,0.45); margin-bottom:20px; font-weight:600; }
-    .find-list { display:flex; flex-direction:column; gap:10px; }
-    .find-item { display:grid; grid-template-columns:220px 16px 1fr; align-items:center; gap:0 10px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.07); border-radius:14px; padding:14px 16px; font-size:13px; color:rgba(255,255,255,0.72); line-height:1.65; transition:background 0.2s; }
-    .find-item:hover { background:rgba(255,255,255,0.07); }
-    .find-item strong { color:#fff; display:block; }
-    .find-item .fi-dash { color:rgba(255,255,255,0.35); text-align:center; }
-    .find-item .fi-desc { color:rgba(255,255,255,0.72); }
-    @media (max-width:580px) { .find-item { grid-template-columns:1fr; } .find-item .fi-dash { display:none; } }
-
-    /* ══ DEBUG / TROUBLESHOOT CARD ══ */
-    .debug-premium { background:linear-gradient(145deg,rgba(21,26,77,0.92),rgba(28,34,102,0.85)); border:1px solid rgba(255,255,255,0.08); border-radius:24px; padding:32px; backdrop-filter:blur(12px); box-shadow:0 24px 60px rgba(0,0,0,0.4); position:relative; overflow:hidden; margin-bottom:12px; }
-    .debug-premium::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,#ff4444,#ff9f43); }
-    .debug-premium h2 { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; color:#fff; margin-bottom:6px; }
-    .debug-premium .debug-sub { font-size:12px; color:rgba(255,255,255,0.45); margin-bottom:20px; font-weight:600; }
-    .prob-grid-new { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
-    .prob-card-new { background:rgba(21,26,77,0.7); border:1px solid rgba(255,255,255,0.07); border-radius:18px; padding:18px; position:relative; overflow:hidden; transition:all 0.25s ease; }
-    .prob-card-new::before { content:''; position:absolute; top:0; left:0; bottom:0; width:3px; background:var(--pc,#ff6432); }
-    .prob-card-new:hover { transform:translateY(-3px); box-shadow:0 12px 35px rgba(0,0,0,0.3); }
-    .prob-card-new .pc-icon { font-size:22px; margin-bottom:8px; }
-    .prob-card-new h3 { font-size:14px; font-weight:800; color:#fff; margin-bottom:5px; }
-    .prob-card-new p { font-size:12px; color:rgba(255,255,255,0.58); line-height:1.6; }
-    .debug-tip-new { display:flex; align-items:flex-start; gap:10px; padding:16px 18px; background:rgba(0,255,136,0.06); border:1px solid rgba(0,255,136,0.22); border-left:3px solid #00ff88; border-radius:14px; font-size:13px; color:rgba(255,255,255,0.85); line-height:1.65; }
-    .debug-tip-new a { color:#00ff88; font-weight:700; text-decoration:none; }
-    .debug-tip-new a:hover { text-decoration:underline; }
-
-    /* ══ TIPS / STEPS CARD ══ */
-    .tips-premium { background:linear-gradient(145deg,rgba(21,26,77,0.92),rgba(28,34,102,0.85)); border:1px solid rgba(255,255,255,0.08); border-radius:24px; padding:32px; backdrop-filter:blur(12px); box-shadow:0 24px 60px rgba(0,0,0,0.4); position:relative; overflow:hidden; margin-bottom:12px; }
-    .tips-premium::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,#ffd700,#00ff88); }
-    .tips-premium h2 { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; color:#fff; margin-bottom:6px; }
-    .tips-premium .tips-sub { font-size:12px; color:rgba(255,255,255,0.45); margin-bottom:28px; font-weight:600; }
-    .tips-steps { display:flex; flex-direction:column; gap:0; position:relative; }
-    .tips-steps::before { content:''; position:absolute; left:21px; top:43px; bottom:43px; width:2px; background:linear-gradient(180deg,#ffd700 0%,#00ff88 100%); border-radius:2px; }
-    .tips-step-row { display:flex; align-items:flex-start; gap:18px; padding:12px 0; }
-    .tips-step-circle { width:44px; height:44px; border-radius:50%; flex-shrink:0; background:linear-gradient(135deg,rgba(255,215,0,0.2),rgba(0,255,136,0.1)); border:2px solid rgba(255,215,0,0.45); display:flex; align-items:center; justify-content:center; font-size:18px; font-weight:900; color:rgba(255,230,100,0.95); position:relative; z-index:2; transition:all 0.25s ease; }
-    .tips-step-row:hover .tips-step-circle { background:linear-gradient(135deg,rgba(255,215,0,0.5),rgba(0,255,136,0.25)); border-color:#00ff88; color:#00ff88; box-shadow:0 0 18px rgba(0,255,136,0.25); transform:scale(1.1); }
-    .tips-step-body { flex:1; padding-top:10px; }
-    .tips-step-body strong { display:block; font-size:14px; font-weight:900; color:#fff; margin-bottom:3px; }
-    .tips-step-body p { font-size:13px; color:rgba(255,255,255,0.58); line-height:1.6; }
-
-    @media (max-width:768px) {
-      
-      .rewards-grid-new, .prob-grid-new, .about-premium .about-cols { grid-template-columns:1fr !important; }
-      .about-premium, .rewards-premium, .find-premium, .debug-premium, .tips-premium { padding:20px 16px !important; border-radius:16px !important; }
-    }
-    
-
-    /* ══ VIEW MORE BUTTON ══ */
-    .view-more-wrap { text-align:center; padding:10px 12px 14px; }
-    .view-more-btn { background:linear-gradient(135deg,rgba(111,0,255,0.18),rgba(196,0,255,0.12)); border:1px solid rgba(125,92,255,0.35); color:rgba(200,185,255,0.9); padding:10px 24px; border-radius:999px; font-size:13px; font-weight:700; cursor:pointer; transition:all 0.2s ease; letter-spacing:0.3px; }
-    .view-more-btn:hover { background:linear-gradient(135deg,rgba(111,0,255,0.35),rgba(196,0,255,0.25)); border-color:rgba(125,92,255,0.6); color:#fff; transform:translateY(-1px); box-shadow:0 6px 20px rgba(125,92,255,0.25); }
-    .view-more-btn.expired-vm { background:linear-gradient(135deg,rgba(255,68,68,0.12),rgba(255,100,50,0.08)); border-color:rgba(255,68,68,0.30); color:rgba(255,180,180,0.85); }
-    .view-more-btn.expired-vm:hover { background:linear-gradient(135deg,rgba(255,68,68,0.28),rgba(255,100,50,0.18)); border-color:rgba(255,68,68,0.55); color:#fff; box-shadow:0 6px 20px rgba(255,68,68,0.2); }
-    .vm-count { opacity:0.7; font-weight:600; margin-left:4px; }
-    /* Dropdown Arrow */
-.dropdown-arrow {
-  font-size: 9px;
-  margin-left: 4px;
-  transition: transform 0.3s ease;
-  display: inline-block;
-}
-.nav-dropdown.active .dropdown-arrow {
-  transform: rotate(180deg);
-}
-
-/* Dropdown Menu */
-.nav-menu {
-  position: absolute;
-  top: calc(100% + 8px);
-  left: 50%;
-  transform: translateX(-50%);
-  background: linear-gradient(135deg, #1a1f4d, #252b6b);
-  border: 1px solid rgba(125,92,255,0.3);
-  border-radius: 12px;
-  padding: 8px;
-  min-width: 160px;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateX(-50%) translateY(-10px);
-  transition: all 0.3s ease;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
-  z-index: 100;
-}
-.nav-dropdown.active .nav-menu {
-  opacity: 1;
-  visibility: visible;
-  transform: translateX(-50%) translateY(0);
-}
-.nav-item {
-  display: block;
-  padding: 10px 16px;
-  color: rgba(255,255,255,0.9);
-  text-decoration: none;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 600;
-  transition: all 0.2s ease;
-  margin: 4px 0;
-  text-align: center;
-}
-.nav-item:hover {
-  background: rgba(125,92,255,0.3);
-  color: #fff;
-}
-
-/* Mobile Button Fix - hindi siksikan */
-@media (max-width: 768px) {
-  .header-actions {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    gap: 8px !important;
-    width: 100% !important;
-  }
-  .nav-box, .mini-btn {
-    flex: 0 0 auto !important;
-    width: auto !important;
-    padding: 8px 14px !important;
-    font-size: 12px !important;
-    white-space: nowrap !important;
-  }
-  .nav-dropdown {
-    flex: 0 0 auto !important;
-    width: auto !important;
-  }
-}
-
-/* ── FIX LOGO SIZE ON SUBPAGES ── */
-.main-header .logo,
-.main-header .logo img {
-  max-width: 200px !important;
-  max-height: 200px !important;
-  width: auto !important;
-  height: auto !important;
-  object-fit: contain !important;
-}
-
-/* Make sure header has proper layout */
-.main-header {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  gap: 15px !important;
-  padding: 15px 20px !important;
-  flex-wrap: wrap !important;
-}
-
-/* Logo container */
-.main-header .logo {
-  flex-shrink: 0 !important;
-  z-index: 10 !important;
-}
-
-/* Search bar */
-.main-header .header-search {
-  order: 3 !important;
-  width: 100% !important;
-  max-width: 600px !important;
-  margin-top: 60px !important;
-  position: static !important;  /* Remove absolute positioning */
-  transform: none !important;    /* Remove transform centering */
-  left: auto !important;
-  top: auto !important;
-}
-
-/* Make sure header uses flexbox column on all screens */
-.main-header {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  gap: 15px !important;
-  padding: 15px 20px !important;
-  flex-wrap: wrap !important;
-  flex-direction: row !important;  /* Keep row for desktop */
-}
-
-/* Navigation buttons */
-.main-header .header-actions {
-  order: 2 !important;
-  display: flex !important;
-  gap: 10px !important;
-  flex-wrap: wrap !important;
-  justify-content: center !important;
-}
-
-/* Logo stays first */
-.main-header .logo {
-  order: 1 !important;
-  flex-shrink: 0 !important;
-}
-
-/* Mobile adjustments */
-@media (max-width: 768px) {
-  .main-header {
-    flex-direction: column !important;
-    gap: 10px !important;
-    padding: 10px 15px !important;
-  }
-  
-  .main-header .logo,
-  .main-header .logo img {
-    max-width: 120px !important;
-    max-height: 60px !important;
-  }
-  
-  .main-header .header-search {
-    width: 100% !important;
-    max-width: 100% !important;
-    order: 3 !important;
-    margin-top: 10px !important;
-  }
-  
-  .main-header .header-actions {
-    width: 100% !important;
-    order: 2 !important;
-  }
-}
-  </style>
+  <link rel="stylesheet" href="../assets/css/comment.css" />
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
 </head>
 
 <body class="subpage">
@@ -562,26 +227,26 @@
   
   <!-- Navigation Buttons - adjusted paths -->
   <div class="header-actions">
-    <a href="../guides" class="nav-box nav-link">Guides</a>
+    <a href="../pages/guides" class="nav-box nav-link">Guides</a>
     
     <!-- Codes Dropdown -->
     <div class="nav-dropdown" id="codesDropdown">
       <button class="mini-btn" id="codesBtn">Codes <span class="dropdown-arrow">▼</span></button>
       <div class="nav-menu" id="codesMenu">
-        <a class="nav-item" href="../gamecode">Game Codes</a>
-        <a class="nav-item" href="../promo-latest-codes">Promo Codes</a>
+        <a class="nav-item" href="../pages/gamecode">Game Codes</a>
+        <a class="nav-item" href="../promo/promo-latest-codes">Promo Codes</a>
       </div>
     </div>
     
     <!-- Wiki Button -->
-    <a href="../wiki" class="nav-box nav-link">Wiki</a>
+    <a href="../pages/wiki" class="nav-box nav-link">Wiki</a>
     
     <!-- More Dropdown -->
     <div class="nav-dropdown" id="moreDropdown">
       <button class="mini-btn" id="moreBtn">More <span class="dropdown-arrow">▼</span></button>
       <div class="nav-menu" id="moreMenu">
-        <a class="nav-item" href="../guides">Game Calculator</a>
-        <a class="nav-item" href="../wiki">Roblox Outfit</a>
+        <a class="nav-item" href="../pages/guides">Game Calculator</a>
+        <a class="nav-item" href="../pages/wiki">Roblox Outfit</a>
       </div>
     </div>
   </div>
@@ -592,7 +257,7 @@
   <h1 class="sub-title">Dungeon Hunters Codes</h1>
 
   <div class="update-floating">
-    🕒 <strong>Update:</strong> Checked for new Dungeon Hunters codes
+    <i class="bbi bbi-clock" aria-hidden="true"></i> <strong>Update:</strong> Checked for new Dungeon Hunters codes
     <span class="update-date">March 20, 2026</span>
   </div>
 
@@ -626,148 +291,148 @@
           <button class="copy-btn">Copy</button>
           <span class="code-text">Dc_!20000</span>
           <span class="new-badge">NEW</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card new" data-code="200K_liKEs">
           <button class="copy-btn">Copy</button>
           <span class="code-text">200K_liKEs</span>
           <span class="new-badge">NEW</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card new" data-code="Dc_15000!">
           <button class="copy-btn">Copy</button>
           <span class="code-text">Dc_15000!</span>
           <span class="new-badge">NEW</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="120kLIKes">
           <button class="copy-btn">Copy</button>
           <span class="code-text">120kLIKes</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="Dc_!10000!">
           <button class="copy-btn">Copy</button>
           <span class="code-text">Dc_!10000!</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="dC_!9000">
           <button class="copy-btn">Copy</button>
           <span class="code-text">dC_!9000</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_!8000">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_!8000</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_7000!">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_7000!</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="k25lIkES">
           <button class="copy-btn">Copy</button>
           <span class="code-text">k25lIkES</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="50liKeS_k">
           <button class="copy-btn">Copy</button>
           <span class="code-text">50liKeS_k</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <!-- hidden beyond first 10 -->
         <div class="code-card" data-code="DC_6000!" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_6000!</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_5000!" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_5000!</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="Dc_4000!" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">Dc_4000!</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="Dc!_3000" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">Dc!_3000</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_2000" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_2000</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="12K_LiKes" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">12K_LiKes</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_100" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_100</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_500" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_500</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_1000" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_1000</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="DC_join" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">DC_join</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="5K_lIKes" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">5K_lIKes</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="NEW" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">NEW</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="100liKES" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">100liKES</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
         <div class="code-card" data-code="1K_LiKes" style="display:none;">
           <button class="copy-btn">Copy</button>
           <span class="code-text">1K_LiKes</span>
-          <span class="code-desc">– Redeem For 💎 100 Gems</span>
+          <span class="code-desc">– Redeem For <i class="bbi bbi-gem" aria-hidden="true"></i> 100 Gems</span>
         </div>
 
       </div><!-- end #activeList -->
@@ -815,7 +480,7 @@
       <li>Click the <strong>OK</strong> button to instantly receive your free Gems.</li>
     </ol>
     <div class="code-note" style="text-align:center;">
-      💬 <strong>Code not working? Let us know in the comments so we can update the list!</strong>
+      <i class="bbi bbi-message-circle" aria-hidden="true"></i> <strong>Code not working? Let us know in the comments so we can update the list!</strong>
     </div>
   </section>
 
@@ -849,7 +514,7 @@
   </script>
 
   <!-- about dungeon hunters -->
-  <div class="section-label" style="margin-top:28px;">✨ About the Game</div>
+  <div class="section-label" style="margin-top:28px;"><i class="bbi bbi-sparkles" aria-hidden="true"></i> About the Game</div>
   <div class="about-premium">
     <h2>About Dungeon Hunters</h2>
     <div class="about-sub">Developed by The Evac Syndicate • Dungeon-crawling action RPG on Roblox</div>
@@ -860,31 +525,31 @@
   </div>
 
   <!-- what do codes give you -->
-  <div class="section-label">🎁 Rewards</div>
+  <div class="section-label"><i class="bbi bbi-gift" aria-hidden="true"></i> Rewards</div>
   <div class="rewards-premium">
     <h2>What Do Codes Give You?</h2>
     <div class="rewards-sub">Free Gems used to summon weapon cases and upgrade your loadout</div>
     <div class="rewards-grid-new">
       <div class="reward-card-new" style="--rc:#7d5cff;">
-        <div class="rc-icon">💎</div>
+        <div class="rc-icon"><i class="bbi bbi-gem" aria-hidden="true"></i></div>
         <h3>Gems</h3>
         <p>Every active code in Dungeon Hunters awards 100 Gems upon redemption. Gems are the primary summoning currency used to open weapon cases, which drop weapons of varying rarities from common to legendary tier. Higher Gem totals increase your chances of pulling rarer, more powerful weapons during a summoning session. With 24 active codes currently available, redeeming all of them at once delivers a significant early-game Gem stack that can push several high-tier weapon summons without any additional grinding.</p>
         <span class="rc-tag">Summoning Currency</span>
       </div>
       <div class="reward-card-new" style="--rc:#ffd700;">
-        <div class="rc-icon">🗡️</div>
+        <div class="rc-icon"><i class="bbi bbi-sword" aria-hidden="true"></i></div>
         <h3>Weapon Cases</h3>
         <p>Gems from codes are spent opening weapon cases, which contain randomly rolled weapons at various rarity tiers. Each case pull has a chance to yield anything from a standard common weapon up to a rare or legendary drop depending on the case type and Gem investment. Players who stockpile Gems from codes before their first pull session have a meaningful advantage over those who enter summoning with only a small amount earned through regular play — the additional pulls translate directly into a better average starting loadout.</p>
         <span class="rc-tag">Gear Progression</span>
       </div>
       <div class="reward-card-new" style="--rc:#00e676;">
-        <div class="rc-icon">🏆</div>
+        <div class="rc-icon"><i class="bbi bbi-trophy" aria-hidden="true"></i></div>
         <h3>Early Progression Edge</h3>
         <p>Dungeon Hunters scales difficulty as new worlds unlock, making early gear quality a meaningful factor in how smoothly the first several hours of play progress. Players who redeem all active codes before entering their first summoning session begin with a substantially larger Gem pool than those who skip codes, which compresses the grind required to reach a functional mid-tier loadout. Each additional 100 Gems from a code represents one more weapon pull opportunity that does not require clearing additional dungeon floors.</p>
         <span class="rc-tag">Skip the Grind</span>
       </div>
       <div class="reward-card-new" style="--rc:#ff6432;">
-        <div class="rc-icon">🔮</div>
+        <div class="rc-icon"><i class="bbi bbi-sparkle" aria-hidden="true"></i></div>
         <h3>Enchantments</h3>
         <p>Beyond weapons, Gems support the game's enchantment system, where players can apply or upgrade enchantments on their equipped gear to enhance combat performance across dungeon runs. Enchanting requires Gems in addition to raw weapon drops, meaning the Gem income from active codes contributes not just to weapon acquisition but also to the ongoing enchantment loop that keeps gear competitive as world difficulty increases. Maintaining a Gem reserve through regular code redemption helps sustain both summoning and enchanting without interruption.</p>
         <span class="rc-tag">Gear Enhancement</span>
@@ -893,64 +558,64 @@
   </div>
 
   <!-- how to find new codes -->
-  <div class="section-label">🔍 Find Codes</div>
+  <div class="section-label"><i class="bbi bbi-search" aria-hidden="true"></i> Find Codes</div>
   <div class="find-premium">
     <h2>How to Find New Dungeon Hunters Codes</h2>
     <div class="find-sub">Never miss a Dungeon Hunters code drop again</div>
     <div class="find-list">
-      <div class="find-item"><strong>📌 Bookmark BLOXBURST</strong><span class="fi-dash">—</span><span class="fi-desc">BLOXBURST cross-checks multiple verified sources and updates this page as soon as a new Dungeon Hunters code is confirmed active or an existing one is found to be expired. No account needed — checking this page takes seconds and keeps you ahead of every milestone drop without sorting through announcements manually.</span></div>
-      <div class="find-item"><strong>💬 Join the Official Discord</strong><span class="fi-dash">—</span><span class="fi-desc">The dedicated codes channel inside the official Discord is where new codes appear first, directly from the developer. Enabling notifications on that channel means you see each new milestone code the moment it posts — usually before it appears anywhere else. The Discord also contains an announcements channel for major game updates that sometimes accompany new code releases.</span></div>
-      <div class="find-item"><strong>👥 Join The Evac Syndicate Roblox Group</strong><span class="fi-dash">—</span><span class="fi-desc">The developer occasionally posts group announcements alongside milestone achievements. Joining takes moments and keeps you connected to a secondary announcement channel outside Discord — useful for catching any group-exclusive drops or update posts that do not get cross-posted to other platforms.</span></div>
-      <div class="find-item"><strong>🎯 Watch for Discord and Likes milestones</strong><span class="fi-dash">—</span><span class="fi-desc">Every existing Dungeon Hunters code has been tied to a Discord member milestone or a Roblox Likes milestone. Tracking the current member and like counts inside the game's Discord and Roblox page lets you anticipate when the next code is close — the developer typically drops a code within a short window of each milestone being crossed.</span></div>
-      <div class="find-item"><strong>⚡ Redeem all codes before your first summoning session</strong><span class="fi-dash">—</span><span class="fi-desc">Since all active codes award Gems and Gems are spent on weapon cases, redeeming the full active list before opening any cases maximizes your starting Gem pool and your first batch of weapon pulls. Redeeming codes mid-progression is still useful, but the compounding value of a large early Gem stack going into your first summoning session is significantly higher than trickling codes in over time.</span></div>
+      <div class="find-item"><strong><i class="bbi bbi-pin" aria-hidden="true"></i> Bookmark BLOXBURST</strong><span class="fi-dash">—</span><span class="fi-desc">BLOXBURST cross-checks multiple verified sources and updates this page as soon as a new Dungeon Hunters code is confirmed active or an existing one is found to be expired. No account needed — checking this page takes seconds and keeps you ahead of every milestone drop without sorting through announcements manually.</span></div>
+      <div class="find-item"><strong><i class="bbi bbi-message-circle" aria-hidden="true"></i> Join the Official Discord</strong><span class="fi-dash">—</span><span class="fi-desc">The dedicated codes channel inside the official Discord is where new codes appear first, directly from the developer. Enabling notifications on that channel means you see each new milestone code the moment it posts — usually before it appears anywhere else. The Discord also contains an announcements channel for major game updates that sometimes accompany new code releases.</span></div>
+      <div class="find-item"><strong><i class="bbi bbi-users" aria-hidden="true"></i> Join The Evac Syndicate Roblox Group</strong><span class="fi-dash">—</span><span class="fi-desc">The developer occasionally posts group announcements alongside milestone achievements. Joining takes moments and keeps you connected to a secondary announcement channel outside Discord — useful for catching any group-exclusive drops or update posts that do not get cross-posted to other platforms.</span></div>
+      <div class="find-item"><strong><i class="bbi bbi-target" aria-hidden="true"></i> Watch for Discord and Likes milestones</strong><span class="fi-dash">—</span><span class="fi-desc">Every existing Dungeon Hunters code has been tied to a Discord member milestone or a Roblox Likes milestone. Tracking the current member and like counts inside the game's Discord and Roblox page lets you anticipate when the next code is close — the developer typically drops a code within a short window of each milestone being crossed.</span></div>
+      <div class="find-item"><strong><i class="bbi bbi-zap" aria-hidden="true"></i> Redeem all codes before your first summoning session</strong><span class="fi-dash">—</span><span class="fi-desc">Since all active codes award Gems and Gems are spent on weapon cases, redeeming the full active list before opening any cases maximizes your starting Gem pool and your first batch of weapon pulls. Redeeming codes mid-progression is still useful, but the compounding value of a large early Gem stack going into your first summoning session is significantly higher than trickling codes in over time.</span></div>
     </div>
   </div>
 
   <!-- why some codes don't work -->
-  <div class="section-label">⚠️ Troubleshoot</div>
+  <div class="section-label"><i class="bbi bbi-triangle-alert" aria-hidden="true"></i> Troubleshoot</div>
   <div class="debug-premium">
     <h2>Why Some Codes Don't Work</h2>
     <div class="debug-sub">Common issues &amp; how to fix them fast</div>
     <div class="prob-grid-new">
       <div class="prob-card-new" style="--pc:#ff6432;">
-        <div class="pc-icon">⏰</div>
+        <div class="pc-icon"><i class="bbi bbi-alarm-clock" aria-hidden="true"></i></div>
         <h3>Code Expired</h3>
         <p>Dungeon Hunters codes expire without advance notice. While active codes tend to have longer lifespans than many Roblox games — several of the current codes have remained active since early in the game's life — any code can be pulled at any time. If a code returns an invalid error that previously worked, it has almost certainly expired. BLOXBURST moves codes to the expired section as soon as expiry is confirmed on any verified source, so the active list here reflects the most current known status.</p>
       </div>
       <div class="prob-card-new" style="--pc:#ff9f43;">
-        <div class="pc-icon">🔡</div>
+        <div class="pc-icon"><i class="bbi bbi-case-lower" aria-hidden="true"></i></div>
         <h3>Case-Sensitive Input Error</h3>
         <p>All Dungeon Hunters codes are fully case-sensitive and many contain a deliberate mix of uppercase letters, lowercase letters, underscores, exclamation marks, and numbers in non-obvious positions. A single character in the wrong case is enough to trigger an invalid code error even if everything else is correct. Copy and paste directly from BLOXBURST using the Copy button on each card to eliminate this risk entirely, and check for accidental spaces before or after the code in the text box.</p>
       </div>
       <div class="prob-card-new" style="--pc:#ffd700;">
-        <div class="pc-icon">🔁</div>
+        <div class="pc-icon"><i class="bbi bbi-repeat" aria-hidden="true"></i></div>
         <h3>Already Redeemed</h3>
         <p>Every code in Dungeon Hunters is single-use per Roblox account. If the game returns a message that the code has already been claimed, the Gems were added to your account in a previous session — there is no way to redeem the same code a second time. With 24 active codes available, it is easy to lose track of which ones have already been used. Keeping a note of redeemed codes between sessions prevents repeat attempts on already-claimed rewards.</p>
       </div>
       <div class="prob-card-new" style="--pc:#7d5cff;">
-        <div class="pc-icon">🔧</div>
+        <div class="pc-icon"><i class="bbi bbi-wrench" aria-hidden="true"></i></div>
         <h3>Server Running Old Build</h3>
         <p>When a new code releases alongside an update, servers still running the previous version may not recognize it yet. If a freshly released code fails on the first attempt, exit Dungeon Hunters entirely and rejoin — this moves you to a server running the current build, which typically resolves the issue within an hour of each update going live. This is less common in Dungeon Hunters than in games with faster update cycles, but it can still occur immediately after a milestone code drops.</p>
       </div>
       <div class="prob-card-new" style="--pc:#00c896;">
-        <div class="pc-icon">📋</div>
+        <div class="pc-icon"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i></div>
         <h3>Source Conflict — Code Moved to Expired</h3>
         <p>Some codes visible on other tracking pages are listed as expired here because they have been flagged as inactive on at least one additional verified source. BLOXBURST moves any code with a conflict status to the expired section immediately — this includes codes marked as "Check" status, which are treated as expired by default under our conflict resolution policy. If a code listed elsewhere is shown as expired here, it has been confirmed inactive by multiple cross-references.</p>
       </div>
       <div class="prob-card-new" style="--pc:#00c8ff;">
-        <div class="pc-icon">⚙️</div>
+        <div class="pc-icon"><i class="bbi bbi-settings" aria-hidden="true"></i></div>
         <h3>Wrong Icon or Menu</h3>
         <p>Code redemption in Dungeon Hunters is accessed through the cogwheel icon in the top-right corner of the screen — not through any in-game NPC, shop, or separate codes button. Clicking anywhere else on the interface will not open the code entry box. Once the cogwheel is clicked, the Enter code text box appears and accepts input directly. Players who do not see the box after clicking the cogwheel should try restarting the game to clear any interface loading issues.</p>
       </div>
     </div>
     <div class="debug-tip-new">
-      <span style="font-size:16px;flex-shrink:0;">💡</span>
-      <span><strong>Still not working?</strong> Visit our <a href="../promo-troubleshoot">Promo Code Troubleshoot</a> page for a full list of fixes and solutions.</span>
+      <span style="font-size:16px;flex-shrink:0;"><i class="bbi bbi-lightbulb" aria-hidden="true"></i></span>
+      <span><strong>Still not working?</strong> Visit our <a href="../promo/promo-troubleshoot">Promo Code Troubleshoot</a> page for a full list of fixes and solutions.</span>
     </div>
   </div>
 
   <!-- beginner tips -->
-  <div class="section-label">⭐ Pro Tips</div>
+  <div class="section-label"><i class="bbi bbi-star" aria-hidden="true"></i> Pro Tips</div>
   <div class="tips-premium">
     <h2>Beginner Tips for Dungeon Hunters</h2>
     <div class="tips-sub">Clear harder dungeons faster and build a stronger loadout from the start</div>
@@ -1005,9 +670,9 @@
     <div class="more-section-head">
       <div class="more-divider-line"></div>
       <div class="more-divider-label">
-        <span class="more-fire">🎮</span>
+        <span class="more-fire"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span>
         <span class="more-text">More Games</span>
-        <span class="more-fire">🎮</span>
+        <span class="more-fire"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span>
       </div>
       <div class="more-divider-line"></div>
     </div>
@@ -1054,8 +719,8 @@
       </a>
     </div>
     <div style="text-align:center; margin-top:16px;">
-      <a href="../wiki" style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); color:#fff; text-decoration:none; padding:10px 22px; border-radius:30px; font-size:13px; font-weight:600;">
-        📚 Open Wiki
+      <a href="../pages/wiki" style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); color:#fff; text-decoration:none; padding:10px 22px; border-radius:30px; font-size:13px; font-weight:600;">
+        <i class="bbi bbi-library" aria-hidden="true"></i> Open Wiki
       </a>
     </div>
   </section>
@@ -1065,9 +730,9 @@
   <div class="more-section-head">
     <div class="more-divider-line"></div>
     <div class="more-divider-label">
-      <span class="more-fire">📖</span>
+      <span class="more-fire"><i class="bbi bbi-book-open" aria-hidden="true"></i></span>
       <span class="more-text">More Guides</span>
-      <span class="more-fire">📖</span>
+      <span class="more-fire"><i class="bbi bbi-book-open" aria-hidden="true"></i></span>
     </div>
     <div class="more-divider-line"></div>
   </div>
@@ -1078,7 +743,7 @@
 (function() {
   var grid = document.getElementById('moreGuidesGrid');
   if (!grid) return;
-  fetch('../game-guides.json?v=' + Date.now(), { cache: 'no-store' })
+  fetch('../data/game-guides.json?v=' + Date.now(), { cache: 'no-store' })
     .then(function(r) { return r.json(); })
     .then(function(data) {
       var seen = new Set();
@@ -1103,29 +768,29 @@
 </script>
 
   <!-- comment form -->
-  <section style="max-width:900px; margin:20px auto 0; background:rgba(255,255,255,0.04); border-radius:16px; padding:20px 14px;">
-    <h2 style="font-family:'Fredoka',sans-serif; font-size:18px; color:#fff; margin-bottom:4px;">💬 Leave a Comment</h2>
-    <p style="font-size:12px; color:rgba(255,255,255,0.45); margin-bottom:14px;">Have a question or feedback? Send it to us!</p>
-    <form action="https://formspree.io/f/mojnpjgd" method="POST" id="commentForm">
-      <div style="margin-bottom:12px;">
-        <label style="font-size:12px; color:rgba(255,255,255,0.6); display:block; margin-bottom:5px;">Your Name</label>
-        <input type="text" name="name" placeholder="Enter your name" required style="width:100%; padding:10px 14px; border-radius:9px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.07); color:#fff; font-size:13px; outline:none;">
-      </div>
-      <div style="margin-bottom:12px;">
-        <label style="font-size:12px; color:rgba(255,255,255,0.6); display:block; margin-bottom:5px;">Your Email</label>
-        <input type="email" name="email" placeholder="Enter your email" required style="width:100%; padding:10px 14px; border-radius:9px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.07); color:#fff; font-size:13px; outline:none;">
-      </div>
-      <div style="margin-bottom:16px;">
-        <label style="font-size:12px; color:rgba(255,255,255,0.6); display:block; margin-bottom:5px;">Your Comment</label>
-        <textarea name="message" placeholder="Write your comment here..." required rows="4" style="width:100%; padding:10px 14px; border-radius:9px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.07); color:#fff; font-size:13px; outline:none; resize:vertical;"></textarea>
-      </div>
-      <button type="submit" style="background:linear-gradient(90deg,#6f00ff,#c400ff); color:#fff; border:none; padding:12px 28px; border-radius:999px; font-size:14px; font-weight:700; cursor:pointer; width:100%;">
-        Send Comment 🚀
-      </button>
-    </form>
-    <div id="successMsg" style="display:none; margin-top:14px; background:rgba(0,230,118,0.1); border:1px solid rgba(0,230,136,0.3); border-radius:10px; padding:12px; text-align:center; color:#00e676; font-size:13px; font-weight:600;">
-      ✅ Comment sent! Thank you for your feedback!
+  <section class="bb-comment">
+    <div class="bb-comment-head">
+      <h2><span><i class="bbi bbi-message-circle" aria-hidden="true"></i></span><span>Leave a Comment</span></h2>
+      <p>Have a question or feedback? Send it to us!</p>
     </div>
+    <form action="https://formspree.io/f/mojnpjgd" method="POST" id="commentForm">
+      <div class="bb-comment-row">
+        <div class="bb-comment-field">
+          <label for="cName">Your Name</label>
+          <input type="text" id="cName" name="name" placeholder="Enter your name" required>
+        </div>
+        <div class="bb-comment-field">
+          <label for="cEmail">Your Email</label>
+          <input type="email" id="cEmail" name="email" placeholder="Enter your email" required>
+        </div>
+      </div>
+      <div class="bb-comment-field full">
+        <label for="cMessage">Your Comment</label>
+        <textarea id="cMessage" name="message" placeholder="Write your comment here..." required rows="5"></textarea>
+      </div>
+      <button type="submit" class="bb-comment-btn">Send Comment <i class="bbi bbi-rocket" aria-hidden="true"></i></button>
+    </form>
+    <div id="successMsg" class="bb-comment-success" style="display:none;"><i class="bbi bbi-circle-check" aria-hidden="true"></i> Comment sent! Thank you for your feedback!</div>
   </section>
   <script>
     const form = document.getElementById('commentForm');
@@ -1144,17 +809,17 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-left">
-      <div class="footer-logo">BLOXBURST🔥</div>
+      <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
       <p class="footer-desc">
         Bloxburst is a Roblox fan site with game codes, promo codes, wiki guides, and tips for popular Roblox games. Find codes, learn how to redeem them, and get help when something's not working.
       </p>
     </div>
     <div class="footer-col">
       <h4>Navigation</h4>
-      <a href="../guides">Guides</a>
-      <a href="../gamecode">Game Codes</a>
-      <a href="../promo-latest-codes">Promo Codes</a>
-      <a href="../wiki">Wiki</a>
+      <a href="../pages/guides">Guides</a>
+      <a href="../pages/gamecode">Game Codes</a>
+      <a href="../promo/promo-latest-codes">Promo Codes</a>
+      <a href="../pages/wiki">Wiki</a>
     </div>
     <div class="footer-col">
       <h4>More</h4>
@@ -1169,7 +834,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="footer-meta">v1.0.0 • Powered by Zenken</div>
+    <div class="footer-meta">v1.0.0 • Powered by Bloxburst</div>
     <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
   </div>
 </footer>
@@ -1183,7 +848,7 @@
   </div>
 </div>
 
-<script src="../script.js"></script>
+<script src="../assets/js/script.js"></script>
 
 <script>
 (function() {

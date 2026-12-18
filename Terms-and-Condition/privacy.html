@@ -14,9 +14,9 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ELF86MPP23"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ELF86MPP23');</script>
   <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <script defer src="../script.js"></script>
+  <script defer src="../assets/js/script.js"></script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -284,6 +284,12 @@
     @media (max-width:1100px) { .footer-inner { grid-template-columns:1fr 1fr !important; gap:40px !important; } }
     @media (max-width:650px)  { .footer-inner { grid-template-columns:1fr !important; gap:24px !important; } }
   </style>
+
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
 </head>
 <body class="subpage">
 
@@ -292,42 +298,35 @@
   <a href="../" class="logo">
     <img src="../Images/FinalLogo.png" alt="BLOXBURST" class="logo-img">
   </a>
-  <div class="header-search">
-    <div class="search-shell">
-      <input id="globalSearch" type="text" placeholder="Search Roblox Code" autocomplete="off">
-      <button class="clear-btn" type="button" onclick="clearGlobalSearch()">✕</button>
-      <div id="searchSuggestions" class="suggestions"></div>
-    </div>
-  </div>
   <div class="header-actions">
     <div class="nav-dropdown" id="codesDropdown">
-      <a href="../gamecode" class="mini-btn" id="codesBtn">Codes</a>
+      <a href="../pages/gamecode" class="mini-btn" id="codesBtn">Codes</a>
       <div class="nav-menu" id="codesMenu">
-        <a class="nav-item" href="../gamecode">Game Codes</a>
-        <a class="nav-item" href="../promo-latest-codes">Promo Codes</a>
+        <a class="nav-item" href="../pages/gamecode">Game Codes</a>
+        <a class="nav-item" href="../promo/promo-latest-codes">Promo Codes</a>
       </div>
     </div>
-    <a href="../wiki" class="mini-btn">Wiki</a>
+    <a href="../pages/wiki" class="mini-btn">Wiki</a>
   </div>
 </header>
 
 <!-- HERO -->
 <div class="policy-hero">
   <div class="hero-badge"><span class="hero-lock"></span>LEGAL · PRIVACY POLICY</div>
-  <h1>🔒 Privacy Policy</h1>
+  <h1><i class="bbi bbi-lock" aria-hidden="true"></i> Privacy Policy</h1>
   <p>This policy explains what information BLOXBURST collects, how it is used, and your rights as a visitor. We are fully transparent about our data practices.</p>
-  <span class="policy-date">🕒 Last Updated: February 25, 2026</span>
+  <span class="policy-date"><i class="bbi bbi-clock" aria-hidden="true"></i> Last Updated: February 25, 2026</span>
 </div>
 
 <!-- QUICK NAV -->
 <nav class="policy-nav">
-  <a href="#overview">📋 Overview</a>
-  <a href="#advertising">📢 Advertising</a>
-  <a href="#cookies">🍪 Cookies</a>
-  <a href="#thirdparty">🔗 Third Parties</a>
-  <a href="#rights">🌍 Your Rights</a>
-  <a href="#children">🧒 Children</a>
-  <a href="#contact">📬 Contact</a>
+  <a href="#overview"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i> Overview</a>
+  <a href="#advertising"><i class="bbi bbi-megaphone" aria-hidden="true"></i> Advertising</a>
+  <a href="#cookies"><i class="bbi bbi-cookie" aria-hidden="true"></i> Cookies</a>
+  <a href="#thirdparty"><i class="bbi bbi-link" aria-hidden="true"></i> Third Parties</a>
+  <a href="#rights"><i class="bbi bbi-globe" aria-hidden="true"></i> Your Rights</a>
+  <a href="#children"><i class="bbi bbi-user" aria-hidden="true"></i> Children</a>
+  <a href="#contact"><i class="bbi bbi-mailbox" aria-hidden="true"></i> Contact</a>
 </nav>
 
 <main>
@@ -335,17 +334,17 @@
 
   <div class="stat-row">
     <div class="stat-chip">
-      <div class="s-icon">🚫</div>
+      <div class="s-icon"><i class="bbi bbi-ban" aria-hidden="true"></i></div>
       <div class="s-val">Zero</div>
       <div class="s-lbl">Personal Data Sold</div>
     </div>
     <div class="stat-chip">
-      <div class="s-icon">🔐</div>
+      <div class="s-icon"><i class="bbi bbi-lock-keyhole" aria-hidden="true"></i></div>
       <div class="s-val">No Login</div>
       <div class="s-lbl">Required to Use Site</div>
     </div>
     <div class="stat-chip">
-      <div class="s-icon">⚡</div>
+      <div class="s-icon"><i class="bbi bbi-zap" aria-hidden="true"></i></div>
       <div class="s-val">48 hrs</div>
       <div class="s-lbl">Privacy Inquiry Response</div>
     </div>
@@ -355,7 +354,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#7d5cff,#00ff88);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(125,92,255,0.12);--ibd:rgba(125,92,255,0.25);">📋</div>
+      <div class="card-icon-box" style="--ibg:rgba(125,92,255,0.12);--ibd:rgba(125,92,255,0.25);"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i></div>
       <h2>Introduction</h2>
     </div>
     <p>BLOXBURST ("we", "our", or "us") operates the website at <strong>bloxburst.com</strong> — a free platform that helps Roblox players find verified, working game codes and guides. This Privacy Policy describes how we handle information when you visit our site.</p>
@@ -364,7 +363,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#00c8ff,#7d5cff);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(0,200,255,0.10);--ibd:rgba(0,200,255,0.22);">👤</div>
+      <div class="card-icon-box" style="--ibg:rgba(0,200,255,0.10);--ibd:rgba(0,200,255,0.22);"><i class="bbi bbi-user" aria-hidden="true"></i></div>
       <h2>Information We Collect</h2>
     </div>
     <p>BLOXBURST does <strong>not</strong> require users to register, log in, or provide personal information to use the site. However, certain technical information is automatically collected when you visit:</p>
@@ -381,7 +380,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#ff9f43,#ffd700);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(255,159,67,0.12);--ibd:rgba(255,159,67,0.25);">📢</div>
+      <div class="card-icon-box" style="--ibg:rgba(255,159,67,0.12);--ibd:rgba(255,159,67,0.25);"><i class="bbi bbi-megaphone" aria-hidden="true"></i></div>
       <h2>Google AdSense &amp; Advertising</h2>
     </div>
     <p>BLOXBURST uses <strong>Google AdSense</strong> to display third-party advertisements. Google AdSense uses cookies and similar tracking technologies to serve ads based on your previous visits to this and other websites (interest-based / personalized advertising).</p>
@@ -397,7 +396,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#22c55e,#00ff88);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(34,197,94,0.10);--ibd:rgba(34,197,94,0.22);">📈</div>
+      <div class="card-icon-box" style="--ibg:rgba(34,197,94,0.10);--ibd:rgba(34,197,94,0.22);"><i class="bbi bbi-trending-up" aria-hidden="true"></i></div>
       <h2>Analytics &amp; Traffic Data</h2>
     </div>
     <p>We use <strong>Google Analytics</strong> (by Google LLC) to collect anonymous data about how visitors use our website — which pages are visited, how long visitors stay, and where traffic comes from. This helps us improve the site experience.</p>
@@ -413,7 +412,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#f59e0b,#ff9f43);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(245,158,11,0.12);--ibd:rgba(245,158,11,0.25);">🍪</div>
+      <div class="card-icon-box" style="--ibg:rgba(245,158,11,0.12);--ibd:rgba(245,158,11,0.25);"><i class="bbi bbi-cookie" aria-hidden="true"></i></div>
       <h2>About Cookies</h2>
     </div>
     <p>Cookies are small text files stored on your device when you visit a website. They help websites remember preferences and understand how you interact with the content. Cookies cannot run programs or contain viruses.</p>
@@ -431,7 +430,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#a78bfa,#7d5cff);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(167,139,250,0.12);--ibd:rgba(167,139,250,0.25);">🔗</div>
+      <div class="card-icon-box" style="--ibg:rgba(167,139,250,0.12);--ibd:rgba(167,139,250,0.25);"><i class="bbi bbi-link" aria-hidden="true"></i></div>
       <h2>Third-Party Services</h2>
     </div>
     <p>BLOXBURST works with the following third-party providers that may independently collect and process data:</p>
@@ -444,7 +443,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#00c896,#22c55e);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(0,200,150,0.10);--ibd:rgba(0,200,150,0.22);">🛡️</div>
+      <div class="card-icon-box" style="--ibg:rgba(0,200,150,0.10);--ibd:rgba(0,200,150,0.22);"><i class="bbi bbi-shield" aria-hidden="true"></i></div>
       <h2>How We Use Your Information</h2>
     </div>
     <p>Any data collected — whether by us or through third-party tools — is used strictly to:</p>
@@ -459,7 +458,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#3b82f6,#00c8ff);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(59,130,246,0.10);--ibd:rgba(59,130,246,0.22);">🔐</div>
+      <div class="card-icon-box" style="--ibg:rgba(59,130,246,0.10);--ibd:rgba(59,130,246,0.22);"><i class="bbi bbi-lock-keyhole" aria-hidden="true"></i></div>
       <h2>Data Security</h2>
     </div>
     <p>We take reasonable and appropriate measures to protect any information processed through our website from unauthorized access, disclosure, alteration, or destruction, using industry-standard security practices.</p>
@@ -468,7 +467,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#f59e0b,#ff6432);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(245,158,11,0.12);--ibd:rgba(245,158,11,0.25);">⏳</div>
+      <div class="card-icon-box" style="--ibg:rgba(245,158,11,0.12);--ibd:rgba(245,158,11,0.25);"><i class="bbi bbi-hourglass" aria-hidden="true"></i></div>
       <h2>Data Retention</h2>
     </div>
     <p>BLOXBURST does not store personal data on its own servers beyond standard web server log files used for security and diagnostics — purged periodically.</p>
@@ -480,25 +479,25 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#00ff88,#22c55e);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(0,255,136,0.10);--ibd:rgba(0,255,136,0.22);">🌍</div>
+      <div class="card-icon-box" style="--ibg:rgba(0,255,136,0.10);--ibd:rgba(0,255,136,0.22);"><i class="bbi bbi-globe" aria-hidden="true"></i></div>
       <h2>Your Rights</h2>
     </div>
     <p>Depending on your location, you may have the following rights regarding your data:</p>
     <div class="rights-grid">
       <div class="right-card" style="--rc:#7d5cff;">
-        <h4>🇪🇺 GDPR (EU / EEA)</h4>
+        <h4><i class="bbi bbi-flag" aria-hidden="true"></i> GDPR (EU / EEA)</h4>
         <p>Right to access, correct, delete, or restrict processing of your data. Right to portability and to withdraw consent at any time.</p>
       </div>
       <div class="right-card" style="--rc:#ff9f43;">
-        <h4>🇺🇸 CCPA (California)</h4>
+        <h4><i class="bbi bbi-flag" aria-hidden="true"></i> CCPA (California)</h4>
         <p>Right to know what data is collected, request deletion, and opt out of sale. BLOXBURST does <em>not</em> sell personal information.</p>
       </div>
       <div class="right-card" style="--rc:#00ff88;">
-        <h4>🌐 All Users</h4>
+        <h4><i class="bbi bbi-globe" aria-hidden="true"></i> All Users</h4>
         <p>Opt out of personalized advertising and analytics at any time using the methods described in this policy.</p>
       </div>
       <div class="right-card" style="--rc:#00c8ff;">
-        <h4>📬 Contact Us</h4>
+        <h4><i class="bbi bbi-mailbox" aria-hidden="true"></i> Contact Us</h4>
         <p>Email us at any time to exercise your rights. We respond to all privacy-related inquiries within 48 hours.</p>
       </div>
     </div>
@@ -509,7 +508,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#f472b6,#a855f7);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(244,114,182,0.12);--ibd:rgba(244,114,182,0.25);">🧒</div>
+      <div class="card-icon-box" style="--ibg:rgba(244,114,182,0.12);--ibd:rgba(244,114,182,0.25);"><i class="bbi bbi-user" aria-hidden="true"></i></div>
       <h2>Children's Privacy (COPPA Compliance)</h2>
     </div>
     <p>BLOXBURST is a Roblox-focused website that may be visited by users under 13. We take children's privacy seriously and comply with the <strong>Children's Online Privacy Protection Act (COPPA)</strong>.</p>
@@ -522,7 +521,7 @@
 
   <div class="policy-card" style="--line: linear-gradient(90deg,#7d5cff,#a78bfa);">
     <div class="card-header">
-      <div class="card-icon-box" style="--ibg:rgba(125,92,255,0.12);--ibd:rgba(125,92,255,0.25);">🔄</div>
+      <div class="card-icon-box" style="--ibg:rgba(125,92,255,0.12);--ibd:rgba(125,92,255,0.25);"><i class="bbi bbi-refresh-cw" aria-hidden="true"></i></div>
       <h2>Changes to This Privacy Policy</h2>
     </div>
     <p>We may update this Privacy Policy at any time to reflect changes in our data practices, legal obligations, or third-party services. When we do, we will revise the "Last Updated" date at the top of this page.</p>
@@ -531,10 +530,10 @@
 
   <!-- CONTACT CTA -->
   <div class="contact-cta">
-    <h2>📬 Questions About Privacy?</h2>
+    <h2><i class="bbi bbi-mailbox" aria-hidden="true"></i> Questions About Privacy?</h2>
     <p>If you have any questions, concerns, data requests, or complaints related to this Privacy Policy, we're here to help. We aim to respond to all privacy-related inquiries within 48 hours.</p>
     <div class="contact-btns">
-      <a class="btn-primary" href="mailto:BloxburstOfficial@gmail.com">✉️ Email Us</a>
+      <a class="btn-primary" href="mailto:BloxburstOfficial@gmail.com"><i class="bbi bbi-mail" aria-hidden="true"></i> Email Us</a>
       <a class="btn-secondary" href="contactus">Contact Page</a>
     </div>
   </div>
@@ -547,16 +546,16 @@
   <div class="footer-inner">
 
     <div class="footer-left">
-      <div class="footer-logo">BLOXBURST🔥</div>
+      <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
       <p class="footer-desc">
         Bloxburst is a Roblox fan site with game codes, promo codes, wiki guides, and tips for popular Roblox games. Find codes, learn how to redeem them, and get help when something's not working.
       </p>
     </div>
       <div class="footer-col">
         <h4>Navigation</h4>
-        <a href="../gamecode">Game Codes</a>
-        <a href="../promo-latest-codes">Promo Codes</a>
-        <a href="../wiki">Wiki</a>
+        <a href="../pages/gamecode">Game Codes</a>
+        <a href="../promo/promo-latest-codes">Promo Codes</a>
+        <a href="../pages/wiki">Wiki</a>
       </div>
       <div class="footer-col">
         <h4>More</h4>
@@ -571,7 +570,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="footer-meta">v1.0.0 • Powered by Zenken</div>
+      <div class="footer-meta">v1.0.0 • Powered by Bloxburst</div>
       <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
     </div>
   </footer>

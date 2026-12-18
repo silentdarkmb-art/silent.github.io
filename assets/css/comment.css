@@ -1,0 +1,132 @@
+/* =====================================================
+   BLOXBURST — Comment Form (shared sa lahat ng page)
+   Baguhin dito ang design ng "Leave a Comment" box.
+   ===================================================== */
+
+.bb-comment {
+  width: calc(100% - 32px);
+  max-width: 640px;
+  margin: 48px auto 60px;
+  padding: 40px 40px 36px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 24px;
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  text-align: left;
+}
+.bb-comment *, .bb-comment *::before, .bb-comment *::after { box-sizing: border-box; }
+
+.bb-comment-head { margin-bottom: 28px; }
+.bb-comment-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+}
+.bb-comment-head p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.bb-comment-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.bb-comment-field { margin-bottom: 0; }
+.bb-comment-field.full { margin-bottom: 22px; }
+
+.bb-comment label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.bb-comment input,
+.bb-comment textarea {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 13px 16px;
+  border-radius: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+}
+.bb-comment textarea { min-height: 120px; resize: vertical; }
+.bb-comment input::placeholder,
+.bb-comment textarea::placeholder { color: rgba(255, 255, 255, 0.35); }
+.bb-comment input:focus,
+.bb-comment textarea:focus {
+  border-color: rgba(124, 92, 252, 0.45);
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 0 0 3px rgba(124, 92, 252, 0.1);
+}
+
+.bb-comment-btn {
+  display: block;
+  width: 100%;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.bb-comment-btn:hover {
+  background: linear-gradient(135deg, #8b5cf6, #b065fc);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(124, 58, 237, 0.35);
+}
+.bb-comment-btn:active { transform: translateY(0); }
+
+.bb-comment-success {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(0, 229, 160, 0.07);
+  border: 1px solid rgba(0, 229, 160, 0.2);
+  color: #00e5a0;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Para hindi masapawan ng page styles (hal. ".sub-main > *" sa mga game page) */
+.bb-comment.bb-comment {
+  width: calc(100% - 32px) !important;
+  max-width: 640px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  align-self: center !important;
+}
+
+@media (max-width: 600px) {
+  .bb-comment { padding: 28px 20px; margin: 28px auto 40px; border-radius: 18px; }
+  .bb-comment-row { grid-template-columns: 1fr; gap: 14px; }
+  .bb-comment-head h2 { font-size: 20px; }
+}

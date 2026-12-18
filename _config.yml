@@ -1,1 +1,12 @@
 permalink: pretty
+
+# Hindi ipa-publish sa GitHub Pages (pang-admin / local lang)
+exclude:
+  - tools/code-generator.html
+  - tools/code-searcher.html
+  - scripts/
+  - backup/
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - README.md

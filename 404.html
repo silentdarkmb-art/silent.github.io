@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Page Not Found - BLOXBURST</title>
+  <script>
+    // Redirect old URLs (bago ilipat sa folders) papunta sa bagong lokasyon.
+    (function () {
+      var MOVED = {
+        'gamecode': '/pages/gamecode',
+        'guides': '/pages/guides',
+        'wiki': '/pages/wiki',
+        'promo-latest-codes': '/promo/promo-latest-codes',
+        'promo-how-to-redeem': '/promo/promo-how-to-redeem',
+        'promo-troubleshoot': '/promo/promo-troubleshoot',
+        'slime-rng-calculator': '/tools/slime-rng-calculator'
+      };
+      var path = decodeURIComponent(location.pathname).replace(/^\/+|\/+$/g, '').replace(/\.html$/i, '').toLowerCase();
+      if (MOVED[path]) location.replace(MOVED[path] + location.search + location.hash);
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <style>
+    .nf { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 16px; padding: 40px 20px; color: #fff; }
+    .nf h1 { font-size: 64px; margin: 0; }
+    .nf a { color: #fff; padding: 10px 22px; border-radius: 12px; background: rgba(255,255,255,0.12); text-decoration: none; }
+  </style>
+
+  <link rel="stylesheet" href="/assets/css/icons.css" />
+  <script src="/assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="/assets/css/sidebar.css" />
+  <script src="/assets/js/sidebar.js"></script>
+</head>
+<body>
+  <main class="nf">
+    <h1>404</h1>
+    <p>Sorry, this page doesn't exist or has moved.</p>
+    <a href="/">Back to BLOXBURST Home</a>
+  </main>
+</body>
+</html>

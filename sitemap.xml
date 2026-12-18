@@ -9,19 +9,19 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://bloxburst.com/gamecode</loc>
+    <loc>https://bloxburst.com/pages/gamecode</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bloxburst.com/promo-latest-codes</loc>
+    <loc>https://bloxburst.com/promo/promo-latest-codes</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bloxburst.com/wiki</loc>
+    <loc>https://bloxburst.com/pages/wiki</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -173,7 +173,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bloxburst.com/roblox/animatromic-nights</loc>
+    <loc>https://bloxburst.com/roblox/animatronic-nights</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -390,7 +390,7 @@
   </url>
   <url>
     <loc>https://bloxburst.com/roblox/banana-eats</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -876,7 +876,7 @@
   </url>
   <url>
     <loc>https://bloxburst.com/roblox/dragon-ball-rage</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -990,7 +990,7 @@
   </url>
   <url>
     <loc>https://bloxburst.com/roblox/exoria</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1337,12 +1337,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bloxburst.com/roblox/medieval</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://bloxburst.com/roblox/medieval-war-tycoon</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>weekly</changefreq>
@@ -1542,7 +1536,7 @@
   </url>
   <url>
     <loc>https://bloxburst.com/roblox/pixel-blade</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1632,7 +1626,7 @@
   </url>
   <url>
     <loc>https://bloxburst.com/roblox/reborn-as-skillmaster</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1764,7 +1758,7 @@
   </url>
   <url>
     <loc>https://bloxburst.com/roblox/slayer-blade</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2042,6 +2036,60 @@
   <url>
     <loc>https://bloxburst.com/game-guides/slime-rng-farming</loc>
     <lastmod>2026-05-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/for-glory</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/the-pran</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/grimwilds</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/cat-infection</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/updates</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/untitled-boxing-game</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/animemon</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/anime-crusaders</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bloxburst.com/roblox/undertale-rng</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

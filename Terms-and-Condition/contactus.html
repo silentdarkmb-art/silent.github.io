@@ -21,9 +21,9 @@
   </script>
 
   <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <script defer src="../script.js"></script>
+  <script defer src="../assets/js/script.js"></script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -170,7 +170,7 @@
     /* ── CTA BAND ── */
     .contact-cta { position: relative; background: linear-gradient(135deg, rgba(21,26,77,0.88), rgba(28,34,102,0.70)); border: 1px solid rgba(125,92,255,0.22); border-radius: 28px; padding: 44px 40px; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; overflow: hidden; animation: fade-up 0.7s cubic-bezier(0.22,1,0.36,1) 0.62s both; box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
     .contact-cta::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, #7d5cff, #00ff88); }
-    .contact-cta::after { content: '🎮'; position: absolute; right: 20px; bottom: -20px; font-size: 120px; opacity: 0.06; pointer-events: none; line-height: 1; }
+    .contact-cta::after { content:'';background-color:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='6' x2='10' y1='11' y2='11' /%3E %3Cline x1='8' x2='8' y1='9' y2='13' /%3E %3Cline x1='15' x2='15.01' y1='12' y2='12' /%3E %3Cline x1='18' x2='18.01' y1='10' y2='10' /%3E %3Cpath d='M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5' /%3E%3C/svg%3E") no-repeat center/1em 1em;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='6' x2='10' y1='11' y2='11' /%3E %3Cline x1='8' x2='8' y1='9' y2='13' /%3E %3Cline x1='15' x2='15.01' y1='12' y2='12' /%3E %3Cline x1='18' x2='18.01' y1='10' y2='10' /%3E %3Cpath d='M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5' /%3E%3C/svg%3E") no-repeat center/1em 1em;width:1em;height:1em;display:inline-block; position: absolute; right: 20px; bottom: -20px; font-size: 120px; opacity: 0.06; pointer-events: none; line-height: 1; }
     .contact-cta-text { position: relative; z-index: 1; }
     .contact-cta-text h3 { font-family: 'Fredoka', sans-serif; font-size: 26px; color: #fff; margin-bottom: 6px; }
     .contact-cta-text p { font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.6; }
@@ -398,6 +398,12 @@
 }
 
   </style>
+
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
 </head>
 
 <body class="subpage">
@@ -419,30 +425,27 @@
         <span></span><span></span><span></span>
       </button>
 
-      <a href="../" class="nav-box nav-link">🏠 Home</a>
-      <a href="../updates" class="nav-box nav-link">🔔 Updates</a>
+      <a href="../" class="nav-box nav-link"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+      <a href="../updates" class="nav-box nav-link"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
 
       <div class="nav-dropdown" id="guidesDropdown">
-        <button class="mini-btn" id="guidesBtn">📖 Guides <span class="dropdown-arrow">▼</span></button>
+        <button class="mini-btn" id="guidesBtn"><i class="bbi bbi-book-open" aria-hidden="true"></i> Guides <span class="dropdown-arrow">▼</span></button>
         <div class="nav-menu" id="guidesMenu">
-          <a class="nav-item" href="../guides">⚔️ Game Guides</a>
-          <a class="nav-item" href="../beginner-tips">💡 Beginner Tips</a>
+          <a class="nav-item" href="../pages/guides"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
         </div>
       </div>
 
       <div class="nav-dropdown" id="codesDropdown">
-        <button class="mini-btn" id="codesBtn">🎁 Codes <span class="dropdown-arrow">▼</span></button>
+        <button class="mini-btn" id="codesBtn"><i class="bbi bbi-gift" aria-hidden="true"></i> Codes <span class="dropdown-arrow">▼</span></button>
         <div class="nav-menu" id="codesMenu">
-          <a class="nav-item" href="../gamecode">🎮 Game Codes</a>
-          <a class="nav-item" href="../promo-latest-codes">🎟️ Promo Codes</a>
+          <a class="nav-item" href="../pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+          <a class="nav-item" href="../promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
         </div>
       </div>
 
       <div class="nav-dropdown" id="moreDropdown">
-        <button class="mini-btn" id="moreBtn">📂 More <span class="dropdown-arrow">▼</span></button>
+        <button class="mini-btn" id="moreBtn"><i class="bbi bbi-folder-open" aria-hidden="true"></i> More <span class="dropdown-arrow">▼</span></button>
         <div class="nav-menu" id="moreMenu">
-          <a class="nav-item" href="../tier-list">🏆 Tier List</a>
-          <a class="nav-item" href="../game-tools">🛠️ Game Tools</a>
         </div>
       </div>
     </div>
@@ -454,9 +457,9 @@
       <!-- HERO -->
       <div class="contact-hero">
         <div class="hero-float">@</div>
-        <div class="hero-float">✉</div>
-        <div class="hero-float">💬</div>
-        <div class="hero-float">📨</div>
+        <div class="hero-float"><i class="bbi bbi-mail" aria-hidden="true"></i></div>
+        <div class="hero-float"><i class="bbi bbi-message-circle" aria-hidden="true"></i></div>
+        <div class="hero-float"><i class="bbi bbi-mail" aria-hidden="true"></i></div>
         <div class="contact-hero-badge">
           <span class="contact-hero-badge-dot"></span>
           We respond within 24–48 hours
@@ -490,13 +493,13 @@
         <div class="email-icon-wrap">
           <div class="email-icon-ring2"></div>
           <div class="email-icon-ring"></div>
-          <span class="email-icon">✉️</span>
+          <span class="email-icon"><i class="bbi bbi-mail" aria-hidden="true"></i></span>
         </div>
         <h2>Send Us a Message</h2>
         <p>Click below to copy our email or tap to open your mail app directly.</p>
         <div class="email-pill-wrap">
           <a class="email-pill" onclick="copyEmail(event)" href="#">
-            📧 BloxburstOfficial@gmail.com&#160;
+            <i class="bbi bbi-mail" aria-hidden="true"></i> BloxburstOfficial@gmail.com&#160;
             <span class="email-pill-badge">TAP TO COPY</span>
           </a>
         </div>
@@ -509,22 +512,22 @@
       <!-- 3 CONTACT REASON CARDS -->
       <div class="contact-cards-grid">
         <div class="contact-card c1">
-          <div class="card-icon-wrap">🔍</div>
+          <div class="card-icon-wrap"><i class="bbi bbi-search" aria-hidden="true"></i></div>
           <h3>General Inquiries</h3>
           <p>Questions about Roblox codes, how the site works, or anything else? Drop us a message — we'll get back to you as soon as possible.</p>
-          <span class="card-tag">✉️ Open to all</span>
+          <span class="card-tag"><i class="bbi bbi-mail" aria-hidden="true"></i> Open to all</span>
         </div>
         <div class="contact-card c2">
-          <div class="card-icon-wrap">⚠️</div>
+          <div class="card-icon-wrap"><i class="bbi bbi-triangle-alert" aria-hidden="true"></i></div>
           <h3>Report Expired Codes</h3>
           <p>Found a code that no longer works? Let us know the game name and code so we can update it fast. Your help keeps BLOXBURST accurate.</p>
-          <span class="card-tag">🔄 Quick updates</span>
+          <span class="card-tag"><i class="bbi bbi-refresh-cw" aria-hidden="true"></i> Quick updates</span>
         </div>
         <div class="contact-card c3">
-          <div class="card-icon-wrap">🤝</div>
+          <div class="card-icon-wrap"><i class="bbi bbi-handshake" aria-hidden="true"></i></div>
           <h3>Business & Advertising</h3>
           <p>Interested in a partnership or advertising on BLOXBURST? Send a detailed message and we'll review your proposal promptly.</p>
-          <span class="card-tag">📈 Partnerships</span>
+          <span class="card-tag"><i class="bbi bbi-trending-up" aria-hidden="true"></i> Partnerships</span>
         </div>
       </div>
 
@@ -535,21 +538,21 @@
           <p>Browse hundreds of verified, working codes across your favorite Roblox games.</p>
         </div>
         <div class="contact-cta-btns">
-          <a class="cta-btn-primary" href="../gamecode">🎮 Game Codes</a>
-          <a class="cta-btn-secondary" href="../promo-latest-codes">🎟️ Promo Codes</a>
+          <a class="cta-btn-primary" href="../pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+          <a class="cta-btn-secondary" href="../promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
         </div>
       </div>
 
     </div>
   </main>
 
-  <div class="copy-toast" id="copyToast">✅ Email copied to clipboard!</div>
+  <div class="copy-toast" id="copyToast"><i class="bbi bbi-circle-check" aria-hidden="true"></i> Email copied to clipboard!</div>
 
   <!-- FOOTER — subpage paths (../) -->
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-left">
-        <div class="footer-logo">BLOXBURST🔥</div>
+        <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
         <p class="footer-desc">
           Bloxburst is a Roblox fan site featuring game codes, promo codes, wiki guides, tier lists, and tips for popular Roblox games. Find working codes, learn how to redeem them, and get help whenever something isn't working.
         </p>
@@ -557,17 +560,14 @@
       <div class="footer-col">
         <h4>Navigation</h4>
         <a href="../updates">Updates</a>
-        <a href="../guides">Game Guides</a>
-        <a href="../beginner-tips">Beginner Tips</a>
-        <a href="../tier-list">Tier List</a>
-        <a href="../game-tools">Game Tools</a>
+        <a href="../pages/guides">Game Guides</a>
       </div>
       <div class="footer-col">
         <h4>Codes</h4>
-        <a href="../gamecode">Game Codes</a>
-        <a href="../promo-latest-codes">Promo Codes</a>
-        <a href="../promo-how-to-redeem">How to Redeem</a>
-        <a href="../promo-troubleshoot">Troubleshooting</a>
+        <a href="../pages/gamecode">Game Codes</a>
+        <a href="../promo/promo-latest-codes">Promo Codes</a>
+        <a href="../promo/promo-how-to-redeem">How to Redeem</a>
+        <a href="../promo/promo-troubleshoot">Troubleshooting</a>
       </div>
       <div class="footer-col">
         <h4>More</h4>
@@ -582,7 +582,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="footer-meta">v2.0.0 • Powered by Zenken</div>
+      <div class="footer-meta">v2.0.0 • Powered by Bloxburst</div>
       <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
     </div>
   </footer>
@@ -642,25 +642,21 @@
   <div class="mobile-menu-overlay" id="mobileOverlay"></div>
   <div class="mobile-menu-panel" id="mobilePanel">
     <div class="mobile-menu-header">
-      <span>BLOXBURST 🔥</span>
+      <span>BLOXBURST <i class="bbi bbi-flame" aria-hidden="true"></i></span>
       <button class="mobile-menu-close" id="mobileClose">✕</button>
     </div>
     <div class="mobile-menu-body">
-      <a href="../" class="mobile-nav-item">🏠 Home</a>
-      <a href="../updates" class="mobile-nav-item">🔔 Updates</a>
+      <a href="../" class="mobile-nav-item"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+      <a href="../updates" class="mobile-nav-item"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
       <div class="mobile-nav-label">GUIDES</div>
-      <a href="../guides" class="mobile-nav-item purple">⚔️ Game Guides</a>
-      <a href="../beginner-tips" class="mobile-nav-item purple">💡 Beginner Tips</a>
+      <a href="../pages/guides" class="mobile-nav-item purple"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
       <div class="mobile-nav-label">CODES</div>
-      <a href="../gamecode" class="mobile-nav-item green">🎮 Game Codes</a>
-      <a href="../promo-latest-codes" class="mobile-nav-item green">🎟️ Promo Codes</a>
-      <div class="mobile-nav-label">MORE</div>
-      <a href="../tier-list" class="mobile-nav-item">🏆 Tier List</a>
-      <a href="../game-tools" class="mobile-nav-item">🛠️ Game Tools</a>
+      <a href="../pages/gamecode" class="mobile-nav-item green"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+      <a href="../promo/promo-latest-codes" class="mobile-nav-item green"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
       <div class="mobile-nav-label">HELP</div>
-      <a href="../promo-how-to-redeem" class="mobile-nav-item">📋 How to Redeem</a>
-      <a href="../promo-troubleshoot" class="mobile-nav-item">🔧 Troubleshoot</a>
-      <a href="faq" class="mobile-nav-item">❓ FAQ</a>
+      <a href="../promo/promo-how-to-redeem" class="mobile-nav-item"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i> How to Redeem</a>
+      <a href="../promo/promo-troubleshoot" class="mobile-nav-item"><i class="bbi bbi-wrench" aria-hidden="true"></i> Troubleshoot</a>
+      <a href="faq" class="mobile-nav-item"><i class="bbi bbi-circle-help" aria-hidden="true"></i> FAQ</a>
     </div>
   </div>
 

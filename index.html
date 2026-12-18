@@ -47,7 +47,7 @@
         "description": "Bloxburst is a Roblox fan site with working game codes, promo codes, wiki guides and tips. Codes are tested before posting.",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://bloxburst.com/gamecode?search={search_term_string}",
+          "target": "https://bloxburst.com/pages/gamecode?search={search_term_string}",
           "query-input": "required name=search_term_string"
         },
         "publisher": {
@@ -76,7 +76,7 @@
 
   <link rel="icon" type="image/png" href="Images/FinalLogo.png">
   <link rel="preload" as="image" href="Images/FinalLogo.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
 
@@ -749,6 +749,12 @@
   }
 }
   </style>
+
+  <link rel="stylesheet" href="assets/css/icons.css" />
+  <script src="assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="assets/css/sidebar.css" />
+  <script src="assets/js/sidebar.js"></script>
 </head>
 
 <body>
@@ -764,37 +770,29 @@
         </button>
 
         <div class="nav-links" id="navLinks">
-          <a href="index.html" class="nav-box nav-link">🏠 Home</a>
-          <a href="updates" class="nav-box nav-link">🔔 Updates</a>
+          <a href="index.html" class="nav-box nav-link"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+          <a href="updates" class="nav-box nav-link"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
 
           <div class="nav-dropdown" id="guidesDropdown">
-            <a href="guides" class="mini-btn" id="guidesBtn">📖 Guides <span class="dropdown-arrow">▼</span></a>
+            <a href="pages/guides" class="mini-btn" id="guidesBtn"><i class="bbi bbi-book-open" aria-hidden="true"></i> Guides <span class="dropdown-arrow">▼</span></a>
             <div class="nav-menu" id="guidesMenu">
-              <a class="nav-item" href="guides">⚔️ Game Guides</a>
-              <a class="nav-item" href="beginner-tips">💡 Beginner Tips</a>
+              <a class="nav-item" href="pages/guides"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
             </div>
           </div>
 
           <div class="nav-dropdown" id="codesDropdown">
-            <a href="gamecode" class="mini-btn" id="codesBtn">🎁 Codes <span class="dropdown-arrow">▼</span></a>
+            <a href="pages/gamecode" class="mini-btn" id="codesBtn"><i class="bbi bbi-gift" aria-hidden="true"></i> Codes <span class="dropdown-arrow">▼</span></a>
             <div class="nav-menu" id="codesMenu">
-              <a class="nav-item" href="gamecode">🎮 Game Codes</a>
-              <a class="nav-item" href="promo-latest-codes">🎟️ Promo Codes</a>
+              <a class="nav-item" href="pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+              <a class="nav-item" href="promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
             </div>
           </div>
 
-          <div class="nav-dropdown" id="moreDropdown">
-            <a href="#" class="mini-btn" id="moreBtn">📂 More <span class="dropdown-arrow">▼</span></a>
-            <div class="nav-menu" id="moreMenu">
-              <a class="nav-item" href="tier-list">🏆 Tier List</a>
-              <a class="nav-item" href="game-tools">🛠️ Game Tools</a>
-            </div>
-          </div>
         </div>
       </div>
     </div>
 
-    <h1 class="hero-title">🔍 Find Roblox Game Codes</h1>
+    <h1 class="hero-title"><i class="bbi bbi-search" aria-hidden="true"></i> Find Roblox Game Codes</h1>
 
     <div class="search-wrap">
       <div class="search-shell">
@@ -806,25 +804,25 @@
 
     <!-- STATS COUNTER -->
     <section class="stats-section">
-      <p class="stats-title">📊 What's on Bloxburst</p>
+      <p class="stats-title"><i class="bbi bbi-chart-column" aria-hidden="true"></i> What's on Bloxburst</p>
       <div class="stats-grid">
         <div class="stat-card">
-          <span class="stat-icon">🎮</span>
+          <span class="stat-icon"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span>
           <div class="stat-number" data-target="500" data-suffix="+">500+</div>
           <div class="stat-label">Roblox Games</div>
         </div>
         <div class="stat-card">
-          <span class="stat-icon">🔑</span>
+          <span class="stat-icon"><i class="bbi bbi-key" aria-hidden="true"></i></span>
           <div class="stat-number" data-target="2000" data-suffix="+">2,000+</div>
           <div class="stat-label">Codes Listed</div>
         </div>
         <div class="stat-card">
-          <span class="stat-icon">📚</span>
+          <span class="stat-icon"><i class="bbi bbi-library" aria-hidden="true"></i></span>
           <div class="stat-number" data-target="50" data-suffix="+">50+</div>
           <div class="stat-label">Guides & Tips</div>
         </div>
         <div class="stat-card">
-          <span class="stat-icon">⚡</span>
+          <span class="stat-icon"><i class="bbi bbi-zap" aria-hidden="true"></i></span>
           <div class="stat-number" data-target="24" data-suffix="h">24h</div>
           <div class="stat-label">Updated Every</div>
         </div>
@@ -840,7 +838,7 @@
     </div>
 
     <div class="explore-section">
-      <a href="gamecode" class="explore-btn">🚀 See All Game Codes</a>
+      <a href="pages/gamecode" class="explore-btn"><i class="bbi bbi-rocket" aria-hidden="true"></i> See All Game Codes</a>
     </div>
 
     <!-- Promo Codes Section -->
@@ -850,19 +848,19 @@
         <p>Free Roblox items from promo events and limited drops.</p>
       </div>
       <div class="promo-grid">
-        <a class="promo-card" href="promo-latest-codes">
+        <a class="promo-card" href="promo/promo-latest-codes">
           <div class="promo-tag">UPDATED</div>
           <h3>Latest Promo Codes</h3>
           <p>All working promo codes listed in one place.</p>
           <span class="promo-cta">See Promo Codes ➜</span>
         </a>
-        <a class="promo-card" href="promo-how-to-redeem">
+        <a class="promo-card" href="promo/promo-how-to-redeem">
           <div class="promo-tag">GUIDE</div>
           <h3>How to Redeem Promo Codes</h3>
           <p>Step-by-step so you don't miss your free items.</p>
           <span class="promo-cta">Read Guide ➜</span>
         </a>
-        <a class="promo-card" href="promo-troubleshoot">
+        <a class="promo-card" href="promo/promo-troubleshoot">
           <div class="promo-tag">TIP</div>
           <h3>Code Not Working?</h3>
           <p>Common reasons why codes fail and how to fix them.</p>
@@ -870,7 +868,7 @@
         </a>
       </div>
       <div class="promo-btn-wrap">
-        <a class="wiki-btn" href="promo-latest-codes">🎟️ View All Promo Codes</a>
+        <a class="wiki-btn" href="promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> View All Promo Codes</a>
       </div>
     </section>
 
@@ -890,7 +888,7 @@
         <div class="games-loading">Loading guides...</div>
       </div>
       <div class="home-guides-btn-wrap">
-        <a href="guides" class="home-guides-btn">📖 See All Game Guides</a>
+        <a href="pages/guides" class="home-guides-btn"><i class="bbi bbi-book-open" aria-hidden="true"></i> See All Game Guides</a>
       </div>
     </section>
 
@@ -921,19 +919,19 @@
         </a>
       </div>
       <div class="wiki-latest-cta">
-        <a class="wiki-btn" href="wiki">📚 Browse the Wiki</a>
+        <a class="wiki-btn" href="pages/wiki"><i class="bbi bbi-library" aria-hidden="true"></i> Browse the Wiki</a>
       </div>
     </section>
 
     <!-- SUGGESTION FOR YOU -->
     <section class="suggest-bottom">
-      <div class="section-divider-title"><span>✨ You Might Like</span></div>
+      <div class="section-divider-title"><span><i class="bbi bbi-sparkles" aria-hidden="true"></i> You Might Like</span></div>
       <div class="suggest-grid" id="suggestGrid"></div>
     </section>
 
     <!-- GAME WIKI -->
     <section class="suggest-bottom">
-      <div class="section-divider-title"><span>🎮 Game Wiki</span></div>
+      <div class="section-divider-title"><span><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Wiki</span></div>
       <div class="suggest-grid" id="gameWikiGrid"></div>
     </section>
 
@@ -958,7 +956,7 @@
     <div class="footer-inner">
 
       <div class="footer-left">
-        <div class="footer-logo">BLOXBURST🔥</div>
+        <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
         <p class="footer-desc">
           Bloxburst is a Roblox fan site featuring game codes, promo codes, wiki guides, tier lists, and tips for popular Roblox games. Find working codes, learn how to redeem them, and get help whenever something isn't working.
         </p>
@@ -967,18 +965,15 @@
       <div class="footer-col">
         <h4>Navigation</h4>
         <a href="updates">Updates</a>
-        <a href="guides">Game Guides</a>
-        <a href="beginner-tips">Beginner Tips</a>
-        <a href="tier-list">Tier List</a>
-        <a href="game-tools">Game Tools</a>
+        <a href="pages/guides">Game Guides</a>
       </div>
 
       <div class="footer-col">
         <h4>Codes</h4>
-        <a href="gamecode">Game Codes</a>
-        <a href="promo-latest-codes">Promo Codes</a>
-        <a href="promo-how-to-redeem">How to Redeem</a>
-        <a href="promo-troubleshoot">Troubleshooting</a>
+        <a href="pages/gamecode">Game Codes</a>
+        <a href="promo/promo-latest-codes">Promo Codes</a>
+        <a href="promo/promo-how-to-redeem">How to Redeem</a>
+        <a href="promo/promo-troubleshoot">Troubleshooting</a>
       </div>
 
       <div class="footer-col">
@@ -997,12 +992,12 @@
     </div>
 
     <div class="footer-bottom">
-      <div class="footer-meta">v2.0.0 • Powered by Zenken</div>
+      <div class="footer-meta">v2.0.0 • Powered by Bloxburst</div>
       <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="assets/js/script.js"></script>
 
   <!-- STATS COUNTER ANIMATION -->
   <script>
@@ -1039,7 +1034,7 @@
       const grid  = document.getElementById('homeGuidesGrid');
       const count = document.getElementById('homeGuidesCount');
       try {
-        const res  = await fetch('game-guides.json?v=' + Date.now(), { cache: 'no-store' });
+        const res  = await fetch('data/game-guides.json?v=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) throw new Error('Failed');
         const data = await res.json();
         const preview = data.slice(0, 9);
@@ -1143,25 +1138,21 @@
   <div class="mobile-menu-overlay" id="mobileOverlay"></div>
   <div class="mobile-menu-panel" id="mobilePanel">
     <div class="mobile-menu-header">
-      <span>BLOXBURST 🔥</span>
+      <span>BLOXBURST <i class="bbi bbi-flame" aria-hidden="true"></i></span>
       <button class="mobile-menu-close" id="mobileClose">✕</button>
     </div>
     <div class="mobile-menu-body">
-      <a href="index.html" class="mobile-nav-item">🏠 Home</a>
-      <a href="updates" class="mobile-nav-item">🔔 Updates</a>
+      <a href="index.html" class="mobile-nav-item"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+      <a href="updates" class="mobile-nav-item"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
       <div class="mobile-nav-label">GUIDES</div>
-      <a href="guides" class="mobile-nav-item purple">⚔️ Game Guides</a>
-      <a href="beginner-tips" class="mobile-nav-item purple">💡 Beginner Tips</a>
+      <a href="pages/guides" class="mobile-nav-item purple"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
       <div class="mobile-nav-label">CODES</div>
-      <a href="gamecode" class="mobile-nav-item green">🎮 Game Codes</a>
-      <a href="promo-latest-codes" class="mobile-nav-item green">🎟️ Promo Codes</a>
-      <div class="mobile-nav-label">MORE</div>
-      <a href="tier-list" class="mobile-nav-item">🏆 Tier List</a>
-      <a href="game-tools" class="mobile-nav-item">🛠️ Game Tools</a>
+      <a href="pages/gamecode" class="mobile-nav-item green"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+      <a href="promo/promo-latest-codes" class="mobile-nav-item green"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
       <div class="mobile-nav-label">HELP</div>
-      <a href="promo-how-to-redeem" class="mobile-nav-item">📋 How to Redeem</a>
-      <a href="promo-troubleshoot" class="mobile-nav-item">🔧 Troubleshoot</a>
-      <a href="Terms-and-Condition/faq" class="mobile-nav-item">❓ FAQ</a>
+      <a href="promo/promo-how-to-redeem" class="mobile-nav-item"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i> How to Redeem</a>
+      <a href="promo/promo-troubleshoot" class="mobile-nav-item"><i class="bbi bbi-wrench" aria-hidden="true"></i> Troubleshoot</a>
+      <a href="Terms-and-Condition/faq" class="mobile-nav-item"><i class="bbi bbi-circle-help" aria-hidden="true"></i> FAQ</a>
     </div>
   </div>
 

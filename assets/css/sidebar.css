@@ -1,0 +1,181 @@
+/* =====================================================
+   BLOXBURST — Side Navigation (desktop)
+   Naka-load sa lahat ng page pagkatapos ng ibang styles.
+   Sa mobile (≤ 900px) hindi ito lumalabas; ang dating
+   hamburger menu pa rin ang gamit doon.
+   ===================================================== */
+
+:root {
+  --bb-sb-w: 248px;
+  --bb-sb-w-min: 78px;
+  --bb-sb-bg: rgba(10, 13, 38, 0.92);
+  --bb-sb-border: rgba(255, 255, 255, 0.08);
+  --bb-sb-text: rgba(255, 255, 255, 0.78);
+  --bb-sb-muted: rgba(255, 255, 255, 0.42);
+  --bb-sb-purple: #7d5cff;
+  --bb-sb-green: #00ff88;
+  --bb-sb-pink: #c400ff;
+}
+
+.bb-sidebar { display: none; }
+
+@media (min-width: 901px) {
+
+  /* ── Sidebar shell ── */
+  .bb-sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 9000;
+    width: var(--bb-sb-w);
+    display: flex;
+    flex-direction: column;
+    background: var(--bb-sb-bg);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-right: 1px solid var(--bb-sb-border);
+    box-shadow: 8px 0 32px rgba(0, 0, 0, 0.35);
+    font-family: 'Fredoka', system-ui, sans-serif;
+    transition: width 0.25s ease;
+    overflow: hidden;
+  }
+
+  html.bb-sb body {
+    padding-left: var(--bb-sb-w) !important;
+    transition: padding-left 0.25s ease;
+  }
+
+  /* ── Logo ── */
+  .bb-sb-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 18px 14px;
+    text-decoration: none;
+  }
+  .bb-sb-logo img {
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    display: block;
+    transition: max-width 0.25s ease;
+  }
+
+  /* ── Links ── */
+  .bb-sb-scroll {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 6px 12px 16px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(125, 92, 255, 0.4) transparent;
+  }
+  .bb-sb-scroll::-webkit-scrollbar { width: 4px; }
+  .bb-sb-scroll::-webkit-scrollbar-thumb { background: rgba(125, 92, 255, 0.4); border-radius: 4px; }
+
+  .bb-sidebar .bb-sb-label {
+    line-height: 1.2 !important;
+    margin: 18px 12px 6px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bb-sb-muted);
+    white-space: nowrap;
+  }
+
+  .bb-sidebar .bb-sb-link {
+    line-height: 1.25 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 2px 0 !important;
+    padding: 10px 12px !important;
+    border-radius: 12px;
+    color: var(--bb-sb-text);
+    font-size: 15px !important;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+  }
+  .bb-sb-link:hover {
+    background: rgba(125, 92, 255, 0.16);
+    color: #fff;
+    transform: translateX(2px);
+  }
+  .bb-sb-link.is-active {
+    background: linear-gradient(90deg, rgba(125, 92, 255, 0.32), rgba(196, 0, 255, 0.12));
+    color: #fff;
+  }
+  .bb-sb-link.is-active::before {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: 8px;
+    bottom: 8px;
+    width: 4px;
+    border-radius: 0 4px 4px 0;
+    background: linear-gradient(180deg, var(--bb-sb-purple), var(--bb-sb-green));
+  }
+
+  .bb-sb-ico {
+    flex: 0 0 26px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1;
+  }
+  .bb-sb-txt { overflow: hidden; text-overflow: ellipsis; }
+
+  /* ── Footer / collapse button ── */
+  .bb-sb-foot {
+    padding: 12px;
+    border-top: 1px solid var(--bb-sb-border);
+  }
+  .bb-sb-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--bb-sb-muted);
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+  .bb-sb-toggle:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+  .bb-sb-toggle .bb-sb-ico { transition: transform 0.25s ease; }
+
+  /* ── Collapsed (icons only) ── */
+  html.bb-sb-min .bb-sidebar { width: var(--bb-sb-w-min); }
+  html.bb-sb.bb-sb-min body { padding-left: var(--bb-sb-w-min) !important; }
+  html.bb-sb-min .bb-sb-logo img { max-width: 48px; }
+  html.bb-sb-min .bb-sb-txt,
+  html.bb-sb-min .bb-sb-label { opacity: 0; width: 0; margin-left: 0; margin-right: 0; }
+  html.bb-sb-min .bb-sb-label { height: 1px; margin: 12px 10px; background: var(--bb-sb-border); }
+  html.bb-sb-min .bb-sb-link,
+  html.bb-sb-min .bb-sb-toggle { justify-content: center; gap: 0; }
+  html.bb-sb-min .bb-sb-toggle .bb-sb-ico { transform: rotate(180deg); }
+
+  /* ── Itago ang lumang top navigation sa desktop ── */
+  html.bb-sb .main-header .logo,
+  html.bb-sb .main-header .header-actions,
+  html.bb-sb .top-nav,
+  html.bb-sb .top-text-link,
+  html.bb-sb .gh-logo,
+  html.bb-sb .gh-nav,
+  html.bb-sb .hamburger-btn,
+  html.bb-sb body.subpage .main-header a.logo,
+  html.bb-sb body.subpage .main-header .header-actions {
+    display: none !important;
+  }
+}

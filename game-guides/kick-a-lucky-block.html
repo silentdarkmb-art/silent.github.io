@@ -46,7 +46,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bloxburst.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Game Guides", "item": "https://bloxburst.com/guides" },
+          { "@type": "ListItem", "position": 2, "name": "Game Guides", "item": "https://bloxburst.com/pages/guides" },
           { "@type": "ListItem", "position": 3, "name": "Kick A Lucky Block Beginner Guide", "item": "https://bloxburst.com/guides/kick-a-lucky-block" }
         ]
       },
@@ -64,7 +64,7 @@
 
   <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
   <link rel="preload" as="image" href="../Images/FinalLogo.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 
@@ -76,1348 +76,15 @@
     gtag('config', 'G-ELF86MPP23', { 'anonymize_ip': true });
   </script>
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --accent: #00e5a0;
-      --accent2: #7c5cfc;
-      --accent3: #ff6b35;
-      --accent4: #ffd700;
-      --surface: rgba(255,255,255,0.04);
-      --surface-hover: rgba(255,255,255,0.07);
-      --border: rgba(255,255,255,0.08);
-      --border-accent: rgba(124,92,252,0.25);
-      --text-muted: rgba(255,255,255,0.45);
-      --text-body: rgba(255,255,255,0.80);
-      --radius: 18px;
-      --radius-sm: 12px;
-      --shadow-glow: 0 0 40px rgba(124,92,252,0.15);
-      --shadow-card: 0 8px 32px rgba(0,0,0,0.35);
-      --shadow-hover: 0 20px 56px rgba(0,0,0,0.5);
-    }
-
-    body {
-      font-family: 'DM Sans', sans-serif;
-      background: #060a20;
-      background-image:
-        radial-gradient(ellipse 100% 60% at 15% 0%, rgba(124,92,252,0.18) 0%, transparent 55%),
-        radial-gradient(ellipse 70% 50% at 85% 20%, rgba(0,229,160,0.10) 0%, transparent 50%),
-        radial-gradient(ellipse 50% 40% at 50% 80%, rgba(255,107,53,0.07) 0%, transparent 45%),
-        radial-gradient(ellipse 30% 30% at 70% 60%, rgba(124,92,252,0.06) 0%, transparent 40%);
-      background-attachment: fixed;
-      color: var(--text-body);
-      overflow-x: hidden;
-      line-height: 1.85;
-    }
-
-    /* Subtle noise overlay */
-    body::before {
-      content: '';
-      position: fixed; inset: 0;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.4;
-    }
-
-    img { max-width: 100%; height: auto; display: block; }
-
-    /* ══════════════════════════════ DROPDOWN ══════════════════════════════ */
-    .dropdown-arrow { font-size: 10px; margin-left: 5px; transition: transform 0.3s ease; display: inline-block; }
-    .nav-dropdown.active .dropdown-arrow { transform: rotate(180deg); }
-    .nav-dropdown { position: relative !important; display: inline-block !important; }
-    .nav-menu {
-      position: absolute !important; top: calc(100% + 10px) !important; left: 50% !important;
-      transform: translateX(-50%) !important; min-width: 180px !important;
-      background: linear-gradient(135deg, #1a1f4d, #252b6b) !important;
-      border: 1px solid rgba(255,255,255,0.1) !important; border-radius: 12px !important;
-      padding: 8px !important; box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
-      z-index: 9999 !important; opacity: 0 !important; visibility: hidden !important;
-      transition: all 0.3s ease !important;
-    }
-    .nav-dropdown.active .nav-menu { opacity: 1 !important; visibility: visible !important; transform: translateX(-50%) translateY(0) !important; }
-    .nav-item {
-      display: block !important; padding: 10px 16px !important; color: rgba(255,255,255,0.9) !important;
-      text-decoration: none !important; border-radius: 8px !important; font-size: 13px !important;
-      font-weight: 600 !important; transition: all 0.2s ease !important; margin: 4px 0 !important;
-      text-align: center !important; white-space: nowrap !important;
-    }
-    .nav-item:hover { background: rgba(125,92,255,0.3) !important; color: #fff !important; }
-
-    /* ══════════════════════════════ GUIDE HEADER ══════════════════════════════ */
-.guide-header { 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 20px; 
-  padding: 25px 40px; 
-  width: 100%; 
-  max-width: 1400px; 
-  margin: 0 auto; 
-  box-sizing: border-box; 
-  position: relative; 
-  z-index: 100; 
-}
-
-.header-top-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  max-width: 1200px;
-}
-
-.guide-header .gh-logo { 
-  display: inline-flex; 
-  align-items: center; 
-  text-decoration: none; 
-}
-
-.guide-header .gh-logo img { 
-  height: 120px; 
-  width: auto; 
-  object-fit: contain; 
-  display: block; 
-}
-
-.guide-header .gh-nav { 
-  display: flex; 
-  align-items: center; 
-  gap: 10px; 
-}
-
-.guide-header .gh-nav .nav-dropdown { 
-  position: relative;
-}
-
-.guide-header .gh-nav .mini-btn, 
-.guide-header .gh-nav .nav-box, 
-.guide-header .gh-nav .nav-link {
-  min-width: 110px; 
-  height: 46px; 
-  padding: 0 20px; 
-  font-size: 14px; 
-  font-weight: 700;
-  display: inline-flex; 
-  align-items: center; 
-  justify-content: center; 
-  box-sizing: border-box; 
-  white-space: nowrap;
-  background: rgba(143,140,199,0.25); 
-  border: 1px solid rgba(255,255,255,0.25); 
-  border-radius: 12px; 
-  color: #fff;
-  text-decoration: none; 
-  cursor: pointer; 
-  font-family: 'DM Sans', sans-serif; 
-  transition: all 0.2s ease;
-}
-
-.guide-header .gh-nav .mini-btn:hover, 
-.guide-header .gh-nav .nav-box:hover { 
-  background: rgba(143,140,199,0.45); 
-  border-color: rgba(255,255,255,0.5); 
-}
-
-/* Search Bar */
-.guide-header .gh-search { 
-  width: 100%;
-  max-width: 700px;
-  position: relative; 
-}
-
-.gh-search-box { 
-  display: flex; 
-  align-items: center; 
-  width: 100%; 
-  height: 52px; 
-  padding: 0 20px; 
-  background: rgba(255,255,255,0.07); 
-  border: 2px solid rgba(255,255,255,0.15); 
-  border-radius: 999px; 
-  box-sizing: border-box; 
-  gap: 10px; 
-  transition: all 0.3s ease; 
-}
-
-.gh-search-box:focus-within { 
-  border-color: rgba(0,229,160,0.5); 
-  background: rgba(255,255,255,0.10); 
-}
-
-.gh-search-icon { 
-  font-size: 16px; 
-  flex-shrink: 0; 
-}
-
-.gh-search-input { 
-  flex: 1; 
-  background: transparent; 
-  border: none; 
-  outline: none; 
-  font-size: 15px; 
-  font-family: 'DM Sans', sans-serif; 
-  color: #fff; 
-}
-
-.gh-search-input::placeholder { 
-  color: rgba(255,255,255,0.4); 
-}
-
-.gh-clear-btn { 
-  background: none; 
-  border: none; 
-  color: rgba(255,255,255,0.4); 
-  cursor: pointer; 
-  font-size: 16px; 
-  padding: 0; 
-  transition: color 0.2s; 
-  flex-shrink: 0; 
-}
-
-.gh-clear-btn:hover { 
-  color: #fff; 
-}
-
-/* Dropdown Arrow */
-.dropdown-arrow { 
-  font-size: 10px; 
-  margin-left: 6px; 
-  transition: transform 0.3s ease; 
-  display: inline-block; 
-}
-
-.nav-dropdown.active .dropdown-arrow { 
-  transform: rotate(180deg); 
-}
-
-/* Dropdown Menu */
-.nav-menu {
-  position: absolute; 
-  top: calc(100% + 10px); 
-  left: 50%;
-  transform: translateX(-50%); 
-  min-width: 180px;
-  background: linear-gradient(135deg, #1a1f4d, #252b6b);
-  border: 1px solid rgba(255,255,255,0.1); 
-  border-radius: 12px;
-  padding: 8px; 
-  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-  z-index: 9999; 
-  opacity: 0; 
-  visibility: hidden;
-  transition: all 0.3s ease;
-}
-
-.nav-dropdown.active .nav-menu { 
-  opacity: 1; 
-  visibility: visible; 
-}
-
-.nav-item {
-  display: block; 
-  padding: 10px 16px; 
-  color: rgba(255,255,255,0.9);
-  text-decoration: none; 
-  border-radius: 8px; 
-  font-size: 13px;
-  font-weight: 600; 
-  transition: all 0.2s ease; 
-  margin: 4px 0;
-  text-align: center; 
-  white-space: nowrap;
-}
-
-.nav-item:hover { 
-  background: rgba(125,92,255,0.3); 
-  color: #fff; 
-}
-
-/* Suggestions */
-.gh-suggestions { 
-  position: absolute; 
-  top: calc(100% + 8px); 
-  left: 0; 
-  right: 0; 
-  background: linear-gradient(135deg, #181d50, #20266a); 
-  border: 1px solid rgba(255,255,255,0.12); 
-  border-radius: 14px; 
-  overflow: hidden; 
-  z-index: 9998; 
-  display: none; 
-  box-shadow: 0 14px 40px rgba(0,0,0,0.55); 
-}
-
-.gh-suggestions.open { 
-  display: block; 
-}
-
-.gh-suggest-item { 
-  display: flex; 
-  align-items: center; 
-  gap: 12px; 
-  padding: 10px 14px; 
-  cursor: pointer; 
-  border-bottom: 1px solid rgba(255,255,255,0.06); 
-  transition: background 0.15s; 
-}
-
-.gh-suggest-item:last-child { 
-  border-bottom: none; 
-}
-
-.gh-suggest-item:hover { 
-  background: rgba(255,255,255,0.07); 
-}
-
-.gh-suggest-item img { 
-  width: 44px; 
-  height: 44px; 
-  object-fit: cover; 
-  border-radius: 8px; 
-  flex-shrink: 0; 
-}
-
-.gh-suggest-info { 
-  flex: 1; 
-  min-width: 0; 
-}
-
-.gh-suggest-title { 
-  font-size: 13px; 
-  font-weight: 700; 
-  color: #fff; 
-  white-space: nowrap; 
-  overflow: hidden; 
-  text-overflow: ellipsis; 
-}
-
-.gh-suggest-meta { 
-  font-size: 11px; 
-  color: rgba(255,255,255,0.42); 
-  margin-top: 2px; 
-}
-
-.gh-suggest-pill { 
-  font-size: 11px; 
-  font-weight: 800; 
-  background: rgba(0,229,160,0.15); 
-  border: 1px solid rgba(0,229,160,0.3); 
-  color: #00e5a0; 
-  padding: 3px 10px; 
-  border-radius: 999px; 
-  flex-shrink: 0; 
-}
-
-.gh-no-result { 
-  padding: 14px 18px; 
-  font-size: 13px; 
-  color: rgba(255,255,255,0.4); 
-}
-
-/* Responsive */
-@media (max-width: 960px) {
-  .guide-header { 
-    padding: 20px 20px; 
-    gap: 16px; 
-  }
-  .header-top-row {
-    flex-direction: column;
-    gap: 14px;
-  }
-  .guide-header .gh-logo img { 
-    height: 70px !important; 
-  }
-  .guide-header .gh-nav { 
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .guide-header .gh-nav .mini-btn, 
-  .guide-header .gh-nav .nav-box { 
-    min-width: 90px !important; 
-    font-size: 12px !important; 
-    height: 40px !important; 
-  }
-  .guide-header .gh-search { 
-    max-width: 100%; 
-  }
-}
-
-@media (max-width: 600px) {
-  .guide-header { 
-    padding: 16px 14px; 
-    gap: 12px; 
-  }
-  .guide-header .gh-logo img { 
-    height: 60px !important; 
-  }
-  .guide-header .gh-nav { 
-    display: grid !important; 
-    grid-template-columns: repeat(4, 1fr) !important; 
-    gap: 6px !important; 
-    width: 100% !important; 
-  }
-  .guide-header .gh-nav .nav-dropdown { 
-    width: 100% !important; 
-  }
-  .guide-header .gh-nav .mini-btn, 
-  .guide-header .gh-nav .nav-box { 
-    width: 100% !important; 
-    min-width: 0 !important; 
-    height: 38px !important; 
-    font-size: 11px !important; 
-    padding: 0 8px !important; 
-  }
-  .gh-search-box { 
-    height: 46px !important; 
-  }
-}
-
-    /* ══════════════════════════════ GAME BANNER ══════════════════════════════ */
-    .game-banner {
-      max-width: 900px;
-      margin: 28px auto 0;
-      padding: 0 24px;
-      position: relative;
-      z-index: 1;
-    }
-    .game-banner img {
-      width: 100%;
-      border-radius: 22px;
-      border: 1px solid rgba(255,255,255,0.08);
-      box-shadow: 0 16px 56px rgba(0,0,0,0.55), 0 0 0 1px rgba(124,92,252,0.12);
-      object-fit: cover;
-      max-height: 340px;
-    }
-
-    /* ══════════════════════════════ GAME QUICK LINKS ══════════════════════════════ */
-    .game-quick-links {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      max-width: 900px;
-      margin: 18px auto 0;
-      padding: 0 24px;
-      position: relative;
-      z-index: 1;
-    }
-    .icon-link {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 46px;
-      height: 46px;
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.10);
-      border-radius: 12px;
-      transition: all 0.25s ease;
-      overflow: hidden;
-      position: relative;
-    }
-    .icon-link img {
-      width: 26px;
-      height: 26px;
-      object-fit: contain;
-    }
-    .icon-link:hover {
-      background: rgba(124,92,252,0.2);
-      border-color: rgba(124,92,252,0.4);
-      transform: translateY(-3px);
-      box-shadow: 0 8px 24px rgba(124,92,252,0.25);
-    }
-    /* Tooltip */
-    .icon-link[data-tooltip]::after {
-      content: attr(data-tooltip);
-      position: absolute;
-      bottom: calc(100% + 8px);
-      left: 50%;
-      transform: translateX(-50%);
-      background: rgba(20,20,50,0.95);
-      border: 1px solid rgba(255,255,255,0.1);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 8px;
-      white-space: nowrap;
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.2s;
-    }
-    .icon-link[data-tooltip]:hover::after { opacity: 1; }
-
-    .quick-link.play {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      background: linear-gradient(135deg, #00c97a, #00e5a0);
-      color: #021a10;
-      font-weight: 800;
-      font-size: 14px;
-      padding: 0 24px;
-      height: 46px;
-      border-radius: 12px;
-      text-decoration: none;
-      transition: all 0.25s ease;
-      box-shadow: 0 4px 20px rgba(0,229,160,0.3);
-      letter-spacing: 0.01em;
-    }
-    .quick-link.play:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 30px rgba(0,229,160,0.45);
-      background: linear-gradient(135deg, #00e5a0, #00ffd5);
-    }
-    .play-icon { font-size: 12px; }
-    .play-arrow { font-size: 13px; opacity: 0.7; }
-
-    /* ══════════════════════════════ PAGE WRAPPER ══════════════════════════════ */
-    .page { position: relative; z-index: 1; }
-
-    /* ══════════════════════════════ ARTICLE HERO ══════════════════════════════ */
-    .article-hero {
-      max-width: 900px;
-      margin: 32px auto 0;
-      padding: 0 24px;
-    }
-    .hero-card {
-      position: relative;
-      background: linear-gradient(135deg,
-        rgba(124,92,252,0.18) 0%,
-        rgba(10,14,48,0.85) 40%,
-        rgba(0,229,160,0.08) 100%
-      );
-      border: 1px solid rgba(124,92,252,0.28);
-      border-radius: 26px;
-      padding: 52px 52px 44px;
-      overflow: hidden;
-      animation: fadeSlideUp 0.65s cubic-bezier(0.22,1,0.36,1) both;
-    }
-    /* Glowing orb top-right */
-    .hero-card::before {
-      content: '';
-      position: absolute;
-      top: -80px; right: -80px;
-      width: 320px; height: 320px;
-      background: radial-gradient(circle, rgba(124,92,252,0.22) 0%, transparent 65%);
-      pointer-events: none;
-    }
-    /* Glowing orb bottom-left */
-    .hero-card::after {
-      content: '';
-      position: absolute;
-      bottom: -60px; left: -60px;
-      width: 240px; height: 240px;
-      background: radial-gradient(circle, rgba(0,229,160,0.12) 0%, transparent 65%);
-      pointer-events: none;
-    }
-    /* Animated shimmer line on top border */
-    .hero-card .hero-shimmer {
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent 0%, var(--accent2) 30%, var(--accent) 60%, transparent 100%);
-      background-size: 200% 100%;
-      animation: shimmerSlide 3s linear infinite;
-    }
-    @keyframes shimmerSlide {
-      0% { background-position: -100% 0; }
-      100% { background-position: 200% 0; }
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: rgba(124,92,252,0.18);
-      border: 1px solid rgba(124,92,252,0.38);
-      border-radius: 999px;
-      padding: 6px 18px;
-      font-size: 12px;
-      font-weight: 700;
-      color: #c4b5fd;
-      margin-bottom: 22px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    .hero-card h1 {
-      font-family: 'Fredoka', sans-serif;
-      font-size: clamp(28px, 4.2vw, 44px);
-      font-weight: 700;
-      color: #fff;
-      line-height: 1.18;
-      margin-bottom: 24px;
-      position: relative;
-      z-index: 1;
-      text-shadow: 0 2px 20px rgba(124,92,252,0.3);
-    }
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      position: relative;
-      z-index: 1;
-    }
-    .meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 999px;
-      padding: 5px 14px;
-      font-size: 12.5px;
-      color: rgba(255,255,255,0.58);
-      font-weight: 500;
-      transition: background 0.2s, color 0.2s;
-    }
-    .meta-pill:hover {
-      background: rgba(124,92,252,0.15);
-      color: rgba(255,255,255,0.85);
-    }
-
-    /* ══════════════════════════════ ARTICLE CONTAINER ══════════════════════════════ */
-    .article-container {
-      max-width: 900px;
-      margin: 44px auto 80px;
-      padding: 0 24px;
-    }
-
-    /* Intro paragraph */
-    .article-intro {
-      font-size: 17px;
-      line-height: 1.95;
-      color: rgba(255,255,255,0.80);
-      margin-bottom: 44px;
-      padding: 30px 36px;
-      background: rgba(255,255,255,0.035);
-      border-left: 3px solid var(--accent);
-      border-radius: 0 var(--radius) var(--radius) 0;
-      animation: fadeSlideUp 0.7s 0.1s cubic-bezier(0.22,1,0.36,1) both;
-      position: relative;
-      overflow: hidden;
-    }
-    .article-intro::before {
-      content: '"';
-      position: absolute;
-      top: -10px; left: 10px;
-      font-size: 100px;
-      font-family: 'Fredoka', sans-serif;
-      color: rgba(0,229,160,0.06);
-      line-height: 1;
-      pointer-events: none;
-    }
-
-    /* TOC */
-    .quick-nav {
-      background: rgba(124,92,252,0.06);
-      border: 1px solid rgba(124,92,252,0.18);
-      border-radius: var(--radius);
-      padding: 32px 36px;
-      margin-bottom: 56px;
-      animation: fadeSlideUp 0.7s 0.15s cubic-bezier(0.22,1,0.36,1) both;
-      position: relative;
-      overflow: hidden;
-    }
-    .quick-nav::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(124,92,252,0.6), transparent);
-    }
-    .quick-nav h3 {
-      font-family: 'Fredoka', sans-serif;
-      font-size: 20px;
-      color: #fff;
-      margin-bottom: 20px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .quick-nav ul {
-      list-style: none;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 2px 24px;
-    }
-    .quick-nav li { counter-increment: toc; }
-    .quick-nav a {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 0;
-      color: rgba(255,255,255,0.60);
-      text-decoration: none;
-      font-size: 14.5px;
-      font-weight: 500;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
-      transition: color 0.2s, padding-left 0.2s, gap 0.2s;
-    }
-    .quick-nav a::before {
-      content: '→';
-      color: var(--accent);
-      font-size: 13px;
-      opacity: 0;
-      transition: opacity 0.2s, transform 0.2s;
-      transform: translateX(-4px);
-    }
-    .quick-nav a:hover {
-      color: var(--accent);
-      padding-left: 6px;
-    }
-    .quick-nav a:hover::before {
-      opacity: 1;
-      transform: translateX(0);
-    }
-
-    /* ══════════════════════════════ GUIDE SECTIONS ══════════════════════════════ */
-    .guide-section {
-      margin-bottom: 68px;
-      animation: fadeSlideUp 0.6s ease both;
-    }
-    .section-header {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 28px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid rgba(255,255,255,0.07);
-      position: relative;
-    }
-    .section-header::after {
-      content: '';
-      position: absolute;
-      bottom: -1px; left: 0;
-      width: 60px; height: 2px;
-      background: linear-gradient(90deg, var(--accent2), var(--accent));
-      border-radius: 2px;
-    }
-    .section-number {
-      width: 44px;
-      height: 44px;
-      background: linear-gradient(135deg, var(--accent2), var(--accent));
-      border-radius: 13px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Fredoka', sans-serif;
-      font-size: 19px;
-      font-weight: 700;
-      color: #fff;
-      flex-shrink: 0;
-      box-shadow: 0 4px 16px rgba(124,92,252,0.35);
-    }
-    .guide-section h2 {
-      font-family: 'Fredoka', sans-serif;
-      font-size: clamp(22px, 3vw, 30px);
-      color: #fff;
-      font-weight: 700;
-    }
-    .guide-section h3 {
-      font-family: 'Fredoka', sans-serif;
-      font-size: 19px;
-      color: rgba(255,255,255,0.97);
-      margin: 34px 0 14px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .guide-section h3::before {
-      content: '';
-      display: inline-block;
-      width: 4px;
-      height: 20px;
-      background: linear-gradient(180deg, var(--accent2), var(--accent));
-      border-radius: 2px;
-      flex-shrink: 0;
-    }
-    .guide-section p {
-      font-size: 16.5px;
-      color: var(--text-body);
-      margin-bottom: 18px;
-      line-height: 1.95;
-    }
-
-    /* Lists */
-    .guide-section ul, .guide-section ol {
-      margin-bottom: 22px;
-      padding-left: 0;
-      list-style: none;
-    }
-    .guide-section ul li, .guide-section ol li {
-      position: relative;
-      padding: 12px 18px 12px 48px;
-      margin-bottom: 8px;
-      background: rgba(255,255,255,0.035);
-      border: 1px solid rgba(255,255,255,0.07);
-      border-radius: 12px;
-      font-size: 15.5px;
-      color: var(--text-body);
-      counter-increment: list-counter;
-      transition: background 0.2s, border-color 0.2s, transform 0.2s;
-    }
-    .guide-section ul li:hover, .guide-section ol li:hover {
-      background: rgba(124,92,252,0.07);
-      border-color: rgba(124,92,252,0.18);
-      transform: translateX(3px);
-    }
-    .guide-section ul li::before {
-      content: '✦';
-      position: absolute;
-      left: 17px;
-      color: var(--accent);
-      font-size: 11px;
-      top: 50%;
-      transform: translateY(-50%);
-    }
-    .guide-section ol { counter-reset: list-counter; }
-    .guide-section ol li::before {
-      content: counter(list-counter);
-      position: absolute;
-      left: 14px; top: 50%;
-      transform: translateY(-50%);
-      width: 24px; height: 24px;
-      background: linear-gradient(135deg, var(--accent2), rgba(124,92,252,0.8));
-      border-radius: 7px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      font-weight: 800;
-      color: #fff;
-      box-shadow: 0 2px 8px rgba(124,92,252,0.3);
-    }
-
-    .guide-section strong { color: #fff; font-weight: 700; }
-    .highlight { color: var(--accent); font-weight: 600; }
-    .highlight-orange { color: var(--accent3); font-weight: 600; }
-
-    /* Tip & Warning boxes */
-    .tip-box {
-      display: flex;
-      gap: 16px;
-      background: linear-gradient(135deg, rgba(0,229,160,0.07), rgba(0,229,160,0.03));
-      border: 1px solid rgba(0,229,160,0.2);
-      border-left: 3px solid var(--accent);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      padding: 20px 22px;
-      margin: 26px 0;
-    }
-    .tip-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
-    .tip-box p { margin: 0; font-size: 15px; color: rgba(255,255,255,0.82); }
-
-    .warn-box {
-      display: flex;
-      gap: 16px;
-      background: linear-gradient(135deg, rgba(255,107,53,0.08), rgba(255,107,53,0.03));
-      border: 1px solid rgba(255,107,53,0.22);
-      border-left: 3px solid var(--accent3);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      padding: 20px 22px;
-      margin: 26px 0;
-    }
-    .warn-box p { margin: 0; font-size: 15px; color: rgba(255,255,255,0.82); }
-
-    /* Images */
-    .guide-img {
-      width: 100%;
-      max-width: 740px;
-      height: auto;
-      border-radius: 18px;
-      border: 1px solid rgba(255,255,255,0.07);
-      display: block;
-      margin: 30px auto 0;
-      box-shadow: 0 16px 48px rgba(0,0,0,0.45), 0 0 0 1px rgba(124,92,252,0.08);
-      transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), box-shadow 0.35s ease;
-    }
-    .guide-img:hover {
-      transform: translateY(-5px) scale(1.005);
-      box-shadow: 0 28px 64px rgba(0,0,0,0.55), 0 0 0 1px rgba(124,92,252,0.16);
-    }
-    .guide-caption {
-      text-align: center;
-      font-size: 13px;
-      color: var(--text-muted);
-      margin: 12px auto 38px;
-      font-style: italic;
-      max-width: 580px;
-      line-height: 1.6;
-    }
-
-    /* FAQ */
-    .faq-item {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.07);
-      border-radius: 16px;
-      margin-bottom: 10px;
-      overflow: hidden;
-      transition: border-color 0.25s, background 0.25s;
-    }
-    .faq-item:hover {
-      border-color: rgba(124,92,252,0.28);
-      background: rgba(124,92,252,0.04);
-    }
-    .faq-q {
-      padding: 20px 24px;
-      font-size: 16px;
-      font-weight: 600;
-      color: #fff;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      user-select: none;
-    }
-    .faq-q::before {
-      content: '?';
-      width: 30px;
-      height: 30px;
-      background: rgba(124,92,252,0.22);
-      border: 1px solid rgba(124,92,252,0.3);
-      border-radius: 9px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      font-weight: 800;
-      color: #a78bfa;
-      flex-shrink: 0;
-    }
-    .faq-a {
-      padding: 0 24px 20px 68px;
-      font-size: 15.5px;
-      color: rgba(255,255,255,0.70);
-      line-height: 1.82;
-    }
-
-    /* Bonus Section */
-    .bonus-section {
-      background: linear-gradient(135deg,
-        rgba(255,215,0,0.06) 0%,
-        rgba(255,107,53,0.08) 40%,
-        rgba(124,92,252,0.08) 100%
-      );
-      border: 1px solid rgba(255,215,0,0.18);
-      border-radius: var(--radius);
-      padding: 40px 44px;
-      margin-bottom: 68px;
-      position: relative;
-      overflow: hidden;
-    }
-    .bonus-section::before {
-      content: '💡';
-      position: absolute;
-      right: 24px; top: 24px;
-      font-size: 56px;
-      opacity: 0.12;
-      pointer-events: none;
-    }
-    .bonus-section h2 {
-      font-family: 'Fredoka', sans-serif;
-      font-size: 26px;
-      color: #fff;
-      margin-bottom: 16px;
-    }
-    .bonus-section p {
-      font-size: 16.5px;
-      color: var(--text-body);
-      line-height: 1.92;
-      margin: 0;
-    }
-
-    /* Article footer note */
-    .article-footer-note {
-      padding: 22px 28px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-      border-radius: var(--radius);
-      background: rgba(255,255,255,0.025);
-      color: var(--text-muted);
-      font-size: 14px;
-      line-height: 1.7;
-      margin-top: 60px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .article-footer-note span { color: var(--accent); font-weight: 600; }
-
-    /* Back to top */
-    .back-to-top {
-      position: fixed;
-      bottom: 32px; right: 32px;
-      width: 52px; height: 52px;
-      background: linear-gradient(135deg, var(--accent2), var(--accent));
-      border: none;
-      border-radius: 50%;
-      color: #fff;
-      font-size: 20px;
-      cursor: pointer;
-      opacity: 0;
-      transform: translateY(20px) scale(0.9);
-      transition: all 0.3s cubic-bezier(0.22,1,0.36,1);
-      z-index: 999;
-      box-shadow: 0 4px 20px rgba(124,92,252,0.4);
-    }
-    .back-to-top.visible {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-    }
-    .back-to-top:hover {
-      transform: translateY(-4px) scale(1.05);
-      box-shadow: 0 10px 30px rgba(124,92,252,0.55);
-    }
-
-    /* ══════════════════════════════ MORE GUIDES SECTION ══════════════════════════════ */
-    .more-guides-section {
-      max-width: 900px;
-      margin: 0 auto 52px;
-      padding: 0 24px;
-      position: relative;
-      z-index: 1;
-    }
-    .more-guides-head {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 26px;
-    }
-    .more-guides-divider {
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(124,92,252,0.5), rgba(0,229,160,0.3), transparent);
-    }
-    .more-guides-label {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      background: linear-gradient(135deg, rgba(124,92,252,0.15), rgba(0,229,160,0.08));
-      border: 1px solid rgba(124,92,252,0.28);
-      border-radius: 999px;
-      padding: 9px 22px;
-      white-space: nowrap;
-    }
-    .more-guides-label span.label-text {
-      font-family: 'Fredoka', sans-serif;
-      font-size: 18px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #fff 30%, rgba(200,185,255,0.95) 65%, #00e5a0);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      letter-spacing: 0.04em;
-    }
-    .more-guides-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-    }
-    .more-guide-card {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 14px 16px;
-      border-radius: 18px;
-      background: rgba(15,20,60,0.7);
-      border: 1px solid rgba(255,255,255,0.07);
-      text-decoration: none;
-      color: #fff;
-      transition: all 0.28s cubic-bezier(0.22,1,0.36,1);
-      position: relative;
-      overflow: hidden;
-      backdrop-filter: blur(8px);
-    }
-    .more-guide-card::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, var(--accent2), var(--accent));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.3s ease;
-    }
-    .more-guide-card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(124,92,252,0.28);
-      box-shadow: 0 18px 48px rgba(0,0,0,0.45);
-      background: rgba(20,28,80,0.85);
-    }
-    .more-guide-card:hover::after { transform: scaleX(1); }
-    .more-guide-card img {
-      width: 54px; height: 54px;
-      object-fit: cover;
-      border-radius: 12px;
-      flex-shrink: 0;
-      transition: transform 0.28s ease;
-    }
-    .more-guide-card:hover img { transform: scale(1.08) rotate(-2deg); }
-    .more-guide-card .mgc-info { flex: 1; min-width: 0; }
-    .more-guide-card .mgc-info h3 {
-      font-size: 13px;
-      font-weight: 800;
-      color: #fff;
-      line-height: 1.3;
-      overflow: hidden;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      margin-bottom: 4px;
-    }
-    .more-guide-card .mgc-info p { font-size: 11px; color: rgba(255,255,255,0.4); margin: 0; }
-    .editor-badge {
-      position: absolute;
-      top: 8px; right: 8px;
-      background: linear-gradient(135deg, #ffd700, #ffaa00);
-      color: #000;
-      font-size: 9px;
-      font-weight: 800;
-      padding: 3px 8px;
-      border-radius: 6px;
-      box-shadow: 0 2px 8px rgba(255,215,0,0.3);
-    }
-
-    /* ══════════════════════════════ SUGGESTION CODES SECTION ══════════════════════════════ */
-    .more-section {
-      max-width: 900px;
-      margin: 52px auto 32px;
-      padding: 0 24px;
-      position: relative;
-      z-index: 1;
-    }
-    .more-section-head {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-    .more-divider-line {
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(124,92,252,0.5), rgba(0,229,160,0.3), transparent);
-    }
-    .more-divider-label {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      background: linear-gradient(135deg, rgba(124,92,252,0.15), rgba(0,229,160,0.08));
-      border: 1px solid rgba(124,92,252,0.28);
-      border-radius: 999px;
-      padding: 9px 22px;
-      white-space: nowrap;
-    }
-    .more-text {
-      font-family: 'Fredoka', sans-serif;
-      font-size: 18px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #fff 30%, rgba(200,185,255,0.95) 65%, #00e5a0);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      letter-spacing: 0.04em;
-    }
-    .more-fire { font-size: 18px; }
-    .more-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 14px;
-    }
-    .more-card {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 16px 18px;
-      border-radius: 18px;
-      background: rgba(15,20,60,0.7);
-      border: 1px solid rgba(255,255,255,0.07);
-      text-decoration: none;
-      color: #fff;
-      transition: all 0.28s cubic-bezier(0.22,1,0.36,1);
-      position: relative;
-      overflow: hidden;
-      backdrop-filter: blur(8px);
-    }
-    .more-card::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, #7c5cfc, #00e5a0);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.3s ease;
-    }
-    .more-card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(124,92,252,0.28);
-      box-shadow: 0 18px 48px rgba(0,0,0,0.45);
-    }
-    .more-card:hover::after { transform: scaleX(1); }
-    .more-card img {
-      width: 54px; height: 54px;
-      border-radius: 12px;
-      object-fit: cover;
-      flex-shrink: 0;
-      transition: transform 0.28s ease;
-    }
-    .more-card:hover img { transform: scale(1.08) rotate(-2deg); }
-    .more-info h3 {
-      font-size: 14px;
-      font-weight: 700;
-      color: #fff;
-      line-height: 1.3;
-      margin: 0 0 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .more-info p { font-size: 11px; color: rgba(255,255,255,0.42); margin: 0; }
-
-    /* ══════════════════════════════ WIKI INLINE CARDS ══════════════════════════════ */
-    .wiki-section-inline {
-      max-width: 900px;
-      margin: 44px auto;
-      padding: 36px 32px;
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.07);
-      border-radius: 24px;
-      position: relative;
-      z-index: 1;
-    }
-    .wiki-section-inline > h2 {
-      font-family: 'Fredoka', sans-serif !important;
-      font-size: 20px !important;
-      color: #fff !important;
-      margin-bottom: 6px !important;
-    }
-    .wiki-section-inline > p {
-      font-size: 13px !important;
-      color: rgba(255,255,255,0.42) !important;
-      margin-bottom: 24px !important;
-    }
-    .wiki-inline-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-    }
-    .wiki-inline-card {
-      background: rgba(255,255,255,0.04);
-      border-radius: 16px;
-      padding: 20px;
-      transition: all 0.25s cubic-bezier(0.22,1,0.36,1);
-      border: 1px solid rgba(255,255,255,0.06);
-      text-decoration: none;
-      display: block;
-    }
-    .wiki-inline-card:hover {
-      background: rgba(124,92,252,0.1);
-      border-color: rgba(124,92,252,0.28);
-      transform: translateY(-4px);
-      box-shadow: 0 14px 36px rgba(0,0,0,0.35);
-    }
-    .wiki-inline-card h3 {
-      font-size: 13.5px;
-      color: #fff;
-      font-weight: 700;
-      margin: 10px 0 6px;
-      line-height: 1.4;
-    }
-    .wiki-inline-card p {
-      font-size: 11.5px;
-      color: rgba(255,255,255,0.47);
-      margin: 0 0 14px;
-      line-height: 1.55;
-    }
-    .badge {
-      font-size: 10px !important;
-      font-weight: 800 !important;
-      padding: 3px 9px !important;
-      border-radius: 20px !important;
-    }
-    .read-link {
-      font-size: 12px;
-      color: var(--accent);
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: gap 0.2s;
-    }
-    .wiki-inline-card:hover .read-link { gap: 9px; }
-
-    /* ══════════════════════════════ COMMENT FORM ══════════════════════════════ */
-    .comment-clean {
-      max-width: 900px;
-      margin: 44px auto 60px;
-      background: rgba(255,255,255,0.025);
-      border: 1px solid rgba(255,255,255,0.07);
-      border-radius: 24px;
-      padding: 44px 40px;
-      position: relative;
-      z-index: 1;
-    }
-    .comment-clean input,
-    .comment-clean textarea {
-      transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
-    }
-    .comment-clean input:focus,
-    .comment-clean textarea:focus {
-      border-color: rgba(124,92,252,0.45) !important;
-      background: rgba(255,255,255,0.07) !important;
-      box-shadow: 0 0 0 3px rgba(124,92,252,0.10) !important;
-    }
-    .comment-clean button {
-      transition: all 0.28s cubic-bezier(0.22,1,0.36,1) !important;
-    }
-    .comment-clean button:hover {
-      background: linear-gradient(135deg, #8b5cf6, #b065fc) !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 10px 28px rgba(124,92,252,0.35) !important;
-    }
-
-    /* ══════════════════════════════ RESPONSIVE ══════════════════════════════ */
-    @media (max-width: 968px) {
-      .wiki-inline-grid { grid-template-columns: repeat(2, 1fr) !important; }
-      .more-guides-grid { grid-template-columns: repeat(2, 1fr) !important; }
-    }
-    @media (max-width: 640px) {
-      .wiki-inline-grid { grid-template-columns: 1fr !important; gap: 12px !important; }
-      .wiki-section-inline { padding: 24px 18px !important; margin: 24px 16px !important; }
-      .more-guides-grid { grid-template-columns: 1fr !important; gap: 9px !important; }
-      .more-guide-card { padding: 10px 12px !important; border-radius: 14px !important; }
-      .more-guide-card img { width: 42px !important; height: 42px !important; }
-      .more-guide-card .mgc-info h3 { font-size: 12px !important; }
-      .more-guides-section { padding: 0 14px; }
-      .more-guides-label span.label-text { font-size: 15px !important; }
-      .comment-clean { padding: 28px 20px !important; margin: 24px 16px !important; }
-      .more-grid { grid-template-columns: 1fr !important; gap: 10px !important; }
-      .more-card { padding: 12px 14px !important; }
-      .more-card img { width: 48px !important; height: 48px !important; }
-      .more-info h3 { font-size: 13px !important; }
-      .hero-card { padding: 36px 26px 32px; }
-      .article-container { padding: 0 16px; }
-      .quick-nav { padding: 24px 20px; }
-      .bonus-section { padding: 28px 24px; }
-      .article-intro { padding: 22px 22px; }
-      .guide-section ul li, .guide-section ol li { padding: 10px 14px 10px 44px; font-size: 14.5px; }
-      .more-section { padding: 0 14px; }
-      .game-banner { padding: 0 14px; }
-      .game-quick-links { padding: 0 14px; gap: 10px; }
-    }
-
-    @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(22px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/css/game-guides/game-guides-v3.css" />
+  <link rel="stylesheet" href="../assets/css/game-guides/pages/kick-a-lucky-block.css" />
+
+  <link rel="stylesheet" href="../assets/css/comment.css" />
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
 </head>
 
 <body>
@@ -1432,27 +99,27 @@
     </a>
     
     <nav class="gh-nav">
-      <a href="../guides" class="nav-box nav-link">Guides</a>
+      <a href="../pages/guides" class="nav-box nav-link">Guides</a>
       
       <div id="codesDropdown" class="nav-dropdown">
         <button class="mini-btn" id="codesBtn">
           Codes <span class="dropdown-arrow">▼</span>
         </button>
         <div class="nav-menu" id="codesMenu">
-          <a class="nav-item" href="../gamecode">Game Codes</a>
-          <a class="nav-item" href="../promo-latest-codes">Promo Codes</a>
+          <a class="nav-item" href="../pages/gamecode">Game Codes</a>
+          <a class="nav-item" href="../promo/promo-latest-codes">Promo Codes</a>
         </div>
       </div>
       
-      <a href="../wiki" class="nav-box nav-link">Wiki</a>
+      <a href="../pages/wiki" class="nav-box nav-link">Wiki</a>
       
       <div id="moreDropdown" class="nav-dropdown">
         <button class="mini-btn" id="moreBtn">
           More <span class="dropdown-arrow">▼</span>
         </button>
         <div class="nav-menu" id="moreMenu">
-          <a class="nav-item" href="../guides">Game Calculator</a>
-          <a class="nav-item" href="../wiki">Roblox Outfit</a>
+          <a class="nav-item" href="../pages/guides">Game Calculator</a>
+          <a class="nav-item" href="../pages/wiki">Roblox Outfit</a>
         </div>
       </div>
     </nav>
@@ -1461,7 +128,7 @@
   <!-- Bottom: Search Bar (Centered) -->
   <div class="gh-search">
     <div class="gh-search-box">
-      <span class="gh-search-icon">🔍</span>
+      <span class="gh-search-icon"><i class="bbi bbi-search" aria-hidden="true"></i></span>
       <input id="guideSearchInput" type="text" class="gh-search-input" placeholder="Search Game Guides..." autocomplete="off">
       <button class="gh-clear-btn" id="ghClearBtn" type="button">✕</button>
     </div>
@@ -1475,13 +142,13 @@
     <div class="article-hero">
       <div class="hero-card">
         <div class="hero-shimmer"></div>
-        <div class="hero-badge">🎮 Game Guide</div>
-        <h1>🎯 Kick A Lucky Block<br>Complete Beginner Guide (2026)</h1>
+        <div class="hero-badge"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Guide</div>
+        <h1><i class="bbi bbi-target" aria-hidden="true"></i> Kick A Lucky Block<br>Complete Beginner Guide (2026)</h1>
         <div class="hero-meta">
-          <span class="meta-pill">📅 Updated April 2026</span>
-          <span class="meta-pill">⏱️ 15 min read</span>
-          <span class="meta-pill">🏷️ Beginner · Simulator · Farming</span>
-          <span class="meta-pill">✅ Verified by BLOXBURST</span>
+          <span class="meta-pill"><i class="bbi bbi-calendar" aria-hidden="true"></i> Updated April 2026</span>
+          <span class="meta-pill"><i class="bbi bbi-timer" aria-hidden="true"></i> 15 min read</span>
+          <span class="meta-pill"><i class="bbi bbi-tag" aria-hidden="true"></i> Beginner · Simulator · Farming</span>
+          <span class="meta-pill"><i class="bbi bbi-circle-check" aria-hidden="true"></i> Verified by BLOXBURST</span>
         </div>
       </div>
     </div>
@@ -1500,7 +167,7 @@
 
       <!-- TOC -->
       <div class="quick-nav">
-        <h3>📑 Table of Contents</h3>
+        <h3><i class="bbi bbi-file-text" aria-hidden="true"></i> Table of Contents</h3>
         <ul>
           <li><a href="#tip1">1. Core Loop: Kick, Run, Secure</a></li>
           <li><a href="#tip2">2. Upgrade Strategy: Power vs. Speed Balance</a></li>
@@ -1508,8 +175,8 @@
           <li><a href="#tip4">4. Mutations, AFK Setup & Offline Earnings</a></li>
           <li><a href="#tip5">5. Rebirth System: When & How to Reset</a></li>
           <li><a href="#tip6">6. Bonus Boosts: Friends, Game Passes & Click Targets</a></li>
-          <li><a href="#bonus">💡 Pro Organization Tip</a></li>
-          <li><a href="#faq">❓ Frequently Asked Questions</a></li>
+          <li><a href="#bonus"><i class="bbi bbi-lightbulb" aria-hidden="true"></i> Pro Organization Tip</a></li>
+          <li><a href="#faq"><i class="bbi bbi-circle-help" aria-hidden="true"></i> Frequently Asked Questions</a></li>
         </ul>
       </div>
 
@@ -1519,7 +186,7 @@
         <p>Everything in Kick A Lucky Block revolves around one tense cycle: launch your lucky block, then sprint back to base before a destructive wave catches you. Nail it, and you earn a Brainrot — a quirky collectible that generates passive income. Fail, and you lose that reward entirely.</p>
         <h3>Master the Perfect Kick Timing</h3>
         <p>When you hold to charge your kick, a bar fills up. Hitting the very top triggers a <span class="highlight">Perfect</span> bonus that significantly increases distance. Greater distance directly improves the rarity and earning potential of your Brainrot.</p>
-        <div class="tip-box"><div class="tip-icon">💡</div><p><strong>Pro Tip:</strong> Practice Perfect timing in low-stakes early runs before pushing for max distance. Consistency beats luck every time.</p></div>
+        <div class="tip-box"><div class="tip-icon"><i class="bbi bbi-lightbulb" aria-hidden="true"></i></div><p><strong>Pro Tip:</strong> Practice Perfect timing in low-stakes early runs before pushing for max distance. Consistency beats luck every time.</p></div>
         <h3>Don't Ignore the Wave</h3>
         <p>The wave moves fast — if it catches you before you return to base, you lose the Brainrot. Always prioritize your return path. If your run speed feels tight, don't push for max distance until you've upgraded your movement.</p>
         <h3>Claim Rewards Immediately</h3>
@@ -1538,7 +205,7 @@
         <p>Run speed is your safety net. Alternate purchases between weights and speed early on. If you're consistently getting caught, pause power upgrades and focus on speed.</p>
         <h3>Manual Bonus: Click Those Purple Targets</h3>
         <p>Clicking purple circular targets grants a temporary <span class="highlight-orange">double-power boost</span>. If you're playing actively, make clicking these a habit.</p>
-        <div class="warn-box"><div class="tip-icon">⚠️</div><p><strong>Don't Max One Stat:</strong> Maxing kick power without upgrading speed is the most common beginner mistake. Always alternate upgrades.</p></div>
+        <div class="warn-box"><div class="tip-icon"><i class="bbi bbi-triangle-alert" aria-hidden="true"></i></div><p><strong>Don't Max One Stat:</strong> Maxing kick power without upgrading speed is the most common beginner mistake. Always alternate upgrades.</p></div>
         <img src="../Images/weight-shop-speed-stand-kick-a-lucky-block.webp" alt="Weight Shop and Speed Stand upgrade interfaces" class="guide-img">
         <p class="guide-caption">Figure 2: Balance kick power (weights) and run speed upgrades for optimal progress.</p>
       </div>
@@ -1572,7 +239,7 @@
           <li>Ensure your character is in a safe AFK position</li>
           <li>Verify weights are generating kick power passively</li>
         </ol>
-        <div class="tip-box"><div class="tip-icon">⚡</div><p>This 60-second pre-logout routine can <strong>double your passive income</strong> while you're away.</p></div>
+        <div class="tip-box"><div class="tip-icon"><i class="bbi bbi-zap" aria-hidden="true"></i></div><p>This 60-second pre-logout routine can <strong>double your passive income</strong> while you're away.</p></div>
         <img src="../Images/mutations-afk-setup-kick-a-lucky-block.webp" alt="Mutated Brainrot icons and AFK setup" class="guide-img">
         <p class="guide-caption">Figure 4: Replace non-mutated Brainrots first, and optimize your AFK setup before logging off.</p>
       </div>
@@ -1612,7 +279,7 @@
 
       <!-- BONUS -->
       <div class="bonus-section" id="bonus">
-        <h2>💡 Honorable Mention: The Bottom-Floor Strategy</h2>
+        <h2><i class="bbi bbi-lightbulb" aria-hidden="true"></i> Honorable Mention: The Bottom-Floor Strategy</h2>
         <p>Place your highest-earning Brainrots on the bottom floor of your base for <strong>visual efficiency.</strong> When rapidly upgrading or swapping units, having your money-makers in a consistent, easy-to-scan location reduces decision time. It's a tiny organizational tweak, but over hundreds of sessions, those saved seconds compound into meaningful progress.</p>
       </div>
 
@@ -1625,7 +292,7 @@
         <div class="faq-item"><div class="faq-q">Do codes work in Kick A Lucky Block?</div><div class="faq-a">Codes are occasionally released for free Brainrots or boosts. Check the BLOXBURST Codes page for verified, working codes. Always redeem immediately — codes expire fast!</div></div>
       </div>
 
-      <div class="article-footer-note"><span>✅ Updated for April 2026</span> — Game mechanics, upgrade costs, and UI elements may shift with major updates. Bookmark this page and check back for revisions.</div>
+      <div class="article-footer-note"><span><i class="bbi bbi-circle-check" aria-hidden="true"></i> Updated for April 2026</span> — Game mechanics, upgrade costs, and UI elements may shift with major updates. Bookmark this page and check back for revisions.</div>
     </div>
 
   </main>
@@ -1634,7 +301,7 @@
   <section class="more-guides-section">
     <div class="more-guides-head">
       <div class="more-guides-divider"></div>
-      <div class="more-guides-label"><span>📖</span><span class="label-text">More Guides</span><span>📖</span></div>
+      <div class="more-guides-label"><span><i class="bbi bbi-book-open" aria-hidden="true"></i></span><span class="label-text">More Guides</span><span><i class="bbi bbi-book-open" aria-hidden="true"></i></span></div>
       <div class="more-guides-divider"></div>
     </div>
     <div class="more-guides-grid" id="moreGuidesGrid"></div>
@@ -1644,7 +311,7 @@
   <section class="more-section" id="moreSection">
     <div class="more-section-head">
       <div class="more-divider-line"></div>
-      <div class="more-divider-label"><span class="more-fire">🎮</span><span class="more-text">Suggestion Codes</span><span class="more-fire">🎮</span></div>
+      <div class="more-divider-label"><span class="more-fire"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span><span class="more-text">Suggestion Codes</span><span class="more-fire"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span></div>
       <div class="more-divider-line"></div>
     </div>
     <div class="more-grid" id="moreGrid"></div>
@@ -1684,52 +351,52 @@
       </a>
     </div>
     <div style="text-align:center; margin-top:28px;">
-      <a href="../wiki" style="display:inline-flex; align-items:center; gap:9px; background:rgba(124,92,252,0.12); border:1px solid rgba(124,92,252,0.25); color:#c4b5fd; text-decoration:none; padding:11px 26px; border-radius:999px; font-size:13px; font-weight:700; transition:all 0.25s ease; letter-spacing:0.02em;" onmouseover="this.style.background='rgba(124,92,252,0.22)';this.style.borderColor='rgba(124,92,252,0.45)'" onmouseout="this.style.background='rgba(124,92,252,0.12)';this.style.borderColor='rgba(124,92,252,0.25)'">
-        📚 Open Wiki
+      <a href="../pages/wiki" style="display:inline-flex; align-items:center; gap:9px; background:rgba(124,92,252,0.12); border:1px solid rgba(124,92,252,0.25); color:#c4b5fd; text-decoration:none; padding:11px 26px; border-radius:999px; font-size:13px; font-weight:700; transition:all 0.25s ease; letter-spacing:0.02em;" onmouseover="this.style.background='rgba(124,92,252,0.22)';this.style.borderColor='rgba(124,92,252,0.45)'" onmouseout="this.style.background='rgba(124,92,252,0.12)';this.style.borderColor='rgba(124,92,252,0.25)'">
+        <i class="bbi bbi-library" aria-hidden="true"></i> Open Wiki
       </a>
     </div>
   </section>
 
   <!-- COMMENT FORM -->
-  <section class="comment-clean">
-    <div style="margin-bottom:30px;">
-      <h2 style="font-family:'Fredoka',sans-serif; font-size:24px; color:#fff; margin:0 0 8px; display:flex; align-items:center; gap:10px;"><span>💬</span><span>Leave a Comment</span></h2>
-      <p style="font-size:13px; color:rgba(255,255,255,0.42); margin:0;">Have a question or feedback about Kick A Lucky Block? Send it to us!</p>
+  <section class="bb-comment">
+    <div class="bb-comment-head">
+      <h2><span><i class="bbi bbi-message-circle" aria-hidden="true"></i></span><span>Leave a Comment</span></h2>
+      <p>Have a question or feedback about Kick A Lucky Block? Send it to us!</p>
     </div>
     <form action="https://formspree.io/f/mojnpjgd" method="POST" id="commentForm">
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
-        <div>
-          <label style="font-size:12px; color:rgba(255,255,255,0.50); display:block; margin-bottom:7px; font-weight:600; letter-spacing:0.03em;">YOUR NAME</label>
-          <input type="text" name="name" placeholder="Enter your name" required style="width:100%; padding:13px 16px; border-radius:11px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.04); color:#fff; font-size:14px; outline:none; font-family:'DM Sans',sans-serif;">
+      <div class="bb-comment-row">
+        <div class="bb-comment-field">
+          <label for="cName">Your Name</label>
+          <input type="text" id="cName" name="name" placeholder="Enter your name" required>
         </div>
-        <div>
-          <label style="font-size:12px; color:rgba(255,255,255,0.50); display:block; margin-bottom:7px; font-weight:600; letter-spacing:0.03em;">YOUR EMAIL</label>
-          <input type="email" name="email" placeholder="Enter your email" required style="width:100%; padding:13px 16px; border-radius:11px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.04); color:#fff; font-size:14px; outline:none; font-family:'DM Sans',sans-serif;">
+        <div class="bb-comment-field">
+          <label for="cEmail">Your Email</label>
+          <input type="email" id="cEmail" name="email" placeholder="Enter your email" required>
         </div>
       </div>
-      <div style="margin-bottom:22px;">
-        <label style="font-size:12px; color:rgba(255,255,255,0.50); display:block; margin-bottom:7px; font-weight:600; letter-spacing:0.03em;">YOUR COMMENT</label>
-        <textarea name="message" placeholder="Write your comment here..." required rows="5" style="width:100%; padding:13px 16px; border-radius:11px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.04); color:#fff; font-size:14px; outline:none; resize:vertical; font-family:'DM Sans',sans-serif;"></textarea>
+      <div class="bb-comment-field full">
+        <label for="cMessage">Your Comment</label>
+        <textarea id="cMessage" name="message" placeholder="Write your comment here..." required rows="5"></textarea>
       </div>
-      <button type="submit" style="width:100%; background:linear-gradient(135deg,#7c3aed,#a855f7); color:#fff; border:none; padding:15px 28px; border-radius:12px; font-size:14px; font-weight:800; cursor:pointer; font-family:'DM Sans',sans-serif; letter-spacing:0.02em;">Send Comment 🚀</button>
+      <button type="submit" class="bb-comment-btn">Send Comment <i class="bbi bbi-rocket" aria-hidden="true"></i></button>
     </form>
-    <div id="successMsg" style="display:none; margin-top:20px; background:rgba(0,229,160,0.07); border:1px solid rgba(0,229,160,0.2); border-radius:12px; padding:16px; text-align:center; color:var(--accent); font-size:14px; font-weight:700;">✅ Comment sent! Thank you for your feedback!</div>
+    <div id="successMsg" class="bb-comment-success" style="display:none;"><i class="bbi bbi-circle-check" aria-hidden="true"></i> Comment sent! Thank you for your feedback!</div>
   </section>
 
   <!-- FOOTER (UNCHANGED) -->
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-left"><div class="footer-logo">BLOXBURST🔥</div><p class="footer-desc">Bloxburst is a Roblox fan site with game codes, promo codes, wiki guides, and tips for popular Roblox games.</p></div>
-      <div class="footer-col"><h4>Navigation</h4><a href="../guides">Guides</a><a href="../gamecode">Game Codes</a><a href="../promo-latest-codes">Promo Codes</a><a href="../wiki">Wiki</a></div>
+      <div class="footer-left"><div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div><p class="footer-desc">Bloxburst is a Roblox fan site with game codes, promo codes, wiki guides, and tips for popular Roblox games.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><a href="../pages/guides">Guides</a><a href="../pages/gamecode">Game Codes</a><a href="../promo/promo-latest-codes">Promo Codes</a><a href="../pages/wiki">Wiki</a></div>
       <div class="footer-col"><h4>More</h4><a href="../Terms-and-Condition/about">About Us</a><a href="../Terms-and-Condition/faq">FAQ</a><a href="../Terms-and-Condition/contactus">Contact Us</a></div>
       <div class="footer-col"><h4>Policies</h4><a href="../Terms-and-Condition/terms">Terms of Use</a><a href="../Terms-and-Condition/privacy">Privacy Policy</a></div>
     </div>
-    <div class="footer-bottom"><div class="footer-meta">v1.0.0 • Powered by Zenken</div><div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div></div>
+    <div class="footer-bottom"><div class="footer-meta">v1.0.0 • Powered by Bloxburst</div><div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div></div>
   </footer>
 
   <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
-  <script src="../script.js"></script>
+  <script src="../assets/js/script.js"></script>
   <script>
     /* ── Back to Top ── */
     const backBtn = document.getElementById('backToTop');
@@ -1761,7 +428,7 @@
     (async () => {
       const input = document.getElementById('guideSearchInput'), clearBtn = document.getElementById('ghClearBtn'), box = document.getElementById('ghSuggestions'), base = '../';
       let guides = [];
-      try { const res = await fetch(base + 'game-guides.json?v=' + Date.now(), { cache: 'no-store' }); const raw = await res.json(); const seen = new Set(); guides = raw.filter(g => { if (seen.has(g.id)) return false; seen.add(g.id); return true; }); } catch (e) { console.warn('Could not load Game-Guides.Json:', e); }
+      try { const res = await fetch(base + 'data/game-guides.json?v=' + Date.now(), { cache: 'no-store' }); const raw = await res.json(); const seen = new Set(); guides = raw.filter(g => { if (seen.has(g.id)) return false; seen.add(g.id); return true; }); } catch (e) { console.warn('Could not load Game-Guides.Json:', e); }
       function search(q) { q = q.toLowerCase().trim(); if (!q) return []; return guides.filter(g => g.title.toLowerCase().includes(q) || (g.description && g.description.toLowerCase().includes(q)) || (g.tags && g.tags.some(t => t.toLowerCase().includes(q)))); }
       function render(results) { box.innerHTML = ''; if (!results.length) { box.innerHTML = `<div class="gh-no-result">No guides found.</div>`; } else { results.slice(0, 6).forEach(g => { const el = document.createElement('div'); el.className = 'gh-suggest-item'; el.innerHTML = `<img src="${base}${g.thumbnail}" alt="${g.title}" loading="lazy" onerror="this.style.display='none'"><div class="gh-suggest-info"><div class="gh-suggest-title">${g.title}</div><div class="gh-suggest-meta">${g.category} · ${g.readTime} read · ${g.releaseDate}</div></div><span class="gh-suggest-pill">Open</span>`; el.addEventListener('click', () => window.location.href = base + g.link); box.appendChild(el); }); } box.classList.add('open'); }
       function hide() { box.classList.remove('open'); box.innerHTML = ''; }
@@ -1774,7 +441,7 @@
     /* ── More Guides Section ── */
     (function () {
       var grid = document.getElementById('moreGuidesGrid'); if (!grid) return; var base = '../'; var currentId = 'kick-a-lucky-block';
-      fetch(base + 'game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
+      fetch(base + 'data/game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
         var seen = new Set(); var guides = data.filter(function (g) { if (seen.has(g.id)) return false; seen.add(g.id); return true; });
         guides = guides.filter(function (g) { return g.id !== currentId; });
         for (var i = guides.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = guides[i]; guides[i] = guides[j]; guides[j] = t; }
@@ -1790,7 +457,7 @@
     /* ── Suggestion Codes Section ── */
     (function () {
       var grid = document.getElementById('moreGrid'); if (!grid) return; var base = '../'; var currentPath = window.location.pathname;
-      fetch(base + 'game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
+      fetch(base + 'data/game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
         var seen = new Set(); var guides = data.filter(function (g) { if (seen.has(g.id)) return false; seen.add(g.id); return true; });
         guides = guides.filter(function (g) { return !currentPath.includes(g.id); });
         for (var i = guides.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = guides[i]; guides[i] = guides[j]; guides[j] = t; }

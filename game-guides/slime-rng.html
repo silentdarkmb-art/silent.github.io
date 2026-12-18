@@ -46,7 +46,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bloxburst.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Game Guides", "item": "https://bloxburst.com/guides" },
+          { "@type": "ListItem", "position": 2, "name": "Game Guides", "item": "https://bloxburst.com/pages/guides" },
           { "@type": "ListItem", "position": 3, "name": "Slime RNG Beginner Guide", "item": "https://bloxburst.com/guides/slime-rng" }
         ]
       },
@@ -64,7 +64,7 @@
 
   <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
   <link rel="preload" as="image" href="../Images/FinalLogo.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 
@@ -76,487 +76,15 @@
     gtag('config', 'G-ELF86MPP23', { 'anonymize_ip': true });
   </script>
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'DM Sans', sans-serif;
-      background: linear-gradient(135deg, #050a2a, #0a0f3d, #02061a);
-      background-attachment: fixed;
-      color: rgba(255,255,255,0.88);
-      overflow-x: hidden;
-      line-height: 1.85;
-    }
-    img { max-width: 100%; height: auto; display: block; }
+  <link rel="stylesheet" href="../assets/css/game-guides/game-guides-v2.css" />
+  <link rel="stylesheet" href="../assets/css/game-guides/pages/slime-rng.css" />
 
-    :root {
-      --accent: #00e5a0;
-      --accent2: #7c5cfc;
-      --accent3: #ff6b35;
-      --surface: rgba(255,255,255,0.04);
-      --border: rgba(255,255,255,0.08);
-      --text-muted: rgba(255,255,255,0.5);
-      --radius: 16px;
-    }
-
-    body::before {
-      content: '';
-      position: fixed; inset: 0;
-      background:
-        radial-gradient(ellipse 80% 50% at 20% 10%, rgba(124,92,252,0.12) 0%, transparent 60%),
-        radial-gradient(ellipse 60% 40% at 80% 80%, rgba(0,229,160,0.08) 0%, transparent 50%),
-        radial-gradient(ellipse 40% 30% at 60% 30%, rgba(255,107,53,0.06) 0%, transparent 40%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* ══════════════════════════════ DROPDOWN ══════════════════════════════ */
-    .dropdown-arrow { font-size: 10px; margin-left: 5px; transition: transform 0.3s ease; display: inline-block; }
-    .nav-dropdown.active .dropdown-arrow { transform: rotate(180deg); }
-    .nav-dropdown { position: relative !important; display: inline-block !important; }
-    .nav-menu {
-      position: absolute !important; top: calc(100% + 10px) !important; left: 50% !important;
-      transform: translateX(-50%) !important; min-width: 180px !important;
-      background: linear-gradient(135deg, #1a1f4d, #252b6b) !important;
-      border: 1px solid rgba(255,255,255,0.1) !important; border-radius: 12px !important;
-      padding: 8px !important; box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
-      z-index: 9999 !important; opacity: 0 !important; visibility: hidden !important;
-      transition: all 0.3s ease !important;
-    }
-    .nav-dropdown.active .nav-menu { opacity: 1 !important; visibility: visible !important; transform: translateX(-50%) translateY(0) !important; }
-    .nav-item { display: block !important; padding: 10px 16px !important; color: rgba(255,255,255,0.9) !important; text-decoration: none !important; border-radius: 8px !important; font-size: 13px !important; font-weight: 600 !important; transition: all 0.2s ease !important; margin: 4px 0 !important; text-align: center !important; white-space: nowrap !important; }
-    .nav-item:hover { background: rgba(125,92,255,0.3) !important; color: #fff !important; }
-
-    /* ══════════════════════════════ GUIDE HEADER ══════════════════════════════ */
-    .guide-header {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 20px;
-      padding: 25px 40px;
-      width: 100%;
-      max-width: 1400px;
-      margin: 0 auto;
-      box-sizing: border-box;
-      position: relative;
-      z-index: 100;
-    }
-
-    .header-top-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      width: 100%;
-      max-width: 1200px;
-    }
-
-    .guide-header .gh-logo { display: inline-flex; align-items: center; text-decoration: none; }
-    .guide-header .gh-logo img { height: 120px; width: auto; object-fit: contain; display: block; }
-    
-
-
-    /* ── Nav buttons ── */
-.guide-header .gh-nav { display: flex; align-items: center; gap: 20px; width: 80%;}
-.guide-header .gh-nav .mini-btn,
-.guide-header .gh-nav .nav-box,
-.guide-header .gh-nav .nav-link {
-  min-width: 130px; height: 46px; padding: 1 20px; font-size: 16px; font-weight: 9999;
-  display: inline-flex; align-items: center; justify-content: center;
-  box-sizing: border-box; white-space: nowrap;
-  
-  /* UPDATED: Darker purple/slate color */
-  background: rgba(45, 50, 85, 0.6);
-  border: 1px solid rgba(125, 92, 255, 0.25);
-  
-  color: #fff;
-  text-decoration: none; cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
-  transition: all 0.25s ease;
-  backdrop-filter: blur(10px);
-}
-
-/* UPDATED Hover Effect */
-.guide-header .gh-nav .mini-btn:hover,
-.guide-header .gh-nav .nav-box:hover {
-  background: rgba(55, 60, 95, 0.75);
-  border-color: rgba(125, 92, 255, 0.45);
-  box-shadow: 0 4px 16px rgba(125, 92, 255, 0.15);
-  transform: translateY(-1px);
-}
-
-    /* ── Search Bar — PRESERVED ── */
-    .guide-header .gh-search { width: 100%; max-width: 700px; position: relative; }
-    .gh-search-box { display: flex; align-items: center; width: 100%; height: 52px; padding: 0 20px; background: rgba(255,255,255,0.07); border: 2px solid rgba(255,255,255,0.15); border-radius: 999px; box-sizing: border-box; gap: 10px; transition: all 0.3s ease; }
-    .gh-search-box:focus-within { border-color: rgba(0,229,160,0.5); background: rgba(255,255,255,0.10); }
-    .gh-search-icon { font-size: 16px; flex-shrink: 0; }
-    .gh-search-input { flex: 1; background: transparent; border: none; outline: none; font-size: 15px; font-family: 'DM Sans', sans-serif; color: #fff; }
-    .gh-search-input::placeholder { color: rgba(255,255,255,0.4); }
-    .gh-clear-btn { background: none; border: none; color: rgba(255,255,255,0.4); cursor: pointer; font-size: 16px; padding: 0; transition: color 0.2s; flex-shrink: 0; }
-    .gh-clear-btn:hover { color: #fff; }
-    .gh-suggestions { position: absolute; top: calc(100% + 8px); left: 0; right: 0; background: linear-gradient(135deg, #181d50, #20266a); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; overflow: hidden; z-index: 9998; display: none; box-shadow: 0 14px 40px rgba(0,0,0,0.55); }
-    .gh-suggestions.open { display: block; }
-    .gh-suggest-item { display: flex; align-items: center; gap: 12px; padding: 10px 14px; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.06); transition: background 0.15s; }
-    .gh-suggest-item:last-child { border-bottom: none; }
-    .gh-suggest-item:hover { background: rgba(255,255,255,0.07); }
-    .gh-suggest-item img { width: 44px; height: 44px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
-    .gh-suggest-info { flex: 1; min-width: 0; }
-    .gh-suggest-title { font-size: 13px; font-weight: 700; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .gh-suggest-meta { font-size: 11px; color: rgba(255,255,255,0.42); margin-top: 2px; }
-    .gh-suggest-pill { font-size: 11px; font-weight: 800; background: rgba(0,229,160,0.15); border: 1px solid rgba(0,229,160,0.3); color: #00e5a0; padding: 3px 10px; border-radius: 999px; flex-shrink: 0; }
-    .gh-no-result { padding: 14px 18px; font-size: 13px; color: rgba(255,255,255,0.4); }
-
-    /* ── HAMBURGER ── */
-    .hamburger-btn { display: none !important; flex-direction: column; justify-content: center; align-items: center; gap: 5px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 10px; padding: 10px 12px; cursor: pointer; z-index: 300 !important; }
-    .hamburger-btn span { display: block; width: 22px; height: 2px; background: #fff; border-radius: 2px; transition: all 0.3s ease; }
-    .hamburger-btn.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .hamburger-btn.open span:nth-child(2) { opacity: 0; }
-    .hamburger-btn.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    /* ── MOBILE MENU ── */
-    .mobile-menu-overlay { display: none; position: fixed; top:0;left:0;right:0;bottom:0; background: rgba(0,0,0,0.5); z-index: 200; }
-    .mobile-menu-overlay.open { display: block; }
-    .mobile-menu-panel { position: fixed; top:0;left:0;right:0; background: linear-gradient(180deg,#1a1f4d,#0f1235); border-bottom: 1px solid rgba(125,92,255,0.3); padding: 0 0 16px; z-index: 250; transform: translateY(-100%); transition: transform 0.35s cubic-bezier(0.4,0,0.2,1); max-height: 90vh; overflow-y: auto; }
-    .mobile-menu-panel.open { transform: translateY(0); }
-    .mobile-menu-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 12px; }
-    .mobile-menu-header span { color: #fff; font-weight: 800; font-size: 16px; }
-    .mobile-menu-close { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 10px; padding: 10px 12px; cursor: pointer; color: #fff; font-size: 18px; line-height: 1; }
-    .mobile-menu-body { padding: 0 16px; display: flex; flex-direction: column; gap: 6px; }
-    .mobile-nav-label { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.35); letter-spacing: 0.08em; padding: 8px 4px 2px; }
-    .mobile-nav-item { display: flex; align-items: center; gap: 12px; padding: 13px 18px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; text-decoration: none; color: #fff; font-size: 14px; font-weight: 700; transition: all 0.2s; }
-    .mobile-nav-item:hover { background: rgba(255,255,255,0.1); }
-    .mobile-nav-item.purple { background: rgba(125,92,255,0.1); border-color: rgba(125,92,255,0.2); color: #c4b5ff; font-size: 13px; font-weight: 600; }
-    .mobile-nav-item.green { background: rgba(0,255,136,0.07); border-color: rgba(0,255,136,0.15); color: #00ff88; font-size: 13px; font-weight: 600; }
-
-    /* ── RESPONSIVE HEADER ── */
-    @media (max-width: 960px) {
-      .guide-header { padding: 20px 20px; gap: 16px; }
-      .header-top-row { flex-direction: column; gap: 14px; }
-      .guide-header .gh-logo img { height: 70px !important; }
-      .guide-header .gh-nav { flex-wrap: wrap; justify-content: center; }
-      .guide-header .gh-nav .mini-btn,
-      .guide-header .gh-nav .nav-box { min-width: 90px !important; font-size: 12px !important; height: 40px !important; }
-      .guide-header .gh-search { max-width: 100%; }
-    }
-
-    @media (max-width: 768px) {
-      .guide-header .gh-nav .mini-btn,
-      .guide-header .gh-nav .nav-box,
-      .guide-header .gh-nav .nav-dropdown { display: none !important; }
-      .hamburger-btn { display: flex !important; }
-    }
-
-    @media (max-width: 600px) {
-      .guide-header { padding: 16px 14px; gap: 12px; }
-      .guide-header .gh-logo img { height: 60px !important; }
-      .gh-search-box { height: 46px !important; }
-    }
-
-    /* ══════════════════════════════ ARTICLE STYLES ══════════════════════════════ */
-    .page { position: relative; z-index: 1; }
-    .article-hero { position: relative; max-width: 900px; margin: 36px auto 0; padding: 0 24px; }
-    .hero-card { position: relative; background: linear-gradient(135deg, rgba(124,92,252,0.2) 0%, rgba(0,229,160,0.1) 50%, rgba(255,107,53,0.12) 100%); border: 1px solid rgba(124,92,252,0.3); border-radius: 24px; padding: 52px 48px 44px; overflow: hidden; animation: fadeSlideUp 0.6s ease both; }
-    .hero-card::before { content: ''; position: absolute; top: -60px; right: -60px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(124,92,252,0.18) 0%, transparent 70%); pointer-events: none; }
-    .hero-card::after { content: ''; position: absolute; bottom: -40px; left: -40px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(0,229,160,0.1) 0%, transparent 70%); pointer-events: none; }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(124,92,252,0.2); border: 1px solid rgba(124,92,252,0.4); border-radius: 999px; padding: 6px 16px; font-size: 13px; font-weight: 600; color: #a78bfa; margin-bottom: 20px; letter-spacing: 0.04em; }
-    .hero-card h1 { font-family: 'Fredoka', sans-serif; font-size: clamp(28px, 4vw, 42px); font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 20px; }
-    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px; }
-    .meta-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 999px; padding: 5px 14px; font-size: 13px; color: var(--text-muted); font-weight: 500; }
-    .article-container { max-width: 900px; margin: 40px auto 80px; padding: 0 24px; }
-    .article-intro { font-size: 17px; line-height: 1.9; color: rgba(255,255,255,0.78); margin-bottom: 40px; padding: 28px 32px; background: var(--surface); border-left: 3px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; animation: fadeSlideUp 0.7s 0.1s ease both; }
-    .quick-nav { background: rgba(124,92,252,0.07); border: 1px solid rgba(124,92,252,0.2); border-radius: var(--radius); padding: 28px 32px; margin-bottom: 52px; animation: fadeSlideUp 0.7s 0.15s ease both; }
-    .quick-nav h3 { font-family: 'Fredoka', sans-serif; font-size: 20px; color: #fff; margin-bottom: 18px; display: flex; align-items: center; gap: 8px; }
-    .quick-nav ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 4px 20px; }
-    .quick-nav li { counter-increment: toc; }
-    .quick-nav a { display: flex; align-items: center; gap: 10px; padding: 9px 0; color: rgba(255,255,255,0.65); text-decoration: none; font-size: 14.5px; font-weight: 500; border-bottom: 1px solid rgba(255,255,255,0.05); transition: color 0.2s, padding-left 0.2s; }
-    .quick-nav a::before { content: '→'; color: var(--accent); font-size: 13px; opacity: 0; transition: opacity 0.2s; }
-    .quick-nav a:hover { color: var(--accent); padding-left: 4px; }
-    .quick-nav a:hover::before { opacity: 1; }
-    .guide-section { margin-bottom: 64px; animation: fadeSlideUp 0.6s ease both; }
-    .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
-    .section-number { width: 40px; height: 40px; background: linear-gradient(135deg, var(--accent2), var(--accent)); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 700; color: #fff; flex-shrink: 0; }
-    .guide-section h2 { font-family: 'Fredoka', sans-serif; font-size: clamp(22px, 3vw, 28px); color: #fff; font-weight: 700; }
-    .guide-section h3 { font-family: 'Fredoka', sans-serif; font-size: 20px; color: rgba(255,255,255,0.95); margin: 32px 0 12px; display: flex; align-items: center; gap: 8px; }
-    .guide-section h3::before { content: ''; display: inline-block; width: 4px; height: 18px; background: var(--accent); border-radius: 2px; }
-    .guide-section p { font-size: 16.5px; color: rgba(255,255,255,0.78); margin-bottom: 18px; line-height: 1.9; }
-    .guide-section ul, .guide-section ol { margin-bottom: 20px; padding-left: 0; list-style: none; }
-    .guide-section ul li, .guide-section ol li { position: relative; padding: 10px 16px 10px 44px; margin-bottom: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; font-size: 15.5px; color: rgba(255,255,255,0.8); counter-increment: list-counter; }
-    .guide-section ul li::before { content: '✦'; position: absolute; left: 16px; color: var(--accent); font-size: 12px; top: 50%; transform: translateY(-50%); }
-    .guide-section ol { counter-reset: list-counter; }
-    .guide-section ol li::before { content: counter(list-counter); position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 22px; height: 22px; background: var(--accent2); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; }
-    .guide-section strong { color: #fff; font-weight: 600; }
-    .highlight { color: var(--accent); font-weight: 600; }
-    .highlight-orange { color: var(--accent3); font-weight: 600; }
-    .tip-box { display: flex; gap: 14px; background: rgba(0,229,160,0.07); border: 1px solid rgba(0,229,160,0.2); border-radius: 12px; padding: 18px 20px; margin: 24px 0; }
-    .tip-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
-    .tip-box p { margin: 0; font-size: 15px; color: rgba(255,255,255,0.8); }
-    .warn-box { display: flex; gap: 14px; background: rgba(255,107,53,0.07); border: 1px solid rgba(255,107,53,0.2); border-radius: 12px; padding: 18px 20px; margin: 24px 0; }
-    .warn-box p { margin: 0; font-size: 15px; color: rgba(255,255,255,0.8); }
-    .guide-img { width: 100%; max-width: 740px; height: auto; border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); display: block; margin: 28px auto 0; box-shadow: 0 12px 40px rgba(0,0,0,0.4); transition: transform 0.3s, box-shadow 0.3s; }
-    .guide-img:hover { transform: translateY(-4px); box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
-    .guide-caption { text-align: center; font-size: 13px; color: var(--text-muted); margin: 10px auto 36px; font-style: italic; max-width: 600px; }
-    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 12px; overflow: hidden; transition: border-color 0.2s; }
-    .faq-item:hover { border-color: rgba(124,92,252,0.3); }
-    .faq-q { padding: 18px 22px; font-size: 16px; font-weight: 600; color: #fff; cursor: pointer; display: flex; align-items: center; gap: 12px; user-select: none; }
-    .faq-q::before { content: '?'; width: 28px; height: 28px; background: rgba(124,92,252,0.25); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #a78bfa; flex-shrink: 0; }
-    .faq-a { padding: 0 22px 18px 62px; font-size: 15.5px; color: rgba(255,255,255,0.72); line-height: 1.8; }
-    .bonus-section { background: linear-gradient(135deg, rgba(255,107,53,0.1) 0%, rgba(124,92,252,0.1) 100%); border: 1px solid rgba(255,107,53,0.25); border-radius: var(--radius); padding: 36px 40px; margin-bottom: 64px; }
-    .bonus-section h2 { font-family: 'Fredoka', sans-serif; font-size: 26px; color: #fff; margin-bottom: 16px; }
-    .bonus-section p { font-size: 16.5px; color: rgba(255,255,255,0.78); line-height: 1.9; margin: 0; }
-    .article-footer-note { padding: 24px 28px; border-top: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text-muted); font-size: 14px; line-height: 1.7; margin-top: 56px; }
-    .article-footer-note span { color: var(--accent); }
-    .back-to-top { position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background: linear-gradient(135deg, var(--accent2), var(--accent)); border: none; border-radius: 50%; color: #fff; font-size: 20px; cursor: pointer; opacity: 0; transform: translateY(20px); transition: all 0.3s; z-index: 999; box-shadow: 0 4px 20px rgba(124,92,252,0.4); }
-    .back-to-top.visible { opacity: 1; transform: translateY(0); }
-    .back-to-top:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(124,92,252,0.5); }
-
-    /* ══════════════════════════════ MORE GUIDES SECTION ══════════════════════════════ */
-    .more-guides-section { max-width: 900px; margin: 0 auto 48px; padding: 0 24px; position: relative; z-index: 1; }
-    .more-guides-head { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
-    .more-guides-divider { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(124,92,252,0.5), rgba(0,229,160,0.3), transparent); }
-    .more-guides-label { display: flex; align-items: center; gap: 10px; background: linear-gradient(135deg, rgba(124,92,252,0.15), rgba(0,229,160,0.08)); border: 1px solid rgba(124,92,252,0.28); border-radius: 999px; padding: 8px 20px; white-space: nowrap; }
-    .more-guides-label span.label-text { font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 700; background: linear-gradient(135deg, #fff 30%, rgba(200,185,255,0.95) 65%, #00e5a0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 1px; }
-    .more-guides-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .more-guide-card { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 18px; background: linear-gradient(135deg, rgba(21,26,77,0.88), rgba(15,20,60,0.80)); border: 1px solid rgba(255,255,255,0.07); text-decoration: none; color: #fff; transition: all 0.25s cubic-bezier(0.22,1,0.36,1); position: relative; overflow: hidden; }
-    .more-guide-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent2), var(--accent)); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
-    .more-guide-card:hover { transform: translateY(-5px); border-color: rgba(124,92,252,0.28); box-shadow: 0 18px 45px rgba(0,0,0,0.45); }
-    .more-guide-card:hover::after { transform: scaleX(1); }
-    .more-guide-card img { width: 54px; height: 54px; object-fit: cover; border-radius: 12px; flex-shrink: 0; transition: transform 0.25s ease; }
-    .more-guide-card:hover img { transform: scale(1.08) rotate(-2deg); }
-    .more-guide-card .mgc-info { flex: 1; min-width: 0; }
-    .more-guide-card .mgc-info h3 { font-size: 13px; font-weight: 800; color: #fff; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-bottom: 4px; }
-    .more-guide-card .mgc-info p { font-size: 11px; color: rgba(255,255,255,0.42); margin: 0; }
-    .editor-badge { position: absolute; top: 8px; right: 8px; background: linear-gradient(135deg, #ffd700, #ffaa00); color: #000; font-size: 9px; font-weight: 800; padding: 3px 8px; border-radius: 6px; box-shadow: 0 2px 8px rgba(255,215,0,0.3); }
-    @media (max-width: 640px) { .more-guides-grid { grid-template-columns: 1fr !important; gap: 9px !important; } .more-guide-card { padding: 10px 12px !important; border-radius: 14px !important; } .more-guide-card img { width: 42px !important; height: 42px !important; } .more-guide-card .mgc-info h3 { font-size: 12px !important; } .more-guides-section { padding: 0 14px; } .more-guides-label span.label-text { font-size: 15px !important; } }
-
-    /* ══════════════════════════════ MORE GAMES SECTION ══════════════════════════════ */
-    .more-section { max-width: 900px; margin: 48px auto 30px; padding: 0 24px; position: relative; z-index: 1; }
-    .more-section-head { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
-    .more-divider-line { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(124,92,252,0.5), rgba(0,229,160,0.3), transparent); }
-    .more-divider-label { display: flex; align-items: center; gap: 10px; background: linear-gradient(135deg, rgba(124,92,252,0.15), rgba(0,229,160,0.08)); border: 1px solid rgba(124,92,252,0.28); border-radius: 999px; padding: 8px 20px; white-space: nowrap; }
-    .more-text { font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 700; background: linear-gradient(135deg, #fff 30%, rgba(200,185,255,0.95) 65%, #00e5a0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 1px; }
-    .more-fire { font-size: 18px; }
-    .more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-    .more-card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 18px; background: linear-gradient(135deg, rgba(21,26,77,0.88), rgba(15,20,60,0.80)); border: 1px solid rgba(255,255,255,0.07); text-decoration: none; color: #fff; transition: all 0.25s cubic-bezier(0.22,1,0.36,1); position: relative; overflow: hidden; }
-    .more-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, #7c5cfc, #00e5a0); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
-    .more-card:hover { transform: translateY(-5px); border-color: rgba(124,92,252,0.28); box-shadow: 0 18px 45px rgba(0,0,0,0.45); }
-    .more-card:hover::after { transform: scaleX(1); }
-    .more-card img { width: 54px; height: 54px; border-radius: 12px; object-fit: cover; flex-shrink: 0; transition: transform 0.25s ease; }
-    .more-card:hover img { transform: scale(1.08) rotate(-2deg); }
-    .more-info h3 { font-size: 14px; font-weight: 700; color: #fff; line-height: 1.3; margin: 0 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .more-info p { font-size: 11px; color: rgba(255,255,255,0.45); margin: 0; }
-
-    /* ══════════════════════════════ WIKI INLINE ══════════════════════════════ */
-    .wiki-section-inline { max-width: 1200px; margin: 40px auto; background: rgba(255,255,255,0.04); border-radius: 20px; padding: 32px 28px; }
-    .wiki-inline-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .wiki-inline-card { background: rgba(255,255,255,0.06); border-radius: 14px; padding: 20px; transition: all 0.25s ease; border: 1px solid rgba(255,255,255,0.06); min-height: 180px; }
-    .wiki-inline-card:hover { background: rgba(255,255,255,0.1); border-color: rgba(124,92,252,0.3); transform: translateY(-3px); }
-    .wiki-inline-card h3 { font-size: 14px; color: #fff; font-weight: 700; margin: 10px 0; line-height: 1.4; }
-    .wiki-inline-card p { font-size: 12px; color: rgba(255,255,255,0.5); margin: 0 0 12px; line-height: 1.5; }
-    .read-link { font-size: 12px; color: #00e676; font-weight: 600; display: inline-flex; align-items: center; gap: 4px; transition: gap 0.2s; }
-    .wiki-inline-card:hover .read-link { gap: 8px; }
-    @media (max-width: 968px) { .wiki-inline-grid { grid-template-columns: repeat(2, 1fr) !important; } }
-    @media (max-width: 640px) { .wiki-inline-grid { grid-template-columns: 1fr !important; gap: 12px !important; } .wiki-section-inline { padding: 24px 18px !important; } .wiki-inline-card { min-height: auto; } }
-
-    @media (max-width: 640px) {
-      .more-grid { grid-template-columns: 1fr !important; gap: 10px !important; }
-      .more-card { padding: 12px 14px !important; }
-      .more-card img { width: 48px !important; height: 48px !important; }
-      .more-info h3 { font-size: 13px !important; }
-      .hero-card { padding: 36px 24px 32px; }
-      .article-container { padding: 0 16px; }
-      .quick-nav { padding: 22px 20px; }
-      .bonus-section { padding: 28px 24px; }
-      .article-intro { padding: 22px 20px; }
-      .guide-section ul li, .guide-section ol li { padding: 10px 14px 10px 42px; font-size: 14.5px; }
-    }
-
-    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-
-    /* ══════════════════════════════ FOOTER ══════════════════════════════ */
-    .site-footer { margin-top: 48px; padding: 40px 0 20px; border-top: 1px solid rgba(255,255,255,0.07); }
-    .footer-inner { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 32px; max-width: 1100px; margin: 0 auto; padding: 0 40px; align-items: start; }
-    .footer-left { display: flex; flex-direction: column; gap: 12px; }
-    .footer-logo { font-family: 'Fredoka', sans-serif; font-size: 22px; font-weight: 700; color: #fff; }
-    .footer-desc { font-size: 12px; color: rgba(255,255,255,0.45); line-height: 1.7; max-width: 260px; }
-    .footer-col { display: flex; flex-direction: column; gap: 8px; }
-    .footer-col h4 { font-size: 12px; font-weight: 800; color: rgba(255,255,255,0.9); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.08); }
-    .footer-col a { font-size: 12px; color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.2s; line-height: 1.5; }
-    .footer-col a:hover { color: #00e676; }
-    .footer-bottom { display: flex; align-items: center; justify-content: space-between; max-width: 1100px; margin: 24px auto 0; padding: 16px 40px 0; border-top: 1px solid rgba(255,255,255,0.06); font-size: 11px; color: rgba(255,255,255,0.3); flex-wrap: wrap; gap: 8px; }
-    @media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; gap: 24px; padding: 0 20px; } .footer-left { grid-column: 1 / -1; } .footer-desc { max-width: 100%; } }
-    @media (max-width: 768px) {
-      .site-footer { margin-top: 16px !important; padding: 16px 0 10px !important; }
-      .footer-inner { grid-template-columns: 1fr 1fr !important; gap: 20px !important; padding: 0 16px !important; width: 100% !important; box-sizing: border-box !important; }
-      .footer-left { grid-column: 1 / -1 !important; }
-      .footer-logo { font-size: 18px !important; }
-      .footer-desc { font-size: 11px !important; max-width: 100% !important; }
-      .footer-col h4 { font-size: 11px !important; }
-      .footer-col a { font-size: 11px !important; }
-      .footer-bottom { flex-direction: column !important; text-align: center !important; padding: 12px 16px 0 !important; margin: 16px auto 0 !important; font-size: 10px !important; gap: 4px !important; }
-    }
-
-    .site-footer {
-  margin-top: 48px;
-  padding: 40px 0 20px;
-  border-top: 1px solid rgba(255,255,255,0.07);
-}
-
-.footer-inner {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
-  gap: 32px;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 0 30px;
-  align-items: start;
-}
-
-.footer-left {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.footer-logo {
-  font-family: 'Fredoka', sans-serif;
-  font-size: 50px;
-  font-weight: 700;
-  color: #fff;
-}
-
-.footer-desc {
-  font-size: 15px;
-  color: rgba(255,255,255,0.45);
-  line-height: 1.7;
-  max-width: 260px;
-}
-
-.footer-col {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.footer-col h4 {
-  font-size: 17px;
-  font-weight: 800;
-  color: rgba(255,255,255,0.9);
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  margin-bottom: 4px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-}
-
-.footer-col a {
-  font-size: 16px;
-  color: rgba(255,255,255,0.5);
-  text-decoration: none;
-  transition: color 0.2s;
-  line-height: 1.5;
-}
-
-.footer-col a:hover {
-  color: #00e676;
-}
-
-.footer-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  max-width: 1400px;
-  margin: 24px auto 0;
-  padding: 16px 40px 0;
-  border-top: 1px solid rgba(255,255,255,0.06);
-  font-size: 11px;
-  color: rgba(255,255,255,0.3);
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-@media (max-width: 900px) {
-  .footer-inner {
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-    padding: 0 20px;
-  }
-  .footer-left {
-    grid-column: 1 / -1;
-  }
-  .footer-desc {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 768px) {
-  .footer-inner {
-    grid-template-columns: 1fr 1fr !important;
-    gap: 20px !important;
-    padding: 0 16px !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .footer-left {
-    grid-column: 1 / -1 !important;
-  }
-  .footer-logo { font-size: 18px !important; }
-  .footer-desc { font-size: 11px !important; }
-  .footer-col h4 { font-size: 11px !important; }
-  .footer-col a { font-size: 11px !important; }
-  .footer-bottom {
-    flex-direction: column !important;
-    text-align: center !important;
-    padding: 12px 16px 0 !important;
-    margin: 16px auto 0 !important;
-    font-size: 10px !important;
-    gap: 4px !important;
-  }
-}
-
-/* ── HAMBURGER BUTTON ── */
-.hamburger-btn {
-  display: none !important;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  background: rgba(255,255,255,0.08);
-  border: 1px solid rgba(255,255,255,0.15);
-  border-radius: 10px;
-  padding: 10px 12px;
-  cursor: pointer;
-  z-index: 300 !important;
-}
-
-.hamburger-btn span {
-  display: block;
-  width: 22px;
-  height: 2px;
-  background: #fff;
-  border-radius: 2px;
-  transition: all 0.3s ease;
-}
-
-.hamburger-btn.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-.hamburger-btn.open span:nth-child(2) { opacity: 0; }
-.hamburger-btn.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-@media (max-width: 768px) {
-  .hamburger-btn {
-    display: flex !important;
-    position: absolute !important;
-    right: 20px !important;
-    top: 30px !important;
-    transform: none !important;
-    margin: 0 !important;
-    order: 999 !important;
-  }
- 
-  .header-actions .nav-box,
-  .header-actions .nav-dropdown {
-    display: none !important;
-  }
-}
-  </style>
+  <link rel="stylesheet" href="../assets/css/comment.css" />
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
 </head>
 
 <body>
@@ -574,30 +102,27 @@
           <span></span><span></span><span></span>
         </button>
 
-        <a href="../" class="nav-box nav-link">🏠 Home</a>
-        <a href="../updates" class="nav-box nav-link">🔔 Updates</a>
+        <a href="../" class="nav-box nav-link"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+        <a href="../updates" class="nav-box nav-link"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
 
         <div id="guidesDropdown" class="nav-dropdown">
-          <button class="mini-btn" id="guidesBtn">📖 Guides <span class="dropdown-arrow">▼</span></button>
+          <button class="mini-btn" id="guidesBtn"><i class="bbi bbi-book-open" aria-hidden="true"></i> Guides <span class="dropdown-arrow">▼</span></button>
           <div class="nav-menu" id="guidesMenu">
-            <a class="nav-item" href="../guides">⚔️ Game Guides</a>
-            <a class="nav-item" href="../beginner-tips">💡 Beginner Tips</a>
+            <a class="nav-item" href="../pages/guides"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
           </div>
         </div>
 
         <div id="codesDropdown" class="nav-dropdown">
-          <button class="mini-btn" id="codesBtn">🎁 Codes <span class="dropdown-arrow">▼</span></button>
+          <button class="mini-btn" id="codesBtn"><i class="bbi bbi-gift" aria-hidden="true"></i> Codes <span class="dropdown-arrow">▼</span></button>
           <div class="nav-menu" id="codesMenu">
-            <a class="nav-item" href="../gamecode">🎮 Game Codes</a>
-            <a class="nav-item" href="../promo-latest-codes">🎟️ Promo Codes</a>
+            <a class="nav-item" href="../pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+            <a class="nav-item" href="../promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
           </div>
         </div>
 
         <div id="moreDropdown" class="nav-dropdown">
-          <button class="mini-btn" id="moreBtn">📂 More <span class="dropdown-arrow">▼</span></button>
+          <button class="mini-btn" id="moreBtn"><i class="bbi bbi-folder-open" aria-hidden="true"></i> More <span class="dropdown-arrow">▼</span></button>
           <div class="nav-menu" id="moreMenu">
-            <a class="nav-item" href="../tier-list">🏆 Tier List</a>
-            <a class="nav-item" href="../game-tools">🛠️ Game Tools</a>
           </div>
         </div>
       </nav>
@@ -606,7 +131,7 @@
     <!-- ✅ SEARCH BAR — PRESERVED, hindi tinanggal -->
     <div class="gh-search">
       <div class="gh-search-box">
-        <span class="gh-search-icon">🔍</span>
+        <span class="gh-search-icon"><i class="bbi bbi-search" aria-hidden="true"></i></span>
         <input id="guideSearchInput" type="text" class="gh-search-input" placeholder="Search Game Guides..." autocomplete="off">
         <button class="gh-clear-btn" id="ghClearBtn" type="button">✕</button>
       </div>
@@ -619,13 +144,13 @@
     <!-- HERO -->
     <div class="article-hero">
       <div class="hero-card">
-        <div class="hero-badge">🎮 Game Guide</div>
+        <div class="hero-badge"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Guide</div>
         <h1>How to get more rare Slimes in Slime RNG! (2026)</h1>
         <div class="hero-meta">
-          <span class="meta-pill">📅 Updated May 2026</span>
-          <span class="meta-pill">⏱️ 18 min read</span>
-          <span class="meta-pill">🏷️ Beginner · RNG · Collection</span>
-          <span class="meta-pill">✅ Verified by BLOXBURST</span>
+          <span class="meta-pill"><i class="bbi bbi-calendar" aria-hidden="true"></i> Updated May 2026</span>
+          <span class="meta-pill"><i class="bbi bbi-timer" aria-hidden="true"></i> 18 min read</span>
+          <span class="meta-pill"><i class="bbi bbi-tag" aria-hidden="true"></i> Beginner · RNG · Collection</span>
+          <span class="meta-pill"><i class="bbi bbi-circle-check" aria-hidden="true"></i> Verified by BLOXBURST</span>
         </div>
       </div>
     </div>
@@ -644,7 +169,7 @@
 
       <!-- TOC -->
       <div class="quick-nav">
-        <h3>📑 Table of Contents</h3>
+        <h3><i class="bbi bbi-file-text" aria-hidden="true"></i> Table of Contents</h3>
         <ul>
           <li><a href="#tip1">1. Core Loop: Luck, Rolls & Collection</a></li>
           <li><a href="#tip2">2. Friendly Luck & Social Play Strategy</a></li>
@@ -652,29 +177,29 @@
           <li><a href="#tip4">4. Dice Upgrade Prioritization Framework</a></li>
           <li><a href="#tip5">5. Buff Dice Strategy: Save for Late Game</a></li>
           <li><a href="#tip6">6. Index System & Autocraft Mastery</a></li>
-          <li><a href="#bonus">💡 Pro Insight: Server Luck Boosts</a></li>
-          <li><a href="#faq">❓ Frequently Asked Questions</a></li>
+          <li><a href="#bonus"><i class="bbi bbi-lightbulb" aria-hidden="true"></i> Pro Insight: Server Luck Boosts</a></li>
+          <li><a href="#faq"><i class="bbi bbi-circle-help" aria-hidden="true"></i> Frequently Asked Questions</a></li>
         </ul>
       </div>
 
       <!-- SECTIONS -->
-      <div class="guide-section" id="tip1"><div class="section-header"><div class="section-number">1</div><h2>Core Loop: Luck, Rolls & Collection</h2></div><p>At its heart, Slime RNG revolves around a satisfying cycle: roll dice to generate slimes with varying rarity odds, collect them to boost your Index progress, and reinvest earnings into upgrades that compound your luck multiplier. Unlike pure idle games, success here demands active decision-making about <span class="highlight">when to roll</span>, <span class="highlight">which upgrades to prioritize</span>, and <span class="highlight">how to manage limited resources</span> like Goop and special dice.</p><h3>Understanding the Luck Multiplier</h3><p>Your luck stat is the single most important number in Slime RNG. It directly influences the probability of rolling rare slimes — a 12 million luck multiplier doesn't just feel better than 6 million; it statistically <span class="highlight-orange">doubles your chances</span> of hitting high-tier rarities. Every system in the game ultimately feeds into boosting this number.</p><div class="tip-box"><div class="tip-icon">💡</div><p><strong>Pro Tip:</strong> Always check your total luck multiplier before using valuable dice. A small increase in luck can dramatically improve your odds on expensive rolls.</p></div><h3>The Roll Mechanic Explained</h3><p>Each roll consumes dice currency and generates a slime based on current odds. Faster roll speed doesn't improve rarity, but it <span class="highlight">accelerates currency generation</span> since you earn dice currency from rolling itself. This creates a positive feedback loop: faster rolls → more currency → more upgrades → better luck → rarer slimes.</p><img src="../Images/slime-rng-luck-ui.webp" alt="Slime RNG luck multiplier interface and roll screen" class="guide-img"><p class="guide-caption">Figure 1: Your luck multiplier (top) directly impacts slime rarity odds. Monitor it before using valuable dice.</p></div>
+      <div class="guide-section" id="tip1"><div class="section-header"><div class="section-number">1</div><h2>Core Loop: Luck, Rolls & Collection</h2></div><p>At its heart, Slime RNG revolves around a satisfying cycle: roll dice to generate slimes with varying rarity odds, collect them to boost your Index progress, and reinvest earnings into upgrades that compound your luck multiplier. Unlike pure idle games, success here demands active decision-making about <span class="highlight">when to roll</span>, <span class="highlight">which upgrades to prioritize</span>, and <span class="highlight">how to manage limited resources</span> like Goop and special dice.</p><h3>Understanding the Luck Multiplier</h3><p>Your luck stat is the single most important number in Slime RNG. It directly influences the probability of rolling rare slimes — a 12 million luck multiplier doesn't just feel better than 6 million; it statistically <span class="highlight-orange">doubles your chances</span> of hitting high-tier rarities. Every system in the game ultimately feeds into boosting this number.</p><div class="tip-box"><div class="tip-icon"><i class="bbi bbi-lightbulb" aria-hidden="true"></i></div><p><strong>Pro Tip:</strong> Always check your total luck multiplier before using valuable dice. A small increase in luck can dramatically improve your odds on expensive rolls.</p></div><h3>The Roll Mechanic Explained</h3><p>Each roll consumes dice currency and generates a slime based on current odds. Faster roll speed doesn't improve rarity, but it <span class="highlight">accelerates currency generation</span> since you earn dice currency from rolling itself. This creates a positive feedback loop: faster rolls → more currency → more upgrades → better luck → rarer slimes.</p><img src="../Images/slime-rng-luck-ui.webp" alt="Slime RNG luck multiplier interface and roll screen" class="guide-img"><p class="guide-caption">Figure 1: Your luck multiplier (top) directly impacts slime rarity odds. Monitor it before using valuable dice.</p></div>
 
-      <div class="guide-section" id="tip2"><div class="section-header"><div class="section-number">2</div><h2>Friendly Luck & Social Play Strategy</h2></div><p>One of the most overlooked yet impactful systems in Slime RNG is Friendly Luck — upgrades that grant multiplicative bonuses when playing with others. Ignoring this system means leaving massive luck gains on the table, often <span class="highlight">doubling your effective multiplier</span> with minimal effort.</p><h3>Why Friendly Luck Upgrades Come First</h3><p>Early-game Friendly Luck upgrades are significantly cheaper than standard luck upgrades, yet they provide compounding returns. Prioritize these before sinking coins into generic luck stats. The ROI difference is substantial: spending 1M coins on Friendly Luck might grant +500K effective luck with friends, while the same coins on base luck might only yield +100K.</p><h3>Building Your Lucky Squad</h3><p>You don't need a full server of friends to benefit. Even 2-3 active players in your VIP server can trigger meaningful bonuses. Join the official Slime RNG Discord or community hubs to find reliable farming partners. Pro players often maintain dedicated farming groups for consistent luck stacking.</p><h3>Server Selection Strategy</h3><p>When joining public servers, look for ones with active players already present. The Friendly Luck bonus applies retroactively once you're grouped, so hopping into a populated server can instantly boost your multiplier without coordination overhead.</p><div class="warn-box"><div class="tip-icon">⚠️</div><p><strong>Common Mistake:</strong> Players often postpone Friendly Luck upgrades thinking "I'll play with friends later." This delays your luck growth curve significantly. Upgrade them early, even if playing solo temporarily.</p></div><img src="../Images/slime-rng-friendly-upgrades.webp" alt="Friendly Luck upgrade interface in Slime RNG" class="guide-img"><p class="guide-caption">Figure 2: Friendly Luck upgrades provide multiplicative bonuses. Prioritize these early for exponential luck growth.</p></div>
+      <div class="guide-section" id="tip2"><div class="section-header"><div class="section-number">2</div><h2>Friendly Luck & Social Play Strategy</h2></div><p>One of the most overlooked yet impactful systems in Slime RNG is Friendly Luck — upgrades that grant multiplicative bonuses when playing with others. Ignoring this system means leaving massive luck gains on the table, often <span class="highlight">doubling your effective multiplier</span> with minimal effort.</p><h3>Why Friendly Luck Upgrades Come First</h3><p>Early-game Friendly Luck upgrades are significantly cheaper than standard luck upgrades, yet they provide compounding returns. Prioritize these before sinking coins into generic luck stats. The ROI difference is substantial: spending 1M coins on Friendly Luck might grant +500K effective luck with friends, while the same coins on base luck might only yield +100K.</p><h3>Building Your Lucky Squad</h3><p>You don't need a full server of friends to benefit. Even 2-3 active players in your VIP server can trigger meaningful bonuses. Join the official Slime RNG Discord or community hubs to find reliable farming partners. Pro players often maintain dedicated farming groups for consistent luck stacking.</p><h3>Server Selection Strategy</h3><p>When joining public servers, look for ones with active players already present. The Friendly Luck bonus applies retroactively once you're grouped, so hopping into a populated server can instantly boost your multiplier without coordination overhead.</p><div class="warn-box"><div class="tip-icon"><i class="bbi bbi-triangle-alert" aria-hidden="true"></i></div><p><strong>Common Mistake:</strong> Players often postpone Friendly Luck upgrades thinking "I'll play with friends later." This delays your luck growth curve significantly. Upgrade them early, even if playing solo temporarily.</p></div><img src="../Images/slime-rng-friendly-upgrades.webp" alt="Friendly Luck upgrade interface in Slime RNG" class="guide-img"><p class="guide-caption">Figure 2: Friendly Luck upgrades provide multiplicative bonuses. Prioritize these early for exponential luck growth.</p></div>
 
-      <div class="guide-section" id="tip3"><div class="section-header"><div class="section-number">3</div><h2>Rebirth Timing & Goop Management</h2></div><p>Rebirthing is Slime RNG's core progression reset mechanic — but timing it incorrectly can waste hours of progress. Understanding the interplay between Goop (persistent currency), luck multipliers, and zone unlocks is essential for efficient resets.</p><h3>Goop: The Currency That Doesn't Reset</h3><p>Unlike coins and zone progress, <span class="highlight">Goop persists through rebirths</span>. This makes it your strategic reserve currency. Before rebirthing, aim to accumulate enough Goop to immediately purchase key upgrades post-reset, minimizing downtime. A common benchmark: save enough for at least 2-3 major upgrades before resetting.</p><h3>When to Rebirth: The Multiplier Threshold</h3><p>Early game (rebirths 1-10): Rebirth as soon as you unlock the option. The luck multiplier gain outweighs minor coin losses.<br>Mid game (rebirths 10-25): Wait until you can afford a meaningful Goop buffer or unlock a new zone that grants bonus luck.<br>Late game (rebirths 25+): Optimize for luck multiplier milestones (e.g., rebirth when you'll hit 100K+ multiplier).</p><h3>Zone Unlock Strategy</h3><p>Unlocking new zones grants permanent luck bonuses. Sometimes it's worth delaying a rebirth to reach the next zone threshold. Calculate: if reaching Zone X grants +5% luck and takes 10 minutes of farming, but rebirthing now gives +10% multiplier instantly, rebirth immediately. Use this decision framework for every reset.</p><div class="tip-box"><div class="tip-icon">⚡</div><p><strong>AFK Optimization:</strong> Before logging off, ensure you're in a high-coin zone with maxed roll speed. This maximizes Goop accumulation while idle, setting up your next rebirth cycle.</p></div><img src="../Images/slime-rng-rebirth-menu.webp" alt="Slime RNG rebirth menu showing luck multiplier and Goop requirements" class="guide-img"><p class="guide-caption">Figure 3: Rebirth menu displaying your next luck multiplier gain. Save Goop before resetting to minimize post-rebirth downtime.</p></div>
+      <div class="guide-section" id="tip3"><div class="section-header"><div class="section-number">3</div><h2>Rebirth Timing & Goop Management</h2></div><p>Rebirthing is Slime RNG's core progression reset mechanic — but timing it incorrectly can waste hours of progress. Understanding the interplay between Goop (persistent currency), luck multipliers, and zone unlocks is essential for efficient resets.</p><h3>Goop: The Currency That Doesn't Reset</h3><p>Unlike coins and zone progress, <span class="highlight">Goop persists through rebirths</span>. This makes it your strategic reserve currency. Before rebirthing, aim to accumulate enough Goop to immediately purchase key upgrades post-reset, minimizing downtime. A common benchmark: save enough for at least 2-3 major upgrades before resetting.</p><h3>When to Rebirth: The Multiplier Threshold</h3><p>Early game (rebirths 1-10): Rebirth as soon as you unlock the option. The luck multiplier gain outweighs minor coin losses.<br>Mid game (rebirths 10-25): Wait until you can afford a meaningful Goop buffer or unlock a new zone that grants bonus luck.<br>Late game (rebirths 25+): Optimize for luck multiplier milestones (e.g., rebirth when you'll hit 100K+ multiplier).</p><h3>Zone Unlock Strategy</h3><p>Unlocking new zones grants permanent luck bonuses. Sometimes it's worth delaying a rebirth to reach the next zone threshold. Calculate: if reaching Zone X grants +5% luck and takes 10 minutes of farming, but rebirthing now gives +10% multiplier instantly, rebirth immediately. Use this decision framework for every reset.</p><div class="tip-box"><div class="tip-icon"><i class="bbi bbi-zap" aria-hidden="true"></i></div><p><strong>AFK Optimization:</strong> Before logging off, ensure you're in a high-coin zone with maxed roll speed. This maximizes Goop accumulation while idle, setting up your next rebirth cycle.</p></div><img src="../Images/slime-rng-rebirth-menu.webp" alt="Slime RNG rebirth menu showing luck multiplier and Goop requirements" class="guide-img"><p class="guide-caption">Figure 3: Rebirth menu displaying your next luck multiplier gain. Save Goop before resetting to minimize post-rebirth downtime.</p></div>
 
-      <div class="guide-section" id="tip4"><div class="section-header"><div class="section-number">4</div><h2>Dice Upgrade Prioritization Framework</h2></div><p>With limited dice currency, choosing which upgrades to purchase first can make or break your progression speed. This framework helps you allocate resources optimally at every game stage.</p><h3>Early Game Priority: Roll Speed First</h3><p>When starting out, prioritize <span class="highlight">faster roll speed</span> above all else. Why? Because dice currency is earned by rolling. Faster rolls = more currency per minute = faster upgrade acquisition. This creates a snowball effect that accelerates all other progress.</p><h3>Mid-Game Balance: Bonus Chance & Extra Rolls</h3><p>Once roll speed feels comfortable (sub-2 second rolls), shift focus to <span class="highlight">bonus chance</span> and <span class="highlight">extra rolls</span>. These upgrades increase the value of each roll session, making your currency generation more efficient. Aim for a 60/30/10 split: 60% roll speed, 30% bonus chance, 10% extra rolls.</p><h3>Late Game Optimization: Clover Upgrades</h3><p>Endgame players should max clover upgrades last. While powerful, their high cost means they're only efficient once your base systems are fully optimized. Save these for when you have surplus dice currency and are pushing for leaderboard-tier rarities.</p><div class="warn-box"><div class="tip-icon">⚠️</div><p><strong>Avoid This Trap:</strong> Don't evenly distribute dice currency across all upgrades early on. Focused investment in roll speed yields faster compounding returns than balanced spending.</p></div></div>
+      <div class="guide-section" id="tip4"><div class="section-header"><div class="section-number">4</div><h2>Dice Upgrade Prioritization Framework</h2></div><p>With limited dice currency, choosing which upgrades to purchase first can make or break your progression speed. This framework helps you allocate resources optimally at every game stage.</p><h3>Early Game Priority: Roll Speed First</h3><p>When starting out, prioritize <span class="highlight">faster roll speed</span> above all else. Why? Because dice currency is earned by rolling. Faster rolls = more currency per minute = faster upgrade acquisition. This creates a snowball effect that accelerates all other progress.</p><h3>Mid-Game Balance: Bonus Chance & Extra Rolls</h3><p>Once roll speed feels comfortable (sub-2 second rolls), shift focus to <span class="highlight">bonus chance</span> and <span class="highlight">extra rolls</span>. These upgrades increase the value of each roll session, making your currency generation more efficient. Aim for a 60/30/10 split: 60% roll speed, 30% bonus chance, 10% extra rolls.</p><h3>Late Game Optimization: Clover Upgrades</h3><p>Endgame players should max clover upgrades last. While powerful, their high cost means they're only efficient once your base systems are fully optimized. Save these for when you have surplus dice currency and are pushing for leaderboard-tier rarities.</p><div class="warn-box"><div class="tip-icon"><i class="bbi bbi-triangle-alert" aria-hidden="true"></i></div><p><strong>Avoid This Trap:</strong> Don't evenly distribute dice currency across all upgrades early on. Focused investment in roll speed yields faster compounding returns than balanced spending.</p></div></div>
 
-      <div class="guide-section" id="tip5"><div class="section-header"><div class="section-number">5</div><h2>Buff Dice Strategy: Save for Late Game</h2></div><p>Special dice like Big Dice, Golden Dice, Diamond Dice, Void Dice, and especially Jackpot Spins are extremely valuable resources. Using them prematurely is one of the most common progression mistakes in Slime RNG.</p><h3>Why Saving Beats Instant Gratification</h3><p>Buff dice don't guarantee rare slimes — they improve your odds based on your <span class="highlight">current luck multiplier</span>. Using a Jackpot Spin at 1M luck might yield a 1-in-10,000 slime. Using that same spin at 100M luck could yield a 1-in-10-billion rarity. The dice didn't change; your luck multiplier did.</p><h3>Strategic Dice Inventory Management</h3><p>Maintain a mental (or actual) inventory of your special dice. Set milestone targets: "I'll use my first Jackpot Spin when I hit 50M luck." This prevents impulse usage and ensures maximum value extraction. Track your dice count in a notes app if needed.</p><h3>The Jackpot Spin Exception</h3><p>Jackpot Spins are exceptionally rare and valuable (~300 Robux equivalent). Never use these casually. Save them for: (1) major luck multiplier milestones, (2) limited-time events with boosted odds, or (3) when pushing for a specific leaderboard slime. Wasting these is effectively discarding significant real-world value.</p><div class="tip-box"><div class="tip-icon">💎</div><p><strong>Pro Strategy:</strong> When you finally use a saved buff dice, stack it with active luck potions and ensure you're in a high-luck server. This triple-stacking maximizes your rarity potential for that single roll.</p></div></div>
+      <div class="guide-section" id="tip5"><div class="section-header"><div class="section-number">5</div><h2>Buff Dice Strategy: Save for Late Game</h2></div><p>Special dice like Big Dice, Golden Dice, Diamond Dice, Void Dice, and especially Jackpot Spins are extremely valuable resources. Using them prematurely is one of the most common progression mistakes in Slime RNG.</p><h3>Why Saving Beats Instant Gratification</h3><p>Buff dice don't guarantee rare slimes — they improve your odds based on your <span class="highlight">current luck multiplier</span>. Using a Jackpot Spin at 1M luck might yield a 1-in-10,000 slime. Using that same spin at 100M luck could yield a 1-in-10-billion rarity. The dice didn't change; your luck multiplier did.</p><h3>Strategic Dice Inventory Management</h3><p>Maintain a mental (or actual) inventory of your special dice. Set milestone targets: "I'll use my first Jackpot Spin when I hit 50M luck." This prevents impulse usage and ensures maximum value extraction. Track your dice count in a notes app if needed.</p><h3>The Jackpot Spin Exception</h3><p>Jackpot Spins are exceptionally rare and valuable (~300 Robux equivalent). Never use these casually. Save them for: (1) major luck multiplier milestones, (2) limited-time events with boosted odds, or (3) when pushing for a specific leaderboard slime. Wasting these is effectively discarding significant real-world value.</p><div class="tip-box"><div class="tip-icon"><i class="bbi bbi-gem" aria-hidden="true"></i></div><p><strong>Pro Strategy:</strong> When you finally use a saved buff dice, stack it with active luck potions and ensure you're in a high-luck server. This triple-stacking maximizes your rarity potential for that single roll.</p></div></div>
 
       <div class="guide-section" id="tip6"><div class="section-header"><div class="section-number">6</div><h2>Index System & Autocraft Mastery</h2></div><p>The Index isn't just a collection tracker — it's a permanent luck multiplier engine. Every slime you catalog grants incremental bonuses, and craftable slimes offer guaranteed progression paths that bypass pure RNG.</p><h3>Index Rewards: The Hidden Luck Engine</h3><p>Each completed Index slot grants a permanent luck multiplier. Collecting all 8 craftable slimes alone can provide ~25% total luck increase. For context: a player with 1M base luck could reach 1.25M just from Index completion — no rolls required. This compounds with all other luck sources.</p><h3>Autocrafting: Your Passive Progression Tool</h3><p>The Cherry Grove Crafting Station's autocraft feature revolutionizes slime collection. Instead of manually clicking thousands of times, set autocraft for high-volume common slimes. Even with low individual odds (e.g., 1-in-2,500 for Inverted variants), mass crafting guarantees eventual success through volume.</p><h3>Crafting Priority Framework</h3><ol><li><strong>Start with common craftables:</strong> Build volume quickly to unlock Index slots</li><li><strong>Target one rare variant per slime type:</strong> Don't chase all variants simultaneously</li><li><strong>Save resources for event craftables:</strong> Limited-time slimes often grant bonus Index value</li><li><strong>Reinvest Index luck gains immediately:</strong> Use the multiplier boost to accelerate further collection</li></ol><img src="../Images/slime-rng-autocraft-interface.webp" alt="Slime RNG autocraft interface at Cherry Grove Crafting Station" class="guide-img"><p class="guide-caption">Figure 4: Autocrafting at Cherry Grove lets you mass-produce slimes for Index completion. Set it before logging off for passive progress.</p></div>
 
-      <div class="bonus-section" id="bonus"><h2>💡 Honorable Mention: Server Luck Boosts</h2><p>Server Luck Boosts are premium features that multiply all players' luck in a server (2x, 4x, even 1000x+). While undeniably powerful for leaderboard pushing, they require significant Robux investment. <strong>Important perspective:</strong> You can absolutely achieve top-tier results without them — many high-ranking players never use boosts. If you choose to utilize them, coordinate with your farming group to maximize value. But remember: consistent strategy beats paid advantages long-term. Focus on mastering the free systems first.</p></div>
+      <div class="bonus-section" id="bonus"><h2><i class="bbi bbi-lightbulb" aria-hidden="true"></i> Honorable Mention: Server Luck Boosts</h2><p>Server Luck Boosts are premium features that multiply all players' luck in a server (2x, 4x, even 1000x+). While undeniably powerful for leaderboard pushing, they require significant Robux investment. <strong>Important perspective:</strong> You can absolutely achieve top-tier results without them — many high-ranking players never use boosts. If you choose to utilize them, coordinate with your farming group to maximize value. But remember: consistent strategy beats paid advantages long-term. Focus on mastering the free systems first.</p></div>
 
       <div class="guide-section" id="faq"><div class="section-header"><div class="section-number">?</div><h2>Frequently Asked Questions</h2></div><div class="faq-item"><div class="faq-q">How do I increase my luck in Slime RNG?</div><div class="faq-a">Prioritize Friendly Luck upgrades, play with friends for multiplicative bonuses, claim all Index rewards, rebirth strategically to accumulate luck multipliers, and save buff dice for high-luck milestones. Avoid spreading resources too thin early on.</div></div><div class="faq-item"><div class="faq-q">Should I use buff dice immediately in Slime RNG?</div><div class="faq-a">No — save special dice like Jackpot Spins, Golden Dice, and Void Dice for late game when your luck multiplier is significantly higher. Their effectiveness scales with your current luck, so patience yields exponentially better results.</div></div><div class="faq-item"><div class="faq-q">What is Goop and does it reset on rebirth?</div><div class="faq-a">Goop is a special currency used for high-tier upgrades. Unlike coins and zone progress, Goop does NOT reset when you rebirth. Accumulate Goop before resetting to minimize post-rebirth downtime and accelerate your next progression cycle.</div></div><div class="faq-item"><div class="faq-q">How important is the Index system?</div><div class="faq-a">Extremely important. Each completed Index slot grants permanent luck multipliers. Craftable slimes provide guaranteed progression paths. Completing all 8 craftable slimes alone can boost your total luck by ~25%, making Index completion one of the most reliable progression methods.</div></div></div>
 
-      <div class="article-footer-note"><span>Updated for May 2026</span> — Game mechanics, upgrade costs, features, and UI elements may change with major updates. We do our best to keep this information accurate. For the latest verified codes, click here: <a href="../gamecode" target="_blank" style="color:#22c55e;">🔗 View Active Game Codes</a></div>
+      <div class="article-footer-note"><span>Updated for May 2026</span> — Game mechanics, upgrade costs, features, and UI elements may change with major updates. We do our best to keep this information accurate. For the latest verified codes, click here: <a href="../pages/gamecode" target="_blank" style="color:#22c55e;"><i class="bbi bbi-link" aria-hidden="true"></i> View Active Game Codes</a></div>
     </div>
 
   </main>
@@ -683,7 +208,7 @@
   <section class="more-guides-section">
     <div class="more-guides-head">
       <div class="more-guides-divider"></div>
-      <div class="more-guides-label"><span>📖</span><span class="label-text">More Guides</span><span>📖</span></div>
+      <div class="more-guides-label"><span><i class="bbi bbi-book-open" aria-hidden="true"></i></span><span class="label-text">More Guides</span><span><i class="bbi bbi-book-open" aria-hidden="true"></i></span></div>
       <div class="more-guides-divider"></div>
     </div>
     <div class="more-guides-grid" id="moreGuidesGrid"></div>
@@ -693,7 +218,7 @@
   <section class="more-section" id="moreSection">
     <div class="more-section-head">
       <div class="more-divider-line"></div>
-      <div class="more-divider-label"><span class="more-fire">🎮</span><span class="more-text">Suggestion Codes</span><span class="more-fire">🎮</span></div>
+      <div class="more-divider-label"><span class="more-fire"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span><span class="more-text">Suggestion Codes</span><span class="more-fire"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span></div>
       <div class="more-divider-line"></div>
     </div>
     <div class="more-grid" id="moreGrid"></div>
@@ -708,43 +233,53 @@
       <a href="../Wiki-Folder/wiki-how-we-check-codes"><div class="wiki-inline-card"><div style="display:flex; justify-content:space-between; margin-bottom:8px; flex-wrap:wrap; gap:4px;"><span class="badge" style="background:#4f46e5; color:#fff; font-size:10px; font-weight:700; padding:3px 8px; border-radius:20px;">GUIDE</span><span class="date" style="font-size:10px; color:rgba(255,255,255,0.4);">Feb 21, 2026</span></div><h3 style="font-size:13px; color:#fff; font-weight:700; margin-bottom:6px;">How we check codes (manual testing)</h3><p style="font-size:11px; color:rgba(255,255,255,0.5); margin-bottom:10px;">An explanation of how we scan and test codes.</p><span class="read-link" style="font-size:12px; color:#00e676; font-weight:600;">Read →</span></div></a>
       <a href="../Wiki-Folder/wiki-invalid-code-reasons"><div class="wiki-inline-card"><div style="display:flex; justify-content:space-between; margin-bottom:8px; flex-wrap:wrap; gap:4px;"><span class="badge" style="background:#4f46e5; color:#fff; font-size:10px; font-weight:700; padding:3px 8px; border-radius:20px;">NEW</span><span class="date" style="font-size:10px; color:rgba(255,255,255,0.4);">Feb 19, 2026</span></div><h3 style="font-size:13px; color:#fff; font-weight:700; margin-bottom:6px;">Common reasons for "Invalid Code".</h3><p style="font-size:11px; color:rgba(255,255,255,0.5); margin-bottom:10px;">Common issues and fast solutions.</p><span class="read-link" style="font-size:12px; color:#00e676; font-weight:600;">Read →</span></div></a>
     </div>
-    <div style="text-align:center; margin-top:16px;"><a href="../wiki" style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); color:#fff; text-decoration:none; padding:10px 22px; border-radius:30px; font-size:13px; font-weight:600;">📚 Open Wiki</a></div>
+    <div style="text-align:center; margin-top:16px;"><a href="../pages/wiki" style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); color:#fff; text-decoration:none; padding:10px 22px; border-radius:30px; font-size:13px; font-weight:600;"><i class="bbi bbi-library" aria-hidden="true"></i> Open Wiki</a></div>
   </section>
 
   <!-- COMMENT FORM -->
-  <section style="max-width:900px; margin:20px auto 0; background:rgba(255,255,255,0.04); border-radius:16px; padding:20px 14px;">
-    <h2 style="font-family:'Fredoka',sans-serif; font-size:18px; color:#fff; margin-bottom:4px;">💬 Leave a Comment</h2>
-    <p style="font-size:12px; color:rgba(255,255,255,0.45); margin-bottom:14px;">Have a question or feedback about Slime RNG? Send it to us!</p>
+  <section class="bb-comment">
+    <div class="bb-comment-head">
+      <h2><span><i class="bbi bbi-message-circle" aria-hidden="true"></i></span><span>Leave a Comment</span></h2>
+      <p>Have a question or feedback about Slime RNG? Send it to us!</p>
+    </div>
     <form action="https://formspree.io/f/mojnpjgd" method="POST" id="commentForm">
-      <div style="margin-bottom:12px;"><label style="font-size:12px; color:rgba(255,255,255,0.6); display:block; margin-bottom:5px;">Your Name</label><input type="text" name="name" placeholder="Enter your name" required style="width:100%; padding:10px 14px; border-radius:9px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.07); color:#fff; font-size:13px; outline:none;"></div>
-      <div style="margin-bottom:12px;"><label style="font-size:12px; color:rgba(255,255,255,0.6); display:block; margin-bottom:5px;">Your Email</label><input type="email" name="email" placeholder="Enter your email" required style="width:100%; padding:10px 14px; border-radius:9px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.07); color:#fff; font-size:13px; outline:none;"></div>
-      <div style="margin-bottom:16px;"><label style="font-size:12px; color:rgba(255,255,255,0.6); display:block; margin-bottom:5px;">Your Comment</label><textarea name="message" placeholder="Write your comment here..." required rows="4" style="width:100%; padding:10px 14px; border-radius:9px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.07); color:#fff; font-size:13px; outline:none; resize:vertical;"></textarea></div>
-      <button type="submit" style="background:linear-gradient(90deg,#6f00ff,#c400ff); color:#fff; border:none; padding:12px 28px; border-radius:999px; font-size:14px; font-weight:700; cursor:pointer; width:100%;">Send Comment 🚀</button>
+      <div class="bb-comment-row">
+        <div class="bb-comment-field">
+          <label for="cName">Your Name</label>
+          <input type="text" id="cName" name="name" placeholder="Enter your name" required>
+        </div>
+        <div class="bb-comment-field">
+          <label for="cEmail">Your Email</label>
+          <input type="email" id="cEmail" name="email" placeholder="Enter your email" required>
+        </div>
+      </div>
+      <div class="bb-comment-field full">
+        <label for="cMessage">Your Comment</label>
+        <textarea id="cMessage" name="message" placeholder="Write your comment here..." required rows="5"></textarea>
+      </div>
+      <button type="submit" class="bb-comment-btn">Send Comment <i class="bbi bbi-rocket" aria-hidden="true"></i></button>
     </form>
-    <div id="successMsg" style="display:none; margin-top:14px; background:rgba(0,230,118,0.1); border:1px solid rgba(0,230,136,0.3); border-radius:10px; padding:12px; text-align:center; color:#00e676; font-size:13px; font-weight:600;">✅ Comment sent! Thank you for your feedback!</div>
+    <div id="successMsg" class="bb-comment-success" style="display:none;"><i class="bbi bbi-circle-check" aria-hidden="true"></i> Comment sent! Thank you for your feedback!</div>
   </section>
 
   <!-- FOOTER — subpage paths (../) -->
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-left">
-        <div class="footer-logo">BLOXBURST🔥</div>
+        <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
         <p class="footer-desc">Bloxburst is a Roblox fan site featuring game codes, promo codes, wiki guides, tier lists, and tips for popular Roblox games. Find working codes, learn how to redeem them, and get help whenever something isn't working.</p>
       </div>
       <div class="footer-col">
         <h4>Navigation</h4>
         <a href="../updates">Updates</a>
-        <a href="../guides">Game Guides</a>
-        <a href="../beginner-tips">Beginner Tips</a>
-        <a href="../tier-list">Tier List</a>
-        <a href="../game-tools">Game Tools</a>
+        <a href="../pages/guides">Game Guides</a>
       </div>
       <div class="footer-col">
         <h4>Codes</h4>
-        <a href="../gamecode">Game Codes</a>
-        <a href="../promo-latest-codes">Promo Codes</a>
-        <a href="../promo-how-to-redeem">How to Redeem</a>
-        <a href="../promo-troubleshoot">Troubleshooting</a>
+        <a href="../pages/gamecode">Game Codes</a>
+        <a href="../promo/promo-latest-codes">Promo Codes</a>
+        <a href="../promo/promo-how-to-redeem">How to Redeem</a>
+        <a href="../promo/promo-troubleshoot">Troubleshooting</a>
       </div>
       <div class="footer-col">
         <h4>More</h4>
@@ -759,14 +294,14 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="footer-meta">v2.0.0 • Powered by Zenken</div>
+      <div class="footer-meta">v2.0.0 • Powered by Bloxburst</div>
       <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
     </div>
   </footer>
 
   <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
-  <script src="../script.js"></script>
+  <script src="../assets/js/script.js"></script>
   <script>
     /* ── Back to Top ── */
     const backBtn = document.getElementById('backToTop');
@@ -827,7 +362,7 @@
     (async () => {
       const input = document.getElementById('guideSearchInput'), clearBtn = document.getElementById('ghClearBtn'), box = document.getElementById('ghSuggestions'), base = '../';
       let guides = [];
-      try { const res = await fetch(base + 'game-guides.json?v=' + Date.now(), { cache: 'no-store' }); const raw = await res.json(); const seen = new Set(); guides = raw.filter(g => { if (seen.has(g.id)) return false; seen.add(g.id); return true; }); } catch (e) { console.warn('Could not load game-guides.json:', e); }
+      try { const res = await fetch(base + 'data/game-guides.json?v=' + Date.now(), { cache: 'no-store' }); const raw = await res.json(); const seen = new Set(); guides = raw.filter(g => { if (seen.has(g.id)) return false; seen.add(g.id); return true; }); } catch (e) { console.warn('Could not load game-guides.json:', e); }
       function search(q) { q = q.toLowerCase().trim(); if (!q) return []; return guides.filter(g => g.title.toLowerCase().includes(q) || (g.description && g.description.toLowerCase().includes(q)) || (g.tags && g.tags.some(t => t.toLowerCase().includes(q)))); }
       function render(results) { box.innerHTML = ''; if (!results.length) { box.innerHTML = `<div class="gh-no-result">No guides found.</div>`; } else { results.slice(0, 6).forEach(g => { const el = document.createElement('div'); el.className = 'gh-suggest-item'; el.innerHTML = `<img src="${base}${g.thumbnail}" alt="${g.title}" loading="lazy" onerror="this.style.display='none'"><div class="gh-suggest-info"><div class="gh-suggest-title">${g.title}</div><div class="gh-suggest-meta">${g.category} · ${g.readTime} read · ${g.releaseDate}</div></div><span class="gh-suggest-pill">Open</span>`; el.addEventListener('click', () => window.location.href = base + g.link); box.appendChild(el); }); } box.classList.add('open'); }
       function hide() { box.classList.remove('open'); box.innerHTML = ''; }
@@ -840,7 +375,7 @@
     /* ── More Guides Section ── */
     (function () {
       var grid = document.getElementById('moreGuidesGrid'); if (!grid) return; var base = '../'; var currentId = 'slime-rng';
-      fetch(base + 'game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
+      fetch(base + 'data/game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
         var seen = new Set(); var guides = data.filter(function (g) { if (seen.has(g.id)) return false; seen.add(g.id); return true; });
         guides = guides.filter(function (g) { return g.id !== currentId; });
         for (var i = guides.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = guides[i]; guides[i] = guides[j]; guides[j] = t; }
@@ -856,7 +391,7 @@
     /* ── More Games Section ── */
     (function () {
       var grid = document.getElementById('moreGrid'); if (!grid) return; var base = '../'; var currentPath = window.location.pathname;
-      fetch(base + 'game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
+      fetch(base + 'data/game-guides.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
         var seen = new Set(); var guides = data.filter(function (g) { if (seen.has(g.id)) return false; seen.add(g.id); return true; });
         guides = guides.filter(function (g) { return !currentPath.includes(g.id); });
         for (var i = guides.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = guides[i]; guides[i] = guides[j]; guides[j] = t; }
@@ -892,25 +427,21 @@
   <div class="mobile-menu-overlay" id="mobileOverlay"></div>
   <div class="mobile-menu-panel" id="mobilePanel">
     <div class="mobile-menu-header">
-      <span>BLOXBURST 🔥</span>
+      <span>BLOXBURST <i class="bbi bbi-flame" aria-hidden="true"></i></span>
       <button class="mobile-menu-close" id="mobileClose">✕</button>
     </div>
     <div class="mobile-menu-body">
-      <a href="../" class="mobile-nav-item">🏠 Home</a>
-      <a href="../updates" class="mobile-nav-item">🔔 Updates</a>
+      <a href="../" class="mobile-nav-item"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+      <a href="../updates" class="mobile-nav-item"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
       <div class="mobile-nav-label">GUIDES</div>
-      <a href="../guides" class="mobile-nav-item purple">⚔️ Game Guides</a>
-      <a href="../beginner-tips" class="mobile-nav-item purple">💡 Beginner Tips</a>
+      <a href="../pages/guides" class="mobile-nav-item purple"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
       <div class="mobile-nav-label">CODES</div>
-      <a href="../gamecode" class="mobile-nav-item green">🎮 Game Codes</a>
-      <a href="../promo-latest-codes" class="mobile-nav-item green">🎟️ Promo Codes</a>
-      <div class="mobile-nav-label">MORE</div>
-      <a href="../tier-list" class="mobile-nav-item">🏆 Tier List</a>
-      <a href="../game-tools" class="mobile-nav-item">🛠️ Game Tools</a>
+      <a href="../pages/gamecode" class="mobile-nav-item green"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+      <a href="../promo/promo-latest-codes" class="mobile-nav-item green"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
       <div class="mobile-nav-label">HELP</div>
-      <a href="../promo-how-to-redeem" class="mobile-nav-item">📋 How to Redeem</a>
-      <a href="../promo-troubleshoot" class="mobile-nav-item">🔧 Troubleshoot</a>
-      <a href="../Terms-and-Condition/faq" class="mobile-nav-item">❓ FAQ</a>
+      <a href="../promo/promo-how-to-redeem" class="mobile-nav-item"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i> How to Redeem</a>
+      <a href="../promo/promo-troubleshoot" class="mobile-nav-item"><i class="bbi bbi-wrench" aria-hidden="true"></i> Troubleshoot</a>
+      <a href="../Terms-and-Condition/faq" class="mobile-nav-item"><i class="bbi bbi-circle-help" aria-hidden="true"></i> FAQ</a>
     </div>
   </div>
 

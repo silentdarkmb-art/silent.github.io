@@ -21,9 +21,9 @@
   </script>
 
   <link rel="icon" type="image/png" href="../Images/FinalLogo.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <script defer src="../script.js"></script>
+  <script defer src="../assets/js/script.js"></script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -442,6 +442,12 @@
   }
 }
   </style>
+
+  <link rel="stylesheet" href="../assets/css/icons.css" />
+  <script src="../assets/js/icons.js" defer></script>
+  <!-- Side navigation -->
+  <link rel="stylesheet" href="../assets/css/sidebar.css" />
+  <script src="../assets/js/sidebar.js"></script>
 </head>
 
 <body class="subpage">
@@ -459,30 +465,27 @@
         <span></span><span></span><span></span>
       </button>
 
-      <a href="../" class="nav-box nav-link">🏠 Home</a>
-      <a href="../updates" class="nav-box nav-link">🔔 Updates</a>
+      <a href="../" class="nav-box nav-link"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+      <a href="../updates" class="nav-box nav-link"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
 
       <div class="nav-dropdown" id="guidesDropdown">
-        <button class="mini-btn" id="guidesBtn">📖 Guides <span class="dropdown-arrow">▼</span></button>
+        <button class="mini-btn" id="guidesBtn"><i class="bbi bbi-book-open" aria-hidden="true"></i> Guides <span class="dropdown-arrow">▼</span></button>
         <div class="nav-menu" id="guidesMenu">
-          <a class="nav-item" href="../guides">⚔️ Game Guides</a>
-          <a class="nav-item" href="../beginner-tips">💡 Beginner Tips</a>
+          <a class="nav-item" href="../pages/guides"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
         </div>
       </div>
 
       <div class="nav-dropdown" id="codesDropdown">
-        <button class="mini-btn" id="codesBtn">🎁 Codes <span class="dropdown-arrow">▼</span></button>
+        <button class="mini-btn" id="codesBtn"><i class="bbi bbi-gift" aria-hidden="true"></i> Codes <span class="dropdown-arrow">▼</span></button>
         <div class="nav-menu" id="codesMenu">
-          <a class="nav-item" href="../gamecode">🎮 Game Codes</a>
-          <a class="nav-item" href="../promo-latest-codes">🎟️ Promo Codes</a>
+          <a class="nav-item" href="../pages/gamecode"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+          <a class="nav-item" href="../promo/promo-latest-codes"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
         </div>
       </div>
 
       <div class="nav-dropdown" id="moreDropdown">
-        <button class="mini-btn" id="moreBtn">📂 More <span class="dropdown-arrow">▼</span></button>
+        <button class="mini-btn" id="moreBtn"><i class="bbi bbi-folder-open" aria-hidden="true"></i> More <span class="dropdown-arrow">▼</span></button>
         <div class="nav-menu" id="moreMenu">
-          <a class="nav-item" href="../tier-list">🏆 Tier List</a>
-          <a class="nav-item" href="../game-tools">🛠️ Game Tools</a>
         </div>
       </div>
     </div>
@@ -498,15 +501,15 @@
       </div>
       <h1 class="about-hero-title">
         <span class="line1">We Help Players</span>
-        <span class="line2">Win More 🔥</span>
+        <span class="line2">Win More <i class="bbi bbi-flame" aria-hidden="true"></i></span>
       </h1>
       <p class="about-hero-sub">
         BLOXBURST is your trusted home for free, verified, and freshly updated
         Roblox game codes — no spam, no paywalls, no outdated lists.
       </p>
       <div class="hero-cta-row">
-        <a href="../gamecode" class="hero-cta-primary">🎮 Browse Game Codes</a>
-        <a href="../Terms-and-Condition/contactus" class="hero-cta-secondary">📬 Contact Us</a>
+        <a href="../pages/gamecode" class="hero-cta-primary"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Browse Game Codes</a>
+        <a href="../Terms-and-Condition/contactus" class="hero-cta-secondary"><i class="bbi bbi-mailbox" aria-hidden="true"></i> Contact Us</a>
       </div>
       <div class="scroll-hint"><p>SCROLL</p><span></span></div>
     </section>
@@ -530,20 +533,20 @@
     <!-- MARQUEE -->
     <div class="marquee-strip">
       <div class="marquee-track">
-        <div class="marquee-item"><span>⚡</span> Verified Codes</div>
-        <div class="marquee-item"><span>🛡️</span> No Fake Codes</div>
-        <div class="marquee-item"><span>🎮</span> 100+ Games</div>
-        <div class="marquee-item"><span>🔄</span> Daily Updates</div>
-        <div class="marquee-item"><span>💸</span> Always Free</div>
-        <div class="marquee-item"><span>🌍</span> No Sign-Up</div>
-        <div class="marquee-item"><span>🔥</span> BloxBurst</div>
-        <div class="marquee-item"><span>⚡</span> Verified Codes</div>
-        <div class="marquee-item"><span>🛡️</span> No Fake Codes</div>
-        <div class="marquee-item"><span>🎮</span> 100+ Games</div>
-        <div class="marquee-item"><span>🔄</span> Daily Updates</div>
-        <div class="marquee-item"><span>💸</span> Always Free</div>
-        <div class="marquee-item"><span>🌍</span> No Sign-Up</div>
-        <div class="marquee-item"><span>🔥</span> BloxBurst</div>
+        <div class="marquee-item"><span><i class="bbi bbi-zap" aria-hidden="true"></i></span> Verified Codes</div>
+        <div class="marquee-item"><span><i class="bbi bbi-shield" aria-hidden="true"></i></span> No Fake Codes</div>
+        <div class="marquee-item"><span><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span> 100+ Games</div>
+        <div class="marquee-item"><span><i class="bbi bbi-refresh-cw" aria-hidden="true"></i></span> Daily Updates</div>
+        <div class="marquee-item"><span><i class="bbi bbi-banknote" aria-hidden="true"></i></span> Always Free</div>
+        <div class="marquee-item"><span><i class="bbi bbi-globe" aria-hidden="true"></i></span> No Sign-Up</div>
+        <div class="marquee-item"><span><i class="bbi bbi-flame" aria-hidden="true"></i></span> BloxBurst</div>
+        <div class="marquee-item"><span><i class="bbi bbi-zap" aria-hidden="true"></i></span> Verified Codes</div>
+        <div class="marquee-item"><span><i class="bbi bbi-shield" aria-hidden="true"></i></span> No Fake Codes</div>
+        <div class="marquee-item"><span><i class="bbi bbi-gamepad-2" aria-hidden="true"></i></span> 100+ Games</div>
+        <div class="marquee-item"><span><i class="bbi bbi-refresh-cw" aria-hidden="true"></i></span> Daily Updates</div>
+        <div class="marquee-item"><span><i class="bbi bbi-banknote" aria-hidden="true"></i></span> Always Free</div>
+        <div class="marquee-item"><span><i class="bbi bbi-globe" aria-hidden="true"></i></span> No Sign-Up</div>
+        <div class="marquee-item"><span><i class="bbi bbi-flame" aria-hidden="true"></i></span> BloxBurst</div>
       </div>
     </div>
 
@@ -555,37 +558,37 @@
       <div class="bento-grid reveal-children">
         <div class="bento-card wide c1">
           <div class="bento-num">01</div>
-          <span class="bento-icon">👾</span>
+          <span class="bento-icon"><i class="bbi bbi-gamepad" aria-hidden="true"></i></span>
           <h3>Who We Are</h3>
           <p>BLOXBURST is an independent Roblox code discovery platform built to help players find the latest working and verified codes. We focus on accuracy, organization, and regular updates for the most popular Roblox games. Our platform is built for players who want fast access to active rewards without wading through unreliable or outdated sources.</p>
-          <div class="bento-tag">✨ Est. 2026</div>
+          <div class="bento-tag"><i class="bbi bbi-sparkles" aria-hidden="true"></i> Est. 2026</div>
         </div>
         <div class="bento-card tall c2">
           <div class="bento-num">02</div>
-          <span class="bento-icon">🎯</span>
+          <span class="bento-icon"><i class="bbi bbi-target" aria-hidden="true"></i></span>
           <h3>Our Mission</h3>
           <p>Make Roblox rewards more accessible — that's it.</p><br>
           <p>Clear, easy-to-use code guides for every supported game, designed to be safe and friendly for players of all ages.</p><br>
           <p>We exist so you never miss a free reward again.</p>
-          <div class="bento-tag">🏆 Player First</div>
+          <div class="bento-tag"><i class="bbi bbi-trophy" aria-hidden="true"></i> Player First</div>
         </div>
         <div class="bento-card c3">
           <div class="bento-num">03</div>
-          <span class="bento-icon">✅</span>
+          <span class="bento-icon"><i class="bbi bbi-circle-check" aria-hidden="true"></i></span>
           <h3>Quality Control</h3>
           <p>Codes are manually verified against official announcements and trusted community sources. Expired codes are removed promptly.</p>
-          <div class="bento-tag">🔍 Verified</div>
+          <div class="bento-tag"><i class="bbi bbi-search" aria-hidden="true"></i> Verified</div>
         </div>
         <div class="bento-card c4">
           <div class="bento-num">04</div>
-          <span class="bento-icon">🔍</span>
+          <span class="bento-icon"><i class="bbi bbi-search" aria-hidden="true"></i></span>
           <h3>Transparency</h3>
           <p>BLOXBURST is not affiliated with Roblox Corporation or any game developers. We operate purely as an informational platform.</p>
-          <div class="bento-tag">📖 Independent</div>
+          <div class="bento-tag"><i class="bbi bbi-book-open" aria-hidden="true"></i> Independent</div>
         </div>
         <div class="bento-card wide c5">
           <div class="bento-num">05</div>
-          <span class="bento-icon">📬</span>
+          <span class="bento-icon"><i class="bbi bbi-mailbox" aria-hidden="true"></i></span>
           <h3>Contact Us</h3>
           <p>Found a wrong code? Have a tip or a question? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
           <a href="../Terms-and-Condition/contactus" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-weight:900;color:#00ff88;text-decoration:none;font-size:15px;">Go to Contact Page →</a>
@@ -599,20 +602,20 @@
       <h2 class="values-section-title">What We Stand For</h2>
       <p class="values-section-sub">Three pillars that define everything we do at BLOXBURST.</p>
       <div class="values-grid reveal-children">
-        <div class="value-card v1"><span class="value-emoji">⚡</span><div class="value-title">Speed</div><p class="value-desc">New codes are posted immediately — before they expire. We monitor game developers and community channels around the clock.</p></div>
-        <div class="value-card v2"><span class="value-emoji">🛡️</span><div class="value-title">Safety</div><p class="value-desc">No fake codes, no scams. Every single code is manually verified before publishing. Your trust is our priority.</p></div>
-        <div class="value-card v3"><span class="value-emoji">🌍</span><div class="value-title">Accessibility</div><p class="value-desc">Free forever. No sign-up needed. No paywalls. Ever. Roblox rewards should be accessible to every player globally.</p></div>
+        <div class="value-card v1"><span class="value-emoji"><i class="bbi bbi-zap" aria-hidden="true"></i></span><div class="value-title">Speed</div><p class="value-desc">New codes are posted immediately — before they expire. We monitor game developers and community channels around the clock.</p></div>
+        <div class="value-card v2"><span class="value-emoji"><i class="bbi bbi-shield" aria-hidden="true"></i></span><div class="value-title">Safety</div><p class="value-desc">No fake codes, no scams. Every single code is manually verified before publishing. Your trust is our priority.</p></div>
+        <div class="value-card v3"><span class="value-emoji"><i class="bbi bbi-globe" aria-hidden="true"></i></span><div class="value-title">Accessibility</div><p class="value-desc">Free forever. No sign-up needed. No paywalls. Ever. Roblox rewards should be accessible to every player globally.</p></div>
       </div>
     </div>
 
     <!-- CTA BAND -->
     <div class="contact-band reveal">
       <div class="contact-inner">
-        <h2>Ready to Claim Your Rewards? 🎮</h2>
+        <h2>Ready to Claim Your Rewards? <i class="bbi bbi-gamepad-2" aria-hidden="true"></i></h2>
         <p>Browse hundreds of active codes across your favorite Roblox games — all verified, all free, all in one place.</p>
         <div class="contact-btns">
-          <a href="../gamecode" class="contact-btn-primary">🎮 View All Game Codes</a>
-          <a href="../Terms-and-Condition/contactus" class="contact-btn-secondary">📬 Contact Us</a>
+          <a href="../pages/gamecode" class="contact-btn-primary"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> View All Game Codes</a>
+          <a href="../Terms-and-Condition/contactus" class="contact-btn-secondary"><i class="bbi bbi-mailbox" aria-hidden="true"></i> Contact Us</a>
         </div>
       </div>
     </div>
@@ -623,7 +626,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-left">
-        <div class="footer-logo">BLOXBURST🔥</div>
+        <div class="footer-logo">BLOXBURST<i class="bbi bbi-flame" aria-hidden="true"></i></div>
         <p class="footer-desc">
           Bloxburst is a Roblox fan site featuring game codes, promo codes, wiki guides, tier lists, and tips for popular Roblox games. Find working codes, learn how to redeem them, and get help whenever something isn't working.
         </p>
@@ -631,17 +634,14 @@
       <div class="footer-col">
         <h4>Navigation</h4>
         <a href="../updates">Updates</a>
-        <a href="../guides">Game Guides</a>
-        <a href="../beginner-tips">Beginner Tips</a>
-        <a href="../tier-list">Tier List</a>
-        <a href="../game-tools">Game Tools</a>
+        <a href="../pages/guides">Game Guides</a>
       </div>
       <div class="footer-col">
         <h4>Codes</h4>
-        <a href="../gamecode">Game Codes</a>
-        <a href="../promo-latest-codes">Promo Codes</a>
-        <a href="../promo-how-to-redeem">How to Redeem</a>
-        <a href="../promo-troubleshoot">Troubleshooting</a>
+        <a href="../pages/gamecode">Game Codes</a>
+        <a href="../promo/promo-latest-codes">Promo Codes</a>
+        <a href="../promo/promo-how-to-redeem">How to Redeem</a>
+        <a href="../promo/promo-troubleshoot">Troubleshooting</a>
       </div>
       <div class="footer-col">
         <h4>More</h4>
@@ -656,7 +656,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="footer-meta">v2.0.0 • Powered by Zenken</div>
+      <div class="footer-meta">v2.0.0 • Powered by Bloxburst</div>
       <div class="footer-copy">© 2026 BLOXBURST – All Rights Reserved</div>
     </div>
   </footer>
@@ -735,25 +735,21 @@
   <div class="mobile-menu-overlay" id="mobileOverlay"></div>
   <div class="mobile-menu-panel" id="mobilePanel">
     <div class="mobile-menu-header">
-      <span>BLOXBURST 🔥</span>
+      <span>BLOXBURST <i class="bbi bbi-flame" aria-hidden="true"></i></span>
       <button class="mobile-menu-close" id="mobileClose">✕</button>
     </div>
     <div class="mobile-menu-body">
-      <a href="../" class="mobile-nav-item">🏠 Home</a>
-      <a href="../updates" class="mobile-nav-item">🔔 Updates</a>
+      <a href="../" class="mobile-nav-item"><i class="bbi bbi-house" aria-hidden="true"></i> Home</a>
+      <a href="../updates" class="mobile-nav-item"><i class="bbi bbi-bell" aria-hidden="true"></i> Updates</a>
       <div class="mobile-nav-label">GUIDES</div>
-      <a href="../guides" class="mobile-nav-item purple">⚔️ Game Guides</a>
-      <a href="../beginner-tips" class="mobile-nav-item purple">💡 Beginner Tips</a>
+      <a href="../pages/guides" class="mobile-nav-item purple"><i class="bbi bbi-swords" aria-hidden="true"></i> Game Guides</a>
       <div class="mobile-nav-label">CODES</div>
-      <a href="../gamecode" class="mobile-nav-item green">🎮 Game Codes</a>
-      <a href="../promo-latest-codes" class="mobile-nav-item green">🎟️ Promo Codes</a>
-      <div class="mobile-nav-label">MORE</div>
-      <a href="../tier-list" class="mobile-nav-item">🏆 Tier List</a>
-      <a href="../game-tools" class="mobile-nav-item">🛠️ Game Tools</a>
+      <a href="../pages/gamecode" class="mobile-nav-item green"><i class="bbi bbi-gamepad-2" aria-hidden="true"></i> Game Codes</a>
+      <a href="../promo/promo-latest-codes" class="mobile-nav-item green"><i class="bbi bbi-ticket" aria-hidden="true"></i> Promo Codes</a>
       <div class="mobile-nav-label">HELP</div>
-      <a href="../promo-how-to-redeem" class="mobile-nav-item">📋 How to Redeem</a>
-      <a href="../promo-troubleshoot" class="mobile-nav-item">🔧 Troubleshoot</a>
-      <a href="faq" class="mobile-nav-item">❓ FAQ</a>
+      <a href="../promo/promo-how-to-redeem" class="mobile-nav-item"><i class="bbi bbi-clipboard-list" aria-hidden="true"></i> How to Redeem</a>
+      <a href="../promo/promo-troubleshoot" class="mobile-nav-item"><i class="bbi bbi-wrench" aria-hidden="true"></i> Troubleshoot</a>
+      <a href="faq" class="mobile-nav-item"><i class="bbi bbi-circle-help" aria-hidden="true"></i> FAQ</a>
     </div>
   </div>
 
