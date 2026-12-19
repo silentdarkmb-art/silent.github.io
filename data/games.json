@@ -498,10 +498,10 @@
     "name": "Anime Final Quest",
     "image": "Images/Anime Final Quest.webp",
     "url": "roblox/anime-final-quest",
-    "lastupdate": "2026-05-05T00:00:04Z",
+    "lastupdate": "2026-12-19T16:40:00Z",
     "tooltip": "Spin your way to a better build — these Anime Final Quest codes award free Spins, Runes, and Cash for your adventure.",
     "rewards": "Spins, Runes, Cash",
-    "activeCodes": 10
+    "activeCodes": 32
   },
   {
     "name": "Plant Brainrot Simulator",
@@ -1740,10 +1740,10 @@
   "name": "NFL Universe Football",
   "image": "Images/NFLUniverseFootball.webp",
   "url": "roblox/nfl-universe-football",
-  "lastupdate": "2026-04-23T00:00",
+  "lastupdate": "2026-12-19T16:00:00Z",
   "tooltip": "Redeem working codes for free Coins, Tokens, and Boosts in NFL Universe Football Roblox.",
   "rewards": "Coins, Tokens, Stat Boosts, Freebies, XP Boosts",
-  "activeCodes": 29
+  "activeCodes": 9
 },
 {
   "name": "Jujutsu Beatdown",
@@ -2911,10 +2911,10 @@
     "name": "The Pran",
     "image": "Images/ThePran.webp",
     "url": "roblox/the-pran",
-    "lastupdate": "2026-12-18T00:00:01Z",
+    "lastupdate": "2026-12-19T16:05:00Z",
     "tooltip": "Grab free Ghoul Coins, Soul Orbs, Guard Yants and 3x Luck in The Pran — survive the ghost nights with your party.",
     "rewards": "Ghoul Coins, Soul Orbs, Guard Yants, 3x Luck, Ghost Horns, Mystic Iron",
-    "activeCodes": 14
+    "activeCodes": 18
   },
   {
     "name": "Grimwilds",
@@ -3014,5 +3014,77 @@
     "tooltip": "Reroll your Innate Technique for free — grab Spins and Candy Canes from the Realm One update in Jujutsu Infinite.",
     "rewards": "Spins, Candy Canes",
     "activeCodes": 6
+  },
+  {
+    "name": "Slayers 2",
+    "image": "Images/Slayers2.webp",
+    "url": "roblox/slayers-2",
+    "lastupdate": "2026-12-19T14:30:00Z",
+    "tooltip": "Become a Slayer or a Demon — grab free Spins, Ore and resets from the Winter update in Slayers 2.",
+    "rewards": "Spins, Ore, Resets, Tickets",
+    "activeCodes": 7
+  },
+  {
+    "name": "Tank Game",
+    "image": "Images/TankGame.webp",
+    "url": "roblox/tank-game",
+    "lastupdate": "2026-12-19T14:35:00Z",
+    "tooltip": "Blast shapes and rival tanks — grab millions of free XP and Gems from the 3.2 update in Tank Game.",
+    "rewards": "XP, Gems",
+    "activeCodes": 19
+  },
+  {
+    "name": "Practical Basketball",
+    "image": "Images/PracticalBasketball.webp",
+    "url": "roblox/practical-basketball",
+    "lastupdate": "2026-12-19T15:50:00Z",
+    "tooltip": "Hit the court with free Coins, Tickets and boosts from the Christmas update in Practical Basketball.",
+    "rewards": "Coins, Tickets, Boosts, Banners",
+    "activeCodes": 6
+  },
+  {
+    "name": "Anime Zero",
+    "image": "Images/AnimeZero.webp",
+    "url": "roblox/anime-zero",
+    "lastupdate": "2026-12-19T15:55:00Z",
+    "tooltip": "Spin for power with free Lucky Spins, Trait Rerolls, Gems and Coins in Anime Zero.",
+    "rewards": "Lucky Spins, Trait Rerolls, Gems, Coins",
+    "activeCodes": 43
+  },
+  {
+    "name": "FBI Raid Defense",
+    "image": "Images/FBIRaidDefense.webp",
+    "url": "roblox/fbi-raid-defense",
+    "lastupdate": "2026-12-19T16:10:00Z",
+    "tooltip": "Hold the building against the FBI — grab free Operator Rolls, Diamonds and Money from Update 4.",
+    "rewards": "Operator Rolls, Diamonds, Money",
+    "activeCodes": 5
+  },
+  {
+    "name": "Spin and Hide",
+    "image": "Images/SpinAndHide.webp",
+    "url": "roblox/spin-and-hide",
+    "lastupdate": "2026-12-19T16:15:00Z",
+    "tooltip": "Hide fast or hunt everyone down — grab free Cash, Cases, Sabotage Tokens and Gingerbread in Spin and Hide.",
+    "rewards": "Cash, Cases, Sabotage Tokens, Gingerbread, XP",
+    "activeCodes": 11
+  },
+  {
+    "name": "A Bizarre Run",
+    "image": "Images/ABizarreRun.webp",
+    "url": "roblox/a-bizarre-run",
+    "lastupdate": "2026-12-19T16:30:00Z",
+    "tooltip": "Race your horse and roll Stands with free Arrows, Shiny Arrows, Rokas and Cash in A Bizarre Run.",
+    "rewards": "Arrows, Shiny Arrows, Heavenly Arrows, Rokas, Cash",
+    "activeCodes": 25
+  },
+  {
+    "name": "Anime Brawlers Simulator",
+    "image": "Images/AnimeBrawlersSimulator.webp",
+    "url": "roblox/anime-brawlers-simulator",
+    "lastupdate": "2026-12-19T16:35:00Z",
+    "tooltip": "Summon Brawlers and clear anime worlds faster with free Potions, Crystals and Raid Tokens in Anime Brawlers Simulator.",
+    "rewards": "Potions, Crystals, Raid Tokens",
+    "activeCodes": 39
   }
 ]
