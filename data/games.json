@@ -525,10 +525,10 @@
     "name": "Bubble Gum Simulator INFINITY",
     "image": "Images/Bubble Gum Simulator INFINITY.webp",
     "url": "roblox/bubble-gum-simulator-infinity",
-    "lastupdate": "2026-03-06T19:00",
-    "tooltip": "19 working codes! Boost your bubble with free Elixirs, Infinity Potions, Mystery Boxes, and Spin Tickets in BGSI.",
+    "lastupdate": "2026-12-19T00:00:03Z",
+    "tooltip": "53 working codes! Boost your bubble with free Elixirs, Infinity Potions, Mystery Boxes, and Spin Tickets in BGSI.",
     "rewards": "Elixirs, Infinity Potions, Mystery Boxes",
-    "activeCodes": 20
+    "activeCodes": 53
   },
   {
     "name": "Brainrot Evolution",
@@ -768,10 +768,10 @@
     "name": "Anime Fighters Simulator",
     "image": "Images/Anime Fighters Simulator.webp",
     "url": "roblox/anime-fighters-simulator",
-    "lastupdate": "2026-05-05T00:00:29Z",
+    "lastupdate": "2026-12-19T00:00:02Z",
     "tooltip": "Build the ultimate fighter roster — these Anime Fighters Simulator codes give you free Shiny Potions, Cursed Orbs, and Weapon Fragments.",
     "rewards": "Shiny Potions, Cursed Orbs, Weapon Fragments",
-    "activeCodes": 16
+    "activeCodes": 26
   },
   {
     "name": "AFK for UGC",
@@ -2996,5 +2996,23 @@
     "tooltip": "Slide farther for free — grab Eggs and pets to earn more Wins in +1 Keyboard Tube Slide.",
     "rewards": "Eggs, Pets, Wins",
     "activeCodes": 1
+  },
+  {
+    "name": "Car DUELS",
+    "image": "Images/CarDuels.webp",
+    "url": "roblox/car-duels",
+    "lastupdate": "2026-12-19T00:00:01Z",
+    "tooltip": "Ram rivals off the arena — grab free Cash and a 2x Money boost for new cars in Car DUELS.",
+    "rewards": "Cash, 2x Money",
+    "activeCodes": 5
+  },
+  {
+    "name": "Jujutsu Infinite",
+    "image": "Images/JujutsuInfinite.webp",
+    "url": "roblox/jujutsu-infinite",
+    "lastupdate": "2026-12-19T00:00:04Z",
+    "tooltip": "Reroll your Innate Technique for free — grab Spins and Candy Canes from the Realm One update in Jujutsu Infinite.",
+    "rewards": "Spins, Candy Canes",
+    "activeCodes": 6
   }
 ]
