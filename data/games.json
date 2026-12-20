@@ -210,7 +210,7 @@
   "name": "Dudes Battlegrounds",
   "image": "Images/Dudes-Battlegrounds.webp",
   "url": "roblox/dudes-battlegrounds",
-  "lastupdate": "2026-03-20T12:00",
+  "lastupdate": "2026-12-20T15:35:00Z",
   "tooltip": "Pick your fighter and grab free Vialites, Tokens, and exclusive accessories — these Dudes Battlegrounds codes gear you up before your first arena match.",
   "rewards": "Vialites, Tokens, Spins, Accessories",
   "activeCodes": 6
@@ -2200,10 +2200,10 @@
   "name": "Locked 2",
   "image": "Images/Locked2.webp",
   "url": "roblox/locked-2",
-  "lastupdate": "2026-04-26T00:00:09Z",
+  "lastupdate": "2026-12-20T15:40:00Z",
   "tooltip": "Redeem working codes for free Yen in Locked 2 Roblox.",
   "rewards": "Yen",
-  "activeCodes": 10
+  "activeCodes": 23
 },
 {
   "name": "MotoRush",
@@ -2749,10 +2749,10 @@
   "name": "Final Fates Tower Defense",
   "image": "Images/Final-Fates-Tower-Defense.webp",
   "url": "roblox/final-fates-tower-defense",
-  "lastupdate": "2026-05-05T00:00:22Z",
+  "lastupdate": "2026-12-20T14:20:00Z",
   "tooltip": "Redeem working codes for free Crystals, Trait Shards, and Freebies in Final Fates Tower Defense Roblox.",
   "rewards": "Crystals, Trait Shards, Freebies, Winter Barrels",
-  "activeCodes": 53
+  "activeCodes": 83
 },
 {
   "name": "Meta Lock",
@@ -2911,10 +2911,10 @@
     "name": "The Pran",
     "image": "Images/ThePran.webp",
     "url": "roblox/the-pran",
-    "lastupdate": "2026-12-19T16:05:00Z",
+    "lastupdate": "2026-12-20T15:50:00Z",
     "tooltip": "Grab free Ghoul Coins, Soul Orbs, Guard Yants and 3x Luck in The Pran — survive the ghost nights with your party.",
     "rewards": "Ghoul Coins, Soul Orbs, Guard Yants, 3x Luck, Ghost Horns, Mystic Iron",
-    "activeCodes": 18
+    "activeCodes": 19
   },
   {
     "name": "Grimwilds",
@@ -2974,10 +2974,10 @@
     "name": "Ascendia Online",
     "image": "Images/AscendiaOnline.webp",
     "url": "roblox/ascendia-online",
-    "lastupdate": "2026-12-18T00:00:33Z",
+    "lastupdate": "2026-12-20T15:45:00Z",
     "tooltip": "Reroll your destiny for free — grab Race, Lineage and Blessing spins plus 3x Drop Rate boosts in Ascendia Online.",
     "rewards": "Race Spins, Lineage Spins, Blessing Spins, Drop Rate",
-    "activeCodes": 8
+    "activeCodes": 10
   },
   {
     "name": "RoSiege",
@@ -3130,6 +3130,150 @@
     "lastupdate": "2026-12-20T02:30:00Z",
     "tooltip": "80,000 free Cash — buy a better motorcycle right away in Bike Engine.",
     "rewards": "Cash",
+    "activeCodes": 2
+  },
+  {
+    "name": "Pixel Shinobi",
+    "image": "Images/PixelShinobi.webp",
+    "url": "roblox/pixel-shinobi",
+    "lastupdate": "2026-12-20T14:30:00Z",
+    "tooltip": "Free Summon Scrolls and rewards from the Boruto update — summon and train faster in Pixel Shinobi.",
+    "rewards": "Summon Scrolls, Spins, Potions",
+    "activeCodes": 6
+  },
+  {
+    "name": "Junkyard Simulator",
+    "image": "Images/JunkyardSimulator.webp",
+    "url": "roblox/junkyard-simulator",
+    "lastupdate": "2026-12-20T14:35:00Z",
+    "tooltip": "Free Caps, a Smelter Skip, a Compressor Skip and holiday rewards — grow your junkyard faster.",
+    "rewards": "Caps, Skips, Freebies",
+    "activeCodes": 5
+  },
+  {
+    "name": "Anime Piece",
+    "image": "Images/AnimePiece.webp",
+    "url": "roblox/anime-piece",
+    "lastupdate": "2026-12-20T14:40:00Z",
+    "tooltip": "Free Race Spins, Teleport Crystals, Fruit Chests and 2x Drop boosts from the Christmas update.",
+    "rewards": "Race Spins, Teleport Crystals, 2x Drops",
+    "activeCodes": 9
+  },
+  {
+    "name": "GloryBound",
+    "image": "Images/GloryBound.webp",
+    "url": "roblox/glorybound",
+    "lastupdate": "2026-12-20T14:45:00Z",
+    "tooltip": "Free Lucky Spins and Legendary Chests from the Season 2 update — fight your way out of the arena.",
+    "rewards": "Lucky Spins, Legendary Chests",
+    "activeCodes": 15
+  },
+  {
+    "name": "Broodwing",
+    "image": "Images/Broodwing.webp",
+    "url": "roblox/broodwing",
+    "lastupdate": "2026-12-20T14:50:00Z",
+    "tooltip": "Free Plumes to unlock new birds like the Harpy Eagle in Broodwing.",
+    "rewards": "Plumes",
+    "activeCodes": 10
+  },
+  {
+    "name": "Steal an Anime Pack",
+    "image": "Images/StealAnAnimePack.webp",
+    "url": "roblox/steal-an-anime-pack",
+    "lastupdate": "2026-12-20T15:05:00Z",
+    "tooltip": "Free Divinity Spins and Speed, Luck, Gems and Cash potions — open and steal rarer anime packs.",
+    "rewards": "Divinity Spins, Potions",
+    "activeCodes": 10
+  },
+  {
+    "name": "Power Lifters",
+    "image": "Images/PowerLifters.webp",
+    "url": "roblox/power-lifters",
+    "lastupdate": "2026-12-20T15:10:00Z",
+    "tooltip": "Free Gene Rolls, Candy Canes, Cash and Gains boosts from the Christmas update in Power Lifters.",
+    "rewards": "Gene Rolls, Candy Canes, Cash",
+    "activeCodes": 8
+  },
+  {
+    "name": "Build A Striker",
+    "image": "Images/BuildAStriker.webp",
+    "url": "roblox/build-a-striker",
+    "lastupdate": "2026-12-20T15:15:00Z",
+    "tooltip": "34 codes for free Team and Player Rerolls, Yen and Lucky Rolls — build a higher-rated striker.",
+    "rewards": "Team Rerolls, Player Rerolls, Yen",
+    "activeCodes": 34
+  },
+  {
+    "name": "Turbo Soccer",
+    "image": "Images/TurboSoccer.webp",
+    "url": "roblox/turbo-soccer",
+    "lastupdate": "2026-12-20T15:20:00Z",
+    "tooltip": "Free Legendary Pack with car decals, wheels and skins in Turbo Soccer.",
+    "rewards": "Legendary Pack, Packs",
+    "activeCodes": 2
+  },
+  {
+    "name": "Drive A Kukirin",
+    "image": "Images/DriveAKukirin.webp",
+    "url": "roblox/drive-a-kukirin",
+    "lastupdate": "2026-12-20T15:25:00Z",
+    "tooltip": "Over $48,000 in free Cash — buy faster electric scooters in Drive A Kukirin.",
+    "rewards": "Cash",
+    "activeCodes": 7
+  },
+  {
+    "name": "Anomaly Cafe",
+    "image": "Images/AnomalyCafe.webp",
+    "url": "roblox/anomaly-cafe",
+    "lastupdate": "2026-12-20T15:30:00Z",
+    "tooltip": "Free Bells from the Holiday update — reach Day 3 and redeem them in Anomaly Cafe.",
+    "rewards": "Bells",
+    "activeCodes": 4
+  },
+  {
+    "name": "Anime Ultimate",
+    "image": "Images/AnimeUltimate.webp",
+    "url": "roblox/anime-ultimate",
+    "lastupdate": "2026-12-20T15:55:00Z",
+    "tooltip": "Free Gems, Potions, Tokens and Shards — train stronger heroes in Anime Ultimate.",
+    "rewards": "Gems, Potions, Tokens, Shards",
+    "activeCodes": 12
+  },
+  {
+    "name": "Technical Ragdoll MMA",
+    "image": "Images/TechnicalRagdollMMA.webp",
+    "url": "roblox/technical-ragdoll-mma",
+    "lastupdate": "2026-12-20T16:00:00Z",
+    "tooltip": "Free Winter Packs, Spins, Grit and Hawaiian Shorts in Technical Ragdoll MMA.",
+    "rewards": "Packs, Spins, Grit",
+    "activeCodes": 4
+  },
+  {
+    "name": "Clover Adventure",
+    "image": "Images/CloverAdventure.webp",
+    "url": "roblox/clover-adventure",
+    "lastupdate": "2026-12-20T16:05:00Z",
+    "tooltip": "16 codes for free Grimoire, Clan and Bloodline Spins, Gems and Mythic Fragments in Clover Adventure.",
+    "rewards": "Grimoire Spins, Clan Spins, Bloodline Spins, Gems",
+    "activeCodes": 16
+  },
+  {
+    "name": "Raise an Ant Colony",
+    "image": "Images/RaiseAnAntColony.webp",
+    "url": "roblox/raise-an-ant-colony",
+    "lastupdate": "2026-12-20T16:10:00Z",
+    "tooltip": "3 codes for 1,150 free DNA in Raise an Ant Colony.",
+    "rewards": "DNA",
+    "activeCodes": 3
+  },
+  {
+    "name": "Into The Hive",
+    "image": "Images/IntoTheHive.webp",
+    "url": "roblox/into-the-hive",
+    "lastupdate": "2026-12-20T16:15:00Z",
+    "tooltip": "2 codes for free rewards in Into The Hive.",
+    "rewards": "Cash, Scrap, Crates",
     "activeCodes": 2
   }
 ]
