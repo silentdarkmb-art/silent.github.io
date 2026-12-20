@@ -255,10 +255,10 @@
     "name": "Fisch",
     "image": "Images/Fisch.webp",
     "url": "roblox/fisch",
-    "lastupdate": "2026-04-25T00:00:05Z",
-    "tooltip": "Cast your line across hundreds of unique biomes and catch over 400,000 fish variations in Roblox's top fishing simulator — 1 active code awards a free Carbon Bobber while you wait for the next weekly update drop.",
+    "lastupdate": "2026-12-20T01:55:00Z",
+    "tooltip": "Cast your line across hundreds of biomes in Roblox's top fishing game — grab free Peppermints, bait, bobbers and skins from the Northern Christmas update.",
     "rewards": "Bobbers, Rod Skins, Coins, Cash, Hunt Totems",
-    "activeCodes": 4
+    "activeCodes": 13
   },
   {
   "name": "Pressure",
@@ -3086,5 +3086,50 @@
     "tooltip": "Summon Brawlers and clear anime worlds faster with free Potions, Crystals and Raid Tokens in Anime Brawlers Simulator.",
     "rewards": "Potions, Crystals, Raid Tokens",
     "activeCodes": 39
+  },
+  {
+    "name": "Anime Breaker",
+    "image": "Images/AnimeBreaker.webp",
+    "url": "roblox/anime-breaker",
+    "lastupdate": "2026-12-20T02:05:00Z",
+    "tooltip": "147 working codes for free Emeralds and Potions — power up fast in Anime Breaker's new Kaiju update.",
+    "rewards": "Emeralds, Potions",
+    "activeCodes": 147
+  },
+  {
+    "name": "Aura X",
+    "image": "Images/AuraX.webp",
+    "url": "roblox/aura-x",
+    "lastupdate": "2026-12-20T02:15:00Z",
+    "tooltip": "Free 2X Aura boosts, Aura Capsules and Dragon Radars — power up and rebirth faster in Aura X.",
+    "rewards": "Aura Boosts, Capsules, Dragon Radars",
+    "activeCodes": 14
+  },
+  {
+    "name": "Jujutsu Ragdoll",
+    "image": "Images/JujutsuRagdoll.webp",
+    "url": "roblox/jujutsu-ragdoll",
+    "lastupdate": "2026-12-20T02:20:00Z",
+    "tooltip": "Free Cash and 2x XP & Cash boosts — unlock new fighters and weapons faster in Jujutsu Ragdoll.",
+    "rewards": "Cash, 2x XP & Cash Boosts",
+    "activeCodes": 8
+  },
+  {
+    "name": "Gacha Pack RNG",
+    "image": "Images/GachaPackRNG.webp",
+    "url": "roblox/gacha-pack-rng",
+    "lastupdate": "2026-12-20T02:25:00Z",
+    "tooltip": "Free Reroll Stones, Cash and Festive Coins — pull stronger waifus in Gacha Pack RNG.",
+    "rewards": "Reroll Stones, Cash, Festive Coins",
+    "activeCodes": 3
+  },
+  {
+    "name": "Bike Engine",
+    "image": "Images/BikeEngine.webp",
+    "url": "roblox/bike-engine",
+    "lastupdate": "2026-12-20T02:30:00Z",
+    "tooltip": "80,000 free Cash — buy a better motorcycle right away in Bike Engine.",
+    "rewards": "Cash",
+    "activeCodes": 2
   }
 ]
