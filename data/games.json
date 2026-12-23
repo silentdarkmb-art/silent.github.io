@@ -651,10 +651,10 @@
   "name": "Hot's RNG",
   "image": "Images/HotsRNG.webp",
   "url": "roblox/hots-rng",
-  "lastupdate": "2026-05-05T00:00:29Z",
-  "tooltip": "Free Potions and Luck Boosts to roll rarer auras faster — redeem all 108 working Hot's RNG codes before they expire.",
+  "lastupdate": "2026-12-23T16:35:00Z",
+  "tooltip": "Free Potions and Luck Boosts to roll rarer auras faster — redeem all 80 working Hot's RNG codes before they expire.",
   "rewards": "Potions, Luck Boosts, Free Rewards",
-  "activeCodes": 52
+  "activeCodes": 80
   },
   {
   "name": "Build a Military Base",
@@ -795,10 +795,10 @@
     "name": "Arise Shadow Hunt",
     "image": "Images/Arise-Shadow Hunt.webp",
     "url": "roblox/arise-shadow-hunt",
-    "lastupdate": "2026-04-30T00:00:04Z",
+    "lastupdate": "2026-12-23T14:16:00Z",
     "tooltip": "Hunt stronger shadows from the start — these Arise Shadow Hunt codes pack in free Gems, Spins, and Potions.",
     "rewards": "Gems, Spins, Potions",
-    "activeCodes": 24
+    "activeCodes": 89
   },
   {
     "name": "Fabled Legacy! RPG",
@@ -2362,10 +2362,10 @@
   "name": "Evil Plate Game",
   "image": "Images/EvilPlateGame.webp",
   "url": "roblox/evil-plate-game",
-  "lastupdate": "2026-05-11T00:00:03Z",
+  "lastupdate": "2026-12-23T05:19:00Z",
   "tooltip": "Redeem working codes for free Shards and Titles in Evil Plate Game Roblox.",
   "rewards": "Shards, Titles, Crates, Emotes, Items",
-  "activeCodes": 23
+  "activeCodes": 20
 },
 {
   "name": "Bees",
@@ -2506,10 +2506,10 @@
   "name": "Navy Tycoon",
   "image": "Images/Navy-Tycoon.webp",
   "url": "roblox/navy-tycoon",
-  "lastupdate": "2026-04-29T00:00:06Z",
-  "tooltip": "Redeem working codes for free Spins and Cash in Navy Tycoon Roblox.",
-  "rewards": "Spins, Cash",
-  "activeCodes": 3
+  "lastupdate": "2026-12-23T15:50:00Z",
+  "tooltip": "Redeem FIRSTYEAR for 3 free Spins in Navy Tycoon.",
+  "rewards": "Spins",
+  "activeCodes": 1
 },
 {
   "name": "Dont Get Caught For Hackers",
@@ -2533,10 +2533,10 @@
   "name": "Sakura Stand",
   "image": "Images/Sakura-Stand.webp",
   "url": "roblox/sakura-stand",
-  "lastupdate": "2026-04-29T00:00:09Z",
+  "lastupdate": "2026-12-23T16:45:00Z",
   "tooltip": "Redeem working codes for free Tokens, Cash, Bloodstone, EXP Boosts, and Freebies in Sakura Stand Roblox.",
   "rewards": "Tokens, Cash, Bloodstone, EXP Boosts, Candy Corn, Ornaments, Titles, Adjucha Spawns, Freebies",
-  "activeCodes": 157
+  "activeCodes": 7
 },
 {
   "name": "Scam Call Center Simulator",
@@ -2875,10 +2875,10 @@
   "name": "Uma Racing",
   "image": "Images/Uma-Racing.webp",
   "url": "roblox/uma-racing",
-  "lastupdate": "2026-05-08T00:00:05Z",
+  "lastupdate": "2026-12-23T17:05:00Z",
   "tooltip": "Redeem working codes for free Cash and Freebies in Uma Racing Roblox.",
   "rewards": "Cash, Freebies",
-  "activeCodes": 29
+  "activeCodes": 8
 },
 {
   "name": "Medieval Life",
@@ -2920,10 +2920,10 @@
     "name": "Grimwilds",
     "image": "Images/Grimwilds.webp",
     "url": "roblox/grimwilds",
-    "lastupdate": "2026-12-18T00:00:02Z",
+    "lastupdate": "2026-12-23T17:10:00Z",
     "tooltip": "Grab free Race Rerolls and Variant Rerolls in Grimwilds — roll a rare race and build a stronger hero for the Grimwood.",
     "rewards": "Race Rerolls, Variant Rerolls",
-    "activeCodes": 5
+    "activeCodes": 8
   },
   {
     "name": "Cat Infection",
@@ -2974,10 +2974,10 @@
     "name": "Ascendia Online",
     "image": "Images/AscendiaOnline.webp",
     "url": "roblox/ascendia-online",
-    "lastupdate": "2026-12-20T15:45:00Z",
+    "lastupdate": "2026-12-23T16:20:00Z",
     "tooltip": "Reroll your destiny for free — grab Race, Lineage and Blessing spins plus 3x Drop Rate boosts in Ascendia Online.",
     "rewards": "Race Spins, Lineage Spins, Blessing Spins, Drop Rate",
-    "activeCodes": 10
+    "activeCodes": 14
   },
   {
     "name": "RoSiege",
@@ -3055,10 +3055,10 @@
     "name": "FBI Raid Defense",
     "image": "Images/FBIRaidDefense.webp",
     "url": "roblox/fbi-raid-defense",
-    "lastupdate": "2026-12-19T16:10:00Z",
+    "lastupdate": "2026-12-23T17:05:00Z",
     "tooltip": "Hold the building against the FBI — grab free Operator Rolls, Diamonds and Money from Update 4.",
     "rewards": "Operator Rolls, Diamonds, Money",
-    "activeCodes": 5
+    "activeCodes": 8
   },
   {
     "name": "Spin and Hide",
@@ -3275,5 +3275,203 @@
     "tooltip": "2 codes for free rewards in Into The Hive.",
     "rewards": "Cash, Scrap, Crates",
     "activeCodes": 2
+  },
+  {
+    "name": "Climb The Leaderboard",
+    "image": "Images/ClimbTheLeaderboard.webp",
+    "url": "roblox/climb-the-leaderboard",
+    "lastupdate": "2026-12-23T15:40:00Z",
+    "tooltip": "Hatch pets, rebirth and race to #1 in Climb The Leaderboard. Redeem the new CHRISTMAS code for 20 free Winter Eggs.",
+    "rewards": "Winter Eggs",
+    "activeCodes": 1
+  },
+  {
+    "name": "Parkour Fighting Game",
+    "image": "Images/ParkourFightingGame.webp",
+    "url": "roblox/parkour-fighting-game",
+    "lastupdate": "2026-12-23T15:45:00Z",
+    "tooltip": "4 codes for free Rolls in Parkour Fighting Game. Roll for gadgets, styles and Legendary weapons.",
+    "rewards": "Rolls",
+    "activeCodes": 4
+  },
+  {
+    "name": "RogueRealms",
+    "image": "Images/RogueRealms.webp",
+    "url": "roblox/roguerealms",
+    "lastupdate": "2026-12-23T15:55:00Z",
+    "tooltip": "5 codes for free RogueBux and Snowflakes in RogueRealms. Unlock new classes and survive endless waves.",
+    "rewards": "RogueBux, Snowflakes",
+    "activeCodes": 5
+  },
+  {
+    "name": "It Girl",
+    "image": "Images/ItGirl.webp",
+    "url": "roblox/it-girl",
+    "lastupdate": "2026-12-23T16:00:00Z",
+    "tooltip": "19 codes for free Diamonds, accessories and outfits in It Girl.",
+    "rewards": "Diamonds, Accessories, Outfits",
+    "activeCodes": 19
+  },
+  {
+    "name": "Battle for Dream Island Again",
+    "image": "Images/BattleForDreamIslandAgain.webp",
+    "url": "roblox/battle-for-dream-island-again",
+    "lastupdate": "2026-12-23T16:05:00Z",
+    "tooltip": "9 codes for free Coins, Gems and skins in Battle for Dream Island Again.",
+    "rewards": "Coins, Gems, Skins",
+    "activeCodes": 9
+  },
+  {
+    "name": "Grow Anything",
+    "image": "Images/GrowAnything.webp",
+    "url": "roblox/grow-anything",
+    "lastupdate": "2026-12-23T16:10:00Z",
+    "tooltip": "4 codes for free Sprinklers, Eggs and more in Grow Anything, including the new JOLLY2026 code.",
+    "rewards": "Sprinklers, Eggs",
+    "activeCodes": 4
+  },
+  {
+    "name": "Rod And Reef",
+    "image": "Images/RodAndReef.webp",
+    "url": "roblox/rod-and-reef",
+    "lastupdate": "2026-12-23T16:15:00Z",
+    "tooltip": "4 codes for free Pearls, Coins and XP boosts in Rod And Reef, including the new XMASRAR code.",
+    "rewards": "Pearls, Coins, XP Boosts",
+    "activeCodes": 4
+  },
+  {
+    "name": "Backrooms Simulator",
+    "image": "Images/BackroomsSimulator.webp",
+    "url": "roblox/backrooms-simulator",
+    "lastupdate": "2026-12-23T16:25:00Z",
+    "tooltip": "12 codes for free Trait Reroll Crystals, Class Reroll Stones and Coins in Backrooms Simulator.",
+    "rewards": "Trait Reroll Crystals, Class Reroll Stones, Coins",
+    "activeCodes": 12
+  },
+  {
+    "name": "Hide and Block",
+    "image": "Images/HideAndBlock.webp",
+    "url": "roblox/hide-and-block",
+    "lastupdate": "2026-12-23T16:30:00Z",
+    "tooltip": "4 codes for free Coins in Hide and Block, including the new FREEZE and EVILSANTA codes.",
+    "rewards": "Coins",
+    "activeCodes": 4
+  },
+  {
+    "name": "Jailbreak",
+    "image": "Images/Jailbreak.webp",
+    "url": "roblox/jailbreak",
+    "lastupdate": "2026-12-23T16:40:00Z",
+    "tooltip": "5 codes for free Cash and tire stickers in Jailbreak, including the new winter26 code for 15,000 Cash.",
+    "rewards": "Cash, Tire Stickers",
+    "activeCodes": 5
+  },
+  {
+    "name": "Jupiter Incident 2011",
+    "image": "Images/JupiterIncident2011.webp",
+    "url": "roblox/jupiter-incident-2011",
+    "lastupdate": "2026-12-23T16:50:00Z",
+    "tooltip": "2 codes for free classes in Jupiter Incident 2011: Security Officer and Case Minigun.",
+    "rewards": "Classes",
+    "activeCodes": 2
+  },
+  {
+    "name": "Destroy Planets for Powers",
+    "image": "Images/DestroyPlanetsForPowers.webp",
+    "url": "roblox/destroy-planets-for-powers",
+    "lastupdate": "2026-12-23T16:55:00Z",
+    "tooltip": "4 codes for free Trait Rerolls, Candy and x2 Power boosts in Destroy Planets for Powers.",
+    "rewards": "Trait Rerolls, Candy, Boosts",
+    "activeCodes": 4
+  },
+  {
+    "name": "Be a Cheater",
+    "image": "Images/BeACheater.webp",
+    "url": "roblox/be-a-cheater",
+    "lastupdate": "2026-12-23T17:00:00Z",
+    "tooltip": "2 codes for free Neon Cases, the Naughty List Assault Rifle and x2 Credits in Be a Cheater.",
+    "rewards": "Neon Cases, Weapons, x2 Credits",
+    "activeCodes": 2
+  },
+  {
+    "name": "Voxel Wars",
+    "image": "Images/VoxelWars.webp",
+    "url": "roblox/voxel-wars",
+    "lastupdate": "2026-12-23T17:15:00Z",
+    "tooltip": "6 codes for free crates, skins, outfits and Scrap in Voxel Wars, including the new WARFRONT code.",
+    "rewards": "Crates, Skins, Outfits, Scrap",
+    "activeCodes": 6
+  },
+  {
+    "name": "Shinobi Origins",
+    "image": "Images/ShinobiOrigins.webp",
+    "url": "roblox/shinobi-origins",
+    "lastupdate": "2026-12-22T11:03:00Z",
+    "tooltip": "13 codes for free Spins, 2x boosts, Ryo and stat resets in Shinobi Origins, including the new UPDATE1 code.",
+    "rewards": "Spins, Boosts, Ryo, Stat Resets",
+    "activeCodes": 13
+  },
+  {
+    "name": "Build an AI",
+    "image": "Images/BuildAnAI.webp",
+    "url": "roblox/build-an-ai",
+    "lastupdate": "2026-12-23T11:17:00Z",
+    "tooltip": "7 codes for a free avatar statue, GPU Crates and 2x Cash and Training boosts in Build an AI, including the new 80KCCU code.",
+    "rewards": "Statue, GPU Crates, 2x Cash, 2x Training",
+    "activeCodes": 7
+  },
+  {
+    "name": "Road to Area 51",
+    "image": "Images/RoadToArea51.webp",
+    "url": "roblox/road-to-area-51",
+    "lastupdate": "2026-12-23T14:17:00Z",
+    "tooltip": "8 codes for free Stamps, flags and a Snowfall Exhaust in Road to Area 51, including the new Christmas codes.",
+    "rewards": "Stamps, Flags, Exhaust",
+    "activeCodes": 8
+  },
+  {
+    "name": "Chop a Tree and Grow an Egg",
+    "image": "Images/ChopATreeAndGrowAnEgg.webp",
+    "url": "roblox/chop-a-tree-and-grow-an-egg",
+    "lastupdate": "2026-12-22T04:07:28Z",
+    "tooltip": "6 codes for free Strength and Cash boosts in Chop a Tree and Grow an Egg, including the CHRISTMAS code.",
+    "rewards": "Strength Boosts, Cash Boosts",
+    "activeCodes": 6
+  },
+  {
+    "name": "Build an Engine",
+    "image": "Images/BuildAnEngine.webp",
+    "url": "roblox/build-an-engine",
+    "lastupdate": "2026-12-23T12:45:00Z",
+    "tooltip": "2 codes for a free Race Crate and 2x Coins in Build an Engine, including the new 1MVISITS code.",
+    "rewards": "Race Crate, 2x Coins",
+    "activeCodes": 2
+  },
+  {
+    "name": "Anime Incursions",
+    "image": "Images/AnimeIncursions.webp",
+    "url": "roblox/anime-incursions",
+    "lastupdate": "2026-12-23T08:55:00Z",
+    "tooltip": "13 codes for free Gems, Rerolls and other freebies in Anime Incursions, including the Release code.",
+    "rewards": "Gems, Rerolls, Freebies",
+    "activeCodes": 13
+  },
+  {
+    "name": "Ability Craft",
+    "image": "Images/AbilityCraft.webp",
+    "url": "roblox/ability-craft",
+    "lastupdate": "2026-12-21T11:07:00Z",
+    "tooltip": "Redeem the new HYPE26 code for 5 free Hype Packs in Ability Craft.",
+    "rewards": "Hype Packs",
+    "activeCodes": 1
+  },
+  {
+    "name": "Basketball Zero",
+    "image": "Images/BasketballZero.webp",
+    "url": "roblox/basketball-zero",
+    "lastupdate": "2026-12-23T05:19:00Z",
+    "tooltip": "4 codes for free Lucky Spins and Cash in Basketball Zero, including the new FAKER code.",
+    "rewards": "Lucky Spins, Cash",
+    "activeCodes": 4
   }
 ]
