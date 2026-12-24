@@ -910,7 +910,7 @@
   },
   {
     "name": "99 Nights in the Wild West",
-    "image": "Images/99 Nights in the Wild West.webp",
+    "image": "Images/99NightsWildWest.webp",
     "url": "roblox/99-nights-in-the-wild-west",
     "lastupdate": "2026-04-26T00:00:18Z",
     "tooltip": "Survive the frontier with extra resources — these 99 Nights in the Wild West codes give you free Gems and Candy.",
@@ -1045,7 +1045,7 @@
   },
   {
     "name": "99 Nights in the Forest",
-    "image": "Images/99 Nights in the Forest.webp",
+    "image": "Images/99-Nights-in-the-Forest.webp",
     "url": "roblox/99-nights-in-the-forest",
     "lastupdate": "2026-02-19T19:00",
     "tooltip": "Stay alive through all 99 nights — grab your free Gems with these 99 Nights in the Forest codes before they run out.",
@@ -3473,5 +3473,23 @@
     "tooltip": "4 codes for free Lucky Spins and Cash in Basketball Zero, including the new FAKER code.",
     "rewards": "Lucky Spins, Cash",
     "activeCodes": 4
+  },
+  {
+    "name": "Become the Biggest Brainrot",
+    "image": "Images/BecomeTheBiggestBrainrot.webp",
+    "url": "roblox/become-the-biggest-brainrot",
+    "lastupdate": "2026-12-23T16:51:40Z",
+    "tooltip": "8 codes for free Size, an Artifact and freebies in Become the Biggest Brainrot, including the new 10klikes code.",
+    "rewards": "Size, Artifact, Freebies",
+    "activeCodes": 8
+  },
+  {
+    "name": "Car Crushers 2",
+    "image": "Images/CarCrushers2.webp",
+    "url": "roblox/car-crushers-2",
+    "lastupdate": "2026-12-23T20:55:36Z",
+    "tooltip": "56 codes for free Cash, MP and an exclusive car in Car Crushers 2, including the new GIFTHUNT2026 code.",
+    "rewards": "Cash, MP, Exclusive Car",
+    "activeCodes": 56
   }
 ]
