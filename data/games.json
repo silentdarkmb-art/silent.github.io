@@ -795,7 +795,7 @@
     "name": "Arise Shadow Hunt",
     "image": "Images/Arise-Shadow Hunt.webp",
     "url": "roblox/arise-shadow-hunt",
-    "lastupdate": "2026-12-23T14:16:00Z",
+    "lastupdate": "2026-12-24T14:21:00Z",
     "tooltip": "Hunt stronger shadows from the start — these Arise Shadow Hunt codes pack in free Gems, Spins, and Potions.",
     "rewards": "Gems, Spins, Potions",
     "activeCodes": 89
@@ -1029,10 +1029,10 @@
     "name": "Rensselaer County",
     "image": "Images/Rensselaer County.webp",
     "url": "roblox/rensselaer-county",
-    "lastupdate": "2026-03-01T19:00",
+    "lastupdate": "2026-12-24T09:13:50Z",
     "tooltip": "Start your county career with extra funds — these Rensselaer County codes drop free Cash to spend across the map.",
     "rewards": "Cash",
-    "activeCodes": 7
+    "activeCodes": 16
   },
   {
     "name": "Prior Extinction Dinosaur Survival",
@@ -1164,10 +1164,10 @@
     "name": "Reborn As SkillMaster",
     "image": "Images/RebornAsSkillMaster.webp",
     "url": "roblox/reborn-as-skillmaster",
-    "lastupdate": "2026-12-17T00:00:00Z",
+    "lastupdate": "2026-12-24T08:36:41Z",
     "tooltip": "Get free Potions and Freebies with these Reborn As SkillMaster codes — train hard and unlock new skills in this anime adventure!",
     "rewards": "Potions, Freebies",
-    "activeCodes": 56
+    "activeCodes": 55
   },
   {
     "name": "Realistic Car Driving",
@@ -2587,7 +2587,7 @@
   "name": "Mojave Valley",
   "image": "Images/Mojave-Valley.webp",
   "url": "roblox/mojave-valley",
-  "lastupdate": "2026-05-02T00:00:05Z",
+  "lastupdate": "2026-12-24T08:54:21Z",
   "tooltip": "Redeem working codes for free Freebies and Cash in Mojave Valley Roblox.",
   "rewards": "Freebies, Cash",
   "activeCodes": 1
@@ -3109,10 +3109,10 @@
     "name": "Jujutsu Ragdoll",
     "image": "Images/JujutsuRagdoll.webp",
     "url": "roblox/jujutsu-ragdoll",
-    "lastupdate": "2026-12-20T02:20:00Z",
+    "lastupdate": "2026-12-24T08:34:09Z",
     "tooltip": "Free Cash and 2x XP & Cash boosts — unlock new fighters and weapons faster in Jujutsu Ragdoll.",
     "rewards": "Cash, 2x XP & Cash Boosts",
-    "activeCodes": 8
+    "activeCodes": 7
   },
   {
     "name": "Gacha Pack RNG",
@@ -3181,10 +3181,10 @@
     "name": "Steal an Anime Pack",
     "image": "Images/StealAnAnimePack.webp",
     "url": "roblox/steal-an-anime-pack",
-    "lastupdate": "2026-12-20T15:05:00Z",
+    "lastupdate": "2026-12-24T08:39:08Z",
     "tooltip": "Free Divinity Spins and Speed, Luck, Gems and Cash potions — open and steal rarer anime packs.",
     "rewards": "Divinity Spins, Potions",
-    "activeCodes": 10
+    "activeCodes": 18
   },
   {
     "name": "Power Lifters",
@@ -3491,5 +3491,104 @@
     "tooltip": "56 codes for free Cash, MP and an exclusive car in Car Crushers 2, including the new GIFTHUNT2026 code.",
     "rewards": "Cash, MP, Exclusive Car",
     "activeCodes": 56
+  },
+  {
+    "name": "Anime Reborn",
+    "image": "Images/AnimeReborn.webp",
+    "url": "roblox/anime-reborn",
+    "lastupdate": "2026-12-24T11:15:00Z",
+    "tooltip": "15 codes for free Trait Rerolls, Gems and Cursed Coins in Anime Reborn, including the new Update14! code.",
+    "rewards": "Trait Rerolls, Gems, Cursed Coins",
+    "activeCodes": 15
+  },
+  {
+    "name": "Anime Ball",
+    "image": "Images/AnimeBall.webp",
+    "url": "roblox/anime-ball",
+    "lastupdate": "2026-12-24T08:32:32Z",
+    "tooltip": "23 codes for free Yen, Gold, Respins and boosts in Anime Ball, including the new MERRYCHRISTMASAB code.",
+    "rewards": "Yen, Gold, Respins, Boosts",
+    "activeCodes": 23
+  },
+  {
+    "name": "Beatball",
+    "image": "Images/Beatball.webp",
+    "url": "roblox/beatball",
+    "lastupdate": "2026-12-24T08:33:33Z",
+    "tooltip": "3 codes for free cosmetics and a goal sound in Beatball, including the new XMAS2026 code.",
+    "rewards": "Cosmetics, Goal Sound",
+    "activeCodes": 3
+  },
+  {
+    "name": "Rogue Demon",
+    "image": "Images/RogueDemon.webp",
+    "url": "roblox/rogue-demon",
+    "lastupdate": "2026-12-24T08:35:56Z",
+    "tooltip": "43 codes for free Rogue Coins (RC) in Rogue Demon, including the new 350KLIKES code.",
+    "rewards": "Rogue Coins",
+    "activeCodes": 43
+  },
+  {
+    "name": "Beast Force",
+    "image": "Images/BeastForce.webp",
+    "url": "roblox/beast-force",
+    "lastupdate": "2026-12-24T08:37:23Z",
+    "tooltip": "14 codes for free Beast Cells and Yen in Beast Force, including the new bfalpha code.",
+    "rewards": "Beast Cells, Yen",
+    "activeCodes": 14
+  },
+  {
+    "name": "Five Nights TD Legacy",
+    "image": "Images/FiveNightsTDLegacy.webp",
+    "url": "roblox/five-nights-td-legacy",
+    "lastupdate": "2026-12-24T08:42:15Z",
+    "tooltip": "6 codes for free Cookies, Tokens and Souls in Five Nights TD Legacy, including the new CHRISTMAS code.",
+    "rewards": "Cookies, Tokens, Souls, Title",
+    "activeCodes": 6
+  },
+  {
+    "name": "Grand Blue",
+    "image": "Images/GrandBlue.webp",
+    "url": "roblox/grand-blue",
+    "lastupdate": "2026-12-24T11:16:00Z",
+    "tooltip": "10 codes for free Trait Rerolls, Race Rerolls, Celestial Coins and Fruit Chests in Grand Blue, including the new ChristmasUpdate code.",
+    "rewards": "Trait Rerolls, Race Rerolls, Celestial Coins, Fruit Chests",
+    "activeCodes": 10
+  },
+  {
+    "name": "Chasing",
+    "image": "Images/Chasing.webp",
+    "url": "roblox/chasing",
+    "lastupdate": "2026-12-24T08:54:59Z",
+    "tooltip": "2 codes for free Rolls in Chasing, including the new Winter! code.",
+    "rewards": "Rolls",
+    "activeCodes": 2
+  },
+  {
+    "name": "Resource Incremental",
+    "image": "Images/ResourceIncremental.webp",
+    "url": "roblox/resource-incremental",
+    "lastupdate": "2026-12-24T08:57:43Z",
+    "tooltip": "27 codes for free Potions, Tickets and Diamonds in Resource Incremental, including the new CRuneForges code.",
+    "rewards": "Potions, Tickets, Diamonds",
+    "activeCodes": 27
+  },
+  {
+    "name": "Immortality Incremental",
+    "image": "Images/ImmortalityIncremental.webp",
+    "url": "roblox/immortality-incremental",
+    "lastupdate": "2026-12-24T14:21:00Z",
+    "tooltip": "2 codes for free Jade and Mark Potions in Immortality Incremental, including the new SORRY4EXTRARESTART code.",
+    "rewards": "Jade, Mark Potions",
+    "activeCodes": 2
+  },
+  {
+    "name": "Trench Decay",
+    "image": "Images/TrenchDecay.webp",
+    "url": "roblox/trench-decay",
+    "lastupdate": "2026-12-24T09:23:01Z",
+    "tooltip": "61 codes for free Medals, crates and tarot draws in Trench Decay (Trench WW1), including the new MEDALSFORCHRISTMAS code.",
+    "rewards": "Medals, Crates, Tarot Draws",
+    "activeCodes": 61
   }
 ]
