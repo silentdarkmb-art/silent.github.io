@@ -8,6 +8,7 @@ It updates:
   * every data-stat="games|codes|guides" number (rounded down to hundreds, e.g. 399 -> 300+)
   * index.html  -> Recently Updated Games, Recently Updated Guides (pre-rendered HTML)
   * pages/gamecode.html -> full A-Z game list (pre-rendered HTML)
+  * pages/guides.html   -> full game guide list (pre-rendered HTML)
 The JavaScript on each page still refreshes these sections in the browser.
 """
 import html, json, os, re
@@ -125,6 +126,22 @@ for k in letters:
 s = put_block(s, 'alpha-nav', '\n' + '\n'.join(nav) + '\n')
 s = put_block(s, 'alpha-sections', '\n' + '\n'.join(secs) + '\n')
 save('pages/gamecode.html', s, bom, crlf)
+
+# ---- pages/guides.html (full guide list)
+s, bom, crlf = load('pages/guides.html')
+s = put_block(s, 'guides-page-count', str(len(gs)))
+pcards = []
+for g in gs:
+    pcards.append(
+        '<a class="game-guide-card" href="%s"><div class="game-guide-img"><img src="../%s" alt="%s" style="width:100%%; height:100%%; object-fit:cover;" loading="lazy">'
+        '<span class="game-guide-diff">%s</span></div><div class="game-guide-info"><span class="game-guide-tag">%s</span>'
+        '<h3>%s</h3><p>%s</p><div class="game-guide-read"><span>Read Guide ➜</span>'
+        '<span class="game-guide-time">⏱️ %s</span></div></div></a>'
+        % ('../' + esc(g['link']) if g.get('link') else '#', esc(g.get('thumbnail') or 'Images/FinalLogo.png'), esc(g.get('title')),
+           esc(g.get('releaseDate') or 'N/A'), esc((g.get('category') or 'Guide').upper()), esc(g.get('title') or 'Untitled Game'),
+           esc(g.get('description') or g.get('desc') or 'No description available.'), esc(g.get('readTime') or 'N/A')))
+s = put_block(s, 'guides-page-grid', '\n' + '\n'.join(pcards) + '\n')
+save('pages/guides.html', s, bom, crlf)
 
 # ---- other pages with live numbers
 for rel in ('Terms-and-Condition/about.html', 'Wiki-Folder/wiki-how-we-check-codes.html'):

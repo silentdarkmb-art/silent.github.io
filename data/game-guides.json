@@ -105,5 +105,16 @@
       "auction house",
       "gacha"
     ]
-  }
+  },
+  {
+  "id": "fisch-merrylight-meadow",
+  "title": "Fisch - Merrylight Meadow Guide (Fischmas 3 Event)",
+  "description": "How to unlock Merrylight Meadow, get the Fairylight Line rod, catch the Merrylight Whale and Twinkling Shark, use Santa's wishes and redeem the new Fischmas codes.",
+  "category": "Event · Quest · Fishing",
+  "readTime": "9 min",
+  "thumbnail": "Images/Fisch-Fischmas3-Banner.webp",
+  "link": "game-guides/fisch-merrylight-meadow",
+  "releaseDate": "Dec 25, 2026",
+  "tags": ["fisch", "fischmas 3", "merrylight meadow", "fairylight line", "merrylight whale", "christmas event", "event guide"]
+}
 ]
